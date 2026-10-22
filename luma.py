@@ -1,5 +1,6 @@
 import json, time, requests
 from datetime import datetime
+from html import escape
 from math import radians, sin, cos, asin, sqrt
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -11,6 +12,7 @@ SLUGS = ["tech", "ai"]
 SEEN_FILE = Path("seen.json")
 OUT_FILE = Path("nuovi_eventi.md")
 HEADER = "# Nuovi eventi Luma - New York (tech + AI)\n\n"
+IMG_WIDTH = 560                       # larghezza della foto, in pixel
 NY = ZoneInfo("America/New_York")
 GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
@@ -71,16 +73,33 @@ def condizioni(entry):
     return ", ".join(parti)
 
 
+def titolo_md(testo):
+    # le parentesi quadre nel titolo romperebbero il link Markdown
+    return (testo or "senza titolo").replace("[", "\\[").replace("]", "\\]")
+
+
+def foto(ev, link):
+    cover = ev.get("cover_url")
+    if not cover:
+        return ""
+    alt = escape(ev.get("name") or "", quote=True)
+    return (f'<a href="{link}"><img src="{escape(cover, quote=True)}" '
+            f'width="{IMG_WIDTH}" alt="{alt}"></a>\n\n')
+
+
 def riga_evento(entry, slugs, start):
     ev = entry["event"]
+    link = f"https://luma.com/{ev['url']}"
     dist = miles_from_center(ev)
     dist_txt = f" · {dist:.1f} mi" if dist is not None else ""
     nomi = [h.get("name") for h in (entry.get("hosts") or [])]
     hosts = ", ".join([n for n in nomi if n][:3]) or "organizzatore n/d"
     cat = " + ".join(s.upper() for s in slugs)
-    return (f"- **{start:%H:%M}** · [{ev['name']}](https://luma.com/{ev['url']})\n"
-            f"  - {luogo(ev)}{dist_txt} · {cat}\n"
-            f"  - {hosts} · {condizioni(entry)}\n")
+    return (f"#### {start:%H:%M} · [{titolo_md(ev.get('name'))}]({link})\n\n"
+            + foto(ev, link)
+            + f"- 📍 {luogo(ev)}{dist_txt} · {cat}\n"
+            + f"- 👤 {hosts} · {condizioni(entry)}\n\n")
+
 
 def corpo_eventi(ordinati):
     testo, giorno_prec = "", None
@@ -90,15 +109,16 @@ def corpo_eventi(ordinati):
         start = inizio(ev)
         if start.date() != giorno_prec:
             giorno_prec = start.date()
-            testo += (f"\n### {GIORNI[start.weekday()].capitalize()} "
+            testo += (f"### 🟧 {GIORNI[start.weekday()].capitalize()} "
                       f"{start.day} {MESI[start.month - 1]}\n\n")
         try:
             testo += riga_evento(entry, v["slugs"], start)
         except Exception as exc:       # un evento strano non deve fermare tutto
             print(f"ATTENZIONE: evento {ev.get('url')} non formattato ({exc})")
-            testo += (f"- **{start:%H:%M}** · [{ev.get('name') or 'senza titolo'}]"
-                      f"(https://luma.com/{ev.get('url')})\n")
+            testo += (f"#### {start:%H:%M} · [{titolo_md(ev.get('name'))}]"
+                      f"(https://luma.com/{ev.get('url')})\n\n")
     return testo
+
 
 def main():
     first_run = not SEEN_FILE.exists()
@@ -124,10 +144,10 @@ def main():
         print(f"\nControllati {len(found)} eventi, nuovi: {len(new)}.")
         if ordinati:
             ora = datetime.now(NY)
-            titolo = (f"## Controllo del {ora.day} {MESI[ora.month - 1]} {ora.year}, "
-                      f"{ora:%H:%M} · {len(ordinati)} nuovi\n")
-            vecchio = OUT_FILE.read_text()[len(HEADER):] if OUT_FILE.exists() else ""
-            OUT_FILE.write_text(HEADER + titolo + corpo + "\n---\n\n" + vecchio)
+            titolo = (f"## 🟦 Controllo del {ora.day} {MESI[ora.month - 1]} {ora.year}, "
+                      f"{ora:%H:%M} · {len(ordinati)} nuovi\n\n")
+            vecchio = OUT_FILE.read_text().removeprefix(HEADER) if OUT_FILE.exists() else ""
+            OUT_FILE.write_text(HEADER + titolo + corpo + "---\n\n" + vecchio)
 
     SEEN_FILE.write_text(json.dumps(sorted(seen | set(found))))
 
