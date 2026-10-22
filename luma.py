@@ -75,25 +75,30 @@ def riga_evento(entry, slugs, start):
     ev = entry["event"]
     dist = miles_from_center(ev)
     dist_txt = f" · {dist:.1f} mi" if dist is not None else ""
-    hosts = ", ".join(h["name"] for h in (entry.get("hosts") or [])[:3]) or "organizzatore n/d"
+    nomi = [h.get("name") for h in (entry.get("hosts") or [])]
+    hosts = ", ".join([n for n in nomi if n][:3]) or "organizzatore n/d"
     cat = " + ".join(s.upper() for s in slugs)
     return (f"- **{start:%H:%M}** · [{ev['name']}](https://luma.com/{ev['url']})\n"
             f"  - {luogo(ev)}{dist_txt} · {cat}\n"
             f"  - {hosts} · {condizioni(entry)}\n")
 
-
 def corpo_eventi(ordinati):
     testo, giorno_prec = "", None
     for v in ordinati:
         entry = v["entry"]
-        start = inizio(entry["event"])
+        ev = entry["event"]
+        start = inizio(ev)
         if start.date() != giorno_prec:
             giorno_prec = start.date()
             testo += (f"\n### {GIORNI[start.weekday()].capitalize()} "
                       f"{start.day} {MESI[start.month - 1]}\n\n")
-        testo += riga_evento(entry, v["slugs"], start)
+        try:
+            testo += riga_evento(entry, v["slugs"], start)
+        except Exception as exc:       # un evento strano non deve fermare tutto
+            print(f"ATTENZIONE: evento {ev.get('url')} non formattato ({exc})")
+            testo += (f"- **{start:%H:%M}** · [{ev.get('name') or 'senza titolo'}]"
+                      f"(https://luma.com/{ev.get('url')})\n")
     return testo
-
 
 def main():
     first_run = not SEEN_FILE.exists()
