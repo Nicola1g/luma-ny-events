@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 23 ottobre 2026, 07:48 · 3 nuovi
+
+### 🟧 Giovedì 5 novembre
+
+#### 18:30 · [\[member-only\] CNC Router: Basic Use & Safety](https://luma.com/velqlucm)
+
+<a href="https://luma.com/velqlucm"><img src="https://images.lumacdn.com/uploads/7u/3727556d-b524-45b0-ae6c-bd99cb42ee5f.jpg" width="560" alt="[member-only] CNC Router: Basic Use &amp; Safety"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Fat Cat Fab Lab, Robert Pazdzior · a pagamento, serve approvazione, esaurito
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 17:00 · [AI Build Lab for Founders: Launch](https://luma.com/pfwdrlw3)
+
+<a href="https://luma.com/pfwdrlw3"><img src="https://images.lumacdn.com/uploads/vr/0c80d45b-0b6f-4bc3-9c7d-725fde7803eb.jpg" width="560" alt="AI Build Lab for Founders: Launch"></a>
+
+- 📍 Kaufman Management Center, New York, NY · 1.2 mi · AI
+- 👤 NYU Stern Berkley Center for Entrepreneurship · gratis, 147 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 17:00 · [AI Build Lab Finale: Pitch Night & Showcase!](https://luma.com/ur1ln7rl)
+
+<a href="https://luma.com/ur1ln7rl"><img src="https://images.lumacdn.com/uploads/ew/fa7a2ead-279f-4b8d-ab3f-6fc13516bb50.jpg" width="560" alt="AI Build Lab Finale: Pitch Night &amp; Showcase!"></a>
+
+- 📍 Kaufman Management Center, New York, NY · 1.2 mi · AI
+- 👤 NYU Stern Berkley Center for Entrepreneurship · gratis, 147 posti rimasti
+
+---
+
 ## 🟦 Controllo del 23 ottobre 2026, 01:00 · 6 nuovi
 
 ### 🟧 Sabato 24 ottobre
