@@ -1,5 +1,147 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 23 ottobre 2026, 13:15 · 16 nuovi
+
+### 🟧 Mercoledì 28 ottobre
+
+#### 12:00 · [NYC Data and Automated Workflows: Showcase. What We Built and What We Learned](https://luma.com/864qyzg8)
+
+<a href="https://luma.com/864qyzg8"><img src="https://images.lumacdn.com/uploads/m5/4d2c79ca-116b-47ba-9f8d-d77bd550088e.png" width="560" alt="NYC Data and Automated Workflows: Showcase. What We Built and What We Learned"></a>
+
+- 📍 General Assembly, New York, NY · 2.0 mi · AI
+- 👤 Rachel Yeomans · gratis
+
+#### 18:30 · [Game On: Engineering Night at Maybern](https://luma.com/ekih5hlc)
+
+<a href="https://luma.com/ekih5hlc"><img src="https://images.lumacdn.com/uploads/nl/cdd8ea9a-07a2-4c04-b606-6d68349f0799.png" width="560" alt="Game On: Engineering Night at Maybern"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · TECH
+- 👤 Brendan Carty, Nicole McPherson, Summer Schneider · gratis, serve approvazione, 46 posti rimasti
+
+### 🟧 Giovedì 29 ottobre
+
+#### 18:00 · [LaJuné McMillian: To See for Oneself](https://luma.com/fscywwqo)
+
+<a href="https://luma.com/fscywwqo"><img src="https://images.lumacdn.com/uploads/p4/e28199ed-9609-4d02-b620-2b4967ec8681.png" width="560" alt="LaJuné McMillian: To See for Oneself"></a>
+
+- 📍 bitforms gallery, New York, NY · 1.0 mi · AI
+- 👤 Steven Sacks, LaJuné · gratis
+
+### 🟧 Venerdì 30 ottobre
+
+#### 10:00 · [Founders Friday by Neo with Becky Mercer Bavli](https://luma.com/g7rriqc5)
+
+<a href="https://luma.com/g7rriqc5"><img src="https://images.lumacdn.com/uploads/4f/69cb841d-8690-4e24-bcad-36626a8ac8b4.png" width="560" alt="Founders Friday by Neo with Becky Mercer Bavli"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · TECH
+- 👤 Neo, Becky Mercer Bavli · gratis, 97 posti rimasti
+
+### 🟧 Sabato 31 ottobre
+
+#### 14:00 · [Po-Shen Loh | Raise A Thought Full Generation in the Age of AI | Flushing, NY](https://luma.com/j5o8ecrf)
+
+<a href="https://luma.com/j5o8ecrf"><img src="https://images.lumacdn.com/uploads/qq/dd5df6c9-8bbf-4602-aa6d-ec14fd77fa75.png" width="560" alt="Po-Shen Loh | Raise A Thought Full Generation in the Age of AI | Flushing, NY"></a>
+
+- 📍 Queens, NY (indirizzo visibile solo agli iscritti) · 9.5 mi · AI
+- 👤 organizzatore n/d · gratis, 127 posti rimasti
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:30 · [The Risk Before The Return: Launching Off the Resume.](https://luma.com/54xr2obc)
+
+<a href="https://luma.com/54xr2obc"><img src="https://images.lumacdn.com/uploads/nh/351a2bf3-66cb-45bc-94a4-908597f91b68.png" width="560" alt="The Risk Before The Return: Launching Off the Resume."></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 Theron McCollough, Matthew Hooper, Julia Allen · gratis, serve approvazione, 27 posti rimasti
+
+#### 19:00 · [Private Dinner: AI Model Development & Deployment in Financial Services](https://luma.com/p4oo351c)
+
+<a href="https://luma.com/p4oo351c"><img src="https://images.lumacdn.com/uploads/2v/19b90908-185f-49b8-9061-1e32b9cac9ca.jpg" width="560" alt="Private Dinner: AI Model Development &amp; Deployment in Financial Services"></a>
+
+- 📍 Jupiter, New York, NY · 3.5 mi · AI
+- 👤 Rebecca Wardell, Grady Gardner · gratis, serve approvazione
+
+### 🟧 Giovedì 5 novembre
+
+#### 12:00 · [AI, Trust, and the Future of Insurance](https://luma.com/lwhycual)
+
+<a href="https://luma.com/lwhycual"><img src="https://images.lumacdn.com/uploads/uf/f5136128-a251-4ff3-8e21-fee4c64b3d8a.jpg" width="560" alt="AI, Trust, and the Future of Insurance"></a>
+
+- 📍 Le Botaniste, New York, NY · 3.1 mi · AI
+- 👤 Swissnex in Boston and New York · gratis, serve approvazione, 97 posti rimasti
+
+### 🟧 Venerdì 6 novembre
+
+#### 13:00 · [Unf*ck the System! Complexity, Care and Creativity: Designing Better Health](https://luma.com/doiljhmy)
+
+<a href="https://luma.com/doiljhmy"><img src="https://images.lumacdn.com/uploads/a8/ae3831ee-1401-454a-a334-a52a506191e2.png" width="560" alt="Unf*ck the System! Complexity, Care and Creativity: Designing Better Health"></a>
+
+- 📍 Pratt Institute Manhattan Campus, New York, NY · 1.8 mi · TECH
+- 👤 Mars Nevada · gratis, 46 posti rimasti
+
+#### 18:30 · [Outliers Closing Party](https://luma.com/andrews-z9j8)
+
+<a href="https://luma.com/andrews-z9j8"><img src="https://images.lumacdn.com/uploads/9c/69b9871d-9aa0-4470-924c-a66b59805012.png" width="560" alt="Outliers Closing Party"></a>
+
+- 📍 Unveiled New York, Brooklyn, NY · 2.7 mi · TECH
+- 👤 Andrew Yeung, Ankur Nagpal · gratis, serve approvazione
+
+### 🟧 Lunedì 9 novembre
+
+#### 10:00 · [Monday Founders Coworking Pod](https://luma.com/mon-1109)
+
+<a href="https://luma.com/mon-1109"><img src="https://images.lumacdn.com/uploads/j0/4ed89884-e180-4f2f-8762-a6ea9f953f0c.jpg" width="560" alt="Monday Founders Coworking Pod"></a>
+
+- 📍 Moxy NYC Chelsea, New York, NY · 2.5 mi · TECH
+- 👤 organizzatore n/d · gratis
+
+### 🟧 Giovedì 12 novembre
+
+#### 18:00 · [AI for Regulated Industries - Encord](https://luma.com/k2i2rpzi)
+
+<a href="https://luma.com/k2i2rpzi"><img src="https://images.lumacdn.com/uploads/iq/517c8281-64ad-4d5b-8c84-c10c26573824.png" width="560" alt="AI for Regulated Industries - Encord"></a>
+
+- 📍 il Buco, New York, NY · 1.1 mi · AI
+- 👤 Ghali Taoussi · gratis, serve approvazione
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [Beyond Surveys Cocktail: The Next Era of Customer Experience](https://luma.com/PredictiveCX)
+
+<a href="https://luma.com/PredictiveCX"><img src="https://images.lumacdn.com/uploads/6q/16d46afd-d902-42f4-80fd-d98d37355bb0.png" width="560" alt="Beyond Surveys Cocktail: The Next Era of Customer Experience"></a>
+
+- 📍 Harriet's Rooftop, Brooklyn, NY · 0.9 mi · AI
+- 👤 Nicolas Rieul · gratis, serve approvazione, 46 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Project 2.8 Pitch Night with AllianceBernstein](https://luma.com/lbwltmk1)
+
+<a href="https://luma.com/lbwltmk1"><img src="https://images.lumacdn.com/uploads/of/2a56abb3-df15-45a7-9fe1-d718c22b8d5b.png" width="560" alt="Project 2.8 Pitch Night with AllianceBernstein"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · TECH
+- 👤 Yvonne Hou, Project 2.8, Linda Kugblenu · a pagamento, serve approvazione, 70 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 19:30 · [Founders Meet&Greet: A Toast For The Holidays](https://luma.com/su5c3bv2)
+
+<a href="https://luma.com/su5c3bv2"><img src="https://images.lumacdn.com/event-covers/4l/4c286e1d-5d4c-4f76-b1b2-a50b2f807213.jpg" width="560" alt="Founders Meet&amp;Greet: A Toast For The Holidays"></a>
+
+- 📍 Oradell, New Jersey (indirizzo visibile solo agli iscritti) · 16.5 mi · TECH
+- 👤 Asaf Wolff, Sharon Remer, Meitar NY · gratis, serve approvazione, 14 posti rimasti
+
+### 🟧 Domenica 6 dicembre
+
+#### 15:00 · [Autoformalization: A Tutorial for Everyone · Marcus Min](https://luma.com/9byfbuov)
+
+<a href="https://luma.com/9byfbuov"><img src="https://images.lumacdn.com/uploads/c8/988bf072-f657-4517-badf-8957ebb7cbb7.png" width="560" alt="Autoformalization: A Tutorial for Everyone · Marcus Min"></a>
+
+- 📍 Warren Weaver Hall (CIWW), New York, NY · 1.2 mi · AI
+- 👤 Justin Asher · gratis
+
+---
+
 ## 🟦 Controllo del 23 ottobre 2026, 07:48 · 3 nuovi
 
 ### 🟧 Giovedì 5 novembre
