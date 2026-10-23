@@ -1,5 +1,59 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 22 ottobre 2026, 20:00 · 6 nuovi
+
+### 🟧 Giovedì 5 novembre
+
+#### 08:30 · [Matcha Mornings - Founder + Investor Meetup](https://luma.com/z1r3syq3)
+
+<a href="https://luma.com/z1r3syq3"><img src="https://images.lumacdn.com/uploads/ya/af0e4e85-a980-4fd5-926a-cbce31068303.png" width="560" alt="Matcha Mornings - Founder + Investor Meetup"></a>
+
+- 📍 Fenwick & West LLP, New York, NY · 2.0 mi · TECH
+- 👤 Sonja Gould, Bridget-Marie Basile · gratis
+
+### 🟧 Venerdì 6 novembre
+
+#### 15:00 · [NYC Voice Agent Hackathon with Take2AI & Reach Capital](https://luma.com/g4pfc4rp)
+
+<a href="https://luma.com/g4pfc4rp"><img src="https://images.lumacdn.com/uploads/7x/9ea32397-47c3-4b5a-9824-e87e33678fc3.jpg" width="560" alt="NYC Voice Agent Hackathon with Take2AI &amp; Reach Capital"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.0 mi · AI
+- 👤 Reach Capital, Take2 AI · gratis, serve approvazione, 42 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 13:00 · [CUNY Graduate Center Digital Initiatives at PIT-NY Regional Hub Activation](https://luma.com/9659b5tn)
+
+<a href="https://luma.com/9659b5tn"><img src="https://images.lumacdn.com/uploads/de/415d91da-265d-439a-b065-8cb0a4ef191f.png" width="560" alt="CUNY Graduate Center Digital Initiatives at PIT-NY Regional Hub Activation"></a>
+
+- 📍 Oculus World Trade Center, New York, NY · 0.3 mi · TECH
+- 👤 CUNY PIT Lab · gratis
+
+#### 17:00 · [What Makes a Good Life? A Guided Public Discussion on AI](https://luma.com/whatmakesagoodlife-AI)
+
+<a href="https://luma.com/whatmakesagoodlife-AI"><img src="https://images.lumacdn.com/uploads/pg/699aae10-a01d-458b-9fc4-13ca7d6c4260.png" width="560" alt="What Makes a Good Life? A Guided Public Discussion on AI"></a>
+
+- 📍 526 Hudson St, New York, NY · 1.5 mi · AI
+- 👤 organizzatore n/d · gratis, 96 posti rimasti
+
+#### 18:00 · [The AI Accord:Who Owns the Future of Media? Experts in the room to help unpack questions around AI/ Creative Content & why it matters now](https://luma.com/lcreabag)
+
+<a href="https://luma.com/lcreabag"><img src="https://images.lumacdn.com/gallery-images/uf/e3669461-2913-4b97-b00a-babcdbb5f5af" width="560" alt="The AI Accord:Who Owns the Future of Media? Experts in the room to help unpack questions around AI/ Creative Content &amp; why it matters now"></a>
+
+- 📍 111 E 23rd St suite 600, New York, NY · 2.2 mi · AI
+- 👤 Jennifer Walling · gratis
+
+### 🟧 Venerdì 13 novembre
+
+#### 18:30 · [DINNER05: NYC 26](https://luma.com/1y97a8sv)
+
+<a href="https://luma.com/1y97a8sv"><img src="https://images.lumacdn.com/uploads/kw/c1c0e7ad-8e38-40d0-8937-947b8276570d.jpg" width="560" alt="DINNER05: NYC 26"></a>
+
+- 📍 Forgione, New York, NY · 0.3 mi · TECH
+- 👤 Colossus Inc., Rob Auchincloss, Jason Cerundolo · gratis, serve approvazione, 14 posti rimasti
+
+---
+
 ## Controllo del 22 ottobre 2026, 15:45 · 22 nuovi
 
 ### Giovedì 22 ottobre
