@@ -1,5 +1,52 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 23 ottobre 2026, 17:29 · 5 nuovi
+
+### 🟧 Sabato 24 ottobre
+
+#### 20:00 · [Penty Get-Together](https://luma.com/0optb41i)
+
+<a href="https://luma.com/0optb41i"><img src="https://images.unsplash.com/photo-1699225741963-5e8e15e40719?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw3fHxwZW50aG91c2V8ZW58MHx8fHwxNzkyNzc1MjU3fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Penty Get-Together"></a>
+
+- 📍 East Orange, NJ (indirizzo visibile solo agli iscritti) · 11.9 mi · TECH
+- 👤 Sophia Vinasco · gratis, serve approvazione, 20 posti rimasti
+
+### 🟧 Martedì 27 ottobre
+
+#### 19:30 · [The Healthtech Table | NYC](https://luma.com/dg04qca3)
+
+<a href="https://luma.com/dg04qca3"><img src="https://images.lumacdn.com/uploads/af/696df1cd-441f-4fc9-b0c0-b3bb2220232a.png" width="560" alt="The Healthtech Table | NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · TECH
+- 👤 Isaac Saul Kassab, Sophie Kanter, Monty Ngan · gratis, serve approvazione, 10 posti rimasti
+
+#### 20:00 · [Tech Leader Premium Series - New York City (Detroit Pistons @ New York Knicks)](https://luma.com/revelo-premium-new-york-city-102726)
+
+<a href="https://luma.com/revelo-premium-new-york-city-102726"><img src="https://images.lumacdn.com/api-uploads/zc/b0529f5f-6630-405d-8038-990c37024eb1.png" width="560" alt="Tech Leader Premium Series - New York City (Detroit Pistons @ New York Knicks)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · TECH
+- 👤 George Okafor · gratis, serve approvazione, esaurito
+
+### 🟧 Giovedì 29 ottobre
+
+#### 18:00 · [ROS Meetup NYC](https://luma.com/r42mzi6r)
+
+<a href="https://luma.com/r42mzi6r"><img src="https://images.lumacdn.com/uploads/ja/bb895837-75ad-4a16-a8d6-7f9ba6ea025f.png" width="560" alt="ROS Meetup NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 Kat Scott · gratis, 155 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Spark & Spirits NYC: Data & AI happy hour](https://luma.com/swgsqkh4)
+
+<a href="https://luma.com/swgsqkh4"><img src="https://images.lumacdn.com/uploads/eo/d4070c2f-7bb0-4d05-bb79-5749167d7f5e.png" width="560" alt="Spark &amp; Spirits NYC: Data &amp; AI happy hour"></a>
+
+- 📍 Mercado Little Spain, New York, NY · 2.8 mi · AI
+- 👤 Kfir Shapira, Roy Daniel · gratis, serve approvazione, 44 posti rimasti
+
+---
+
 ## 🟦 Controllo del 23 ottobre 2026, 13:15 · 16 nuovi
 
 ### 🟧 Mercoledì 28 ottobre
