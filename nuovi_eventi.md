@@ -1,5 +1,61 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 23 ottobre 2026, 01:00 · 6 nuovi
+
+### 🟧 Sabato 24 ottobre
+
+#### 10:00 · [Onlu Newsroom vol.1](https://luma.com/cvo992fm)
+
+<a href="https://luma.com/cvo992fm"><img src="https://images.lumacdn.com/uploads/r9/3e2f5c04-7ed3-4cec-86dc-a0ca7cb6e712.jpg" width="560" alt="Onlu Newsroom vol.1"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · AI
+- 👤 Onlu · a pagamento, serve approvazione, 7 posti rimasti
+
+### 🟧 Martedì 3 novembre
+
+#### 12:00 · [PEF & Friends GEO Workshop](https://luma.com/9kmoiah1)
+
+<a href="https://luma.com/9kmoiah1"><img src="https://images.lumacdn.com/uploads/7u/e04eba26-1e37-4311-8991-6a77b6c100d6.png" width="560" alt="PEF &amp; Friends GEO Workshop"></a>
+
+- 📍 Studio by Tishman Speyer, New York, NY · 3.1 mi · AI
+- 👤 Kevin Lee · gratis, serve approvazione, 15 posti rimasti
+
+### 🟧 Mercoledì 4 novembre
+
+#### 17:30 · [TWC NYC General Meeting](https://luma.com/q6486bip)
+
+<a href="https://luma.com/q6486bip"><img src="https://images.lumacdn.com/uploads/8s/a092a5ae-8321-4734-97ba-a2da6b349ded.png" width="560" alt="TWC NYC General Meeting"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.4 mi · TECH
+- 👤 Tech Workers Coalition NY · gratis, 26 posti rimasti
+
+### 🟧 Giovedì 5 novembre
+
+#### 16:00 · [SuperSessions 26 | New York City](https://luma.com/chxs0idh)
+
+<a href="https://luma.com/chxs0idh"><img src="https://images.lumacdn.com/uploads/nq/34041469-9295-42f1-ba5d-943fc7247157.png" width="560" alt="SuperSessions 26 | New York City"></a>
+
+- 📍 32 W 48th St, New York, NY · 3.4 mi · AI
+- 👤 Matthew Lasker, Saira Rahman · gratis, serve approvazione
+
+#### 18:30 · [SuperCouncil 26 | New York City](https://luma.com/awhzcy1t)
+
+<a href="https://luma.com/awhzcy1t"><img src="https://images.lumacdn.com/uploads/mi/3453f76b-d371-41ba-ad1b-c26f8e39e609.png" width="560" alt="SuperCouncil 26 | New York City"></a>
+
+- 📍 Fogo de Chão Brazilian Steakhouse, New York, NY · 3.6 mi · AI
+- 👤 Matthew Lasker, Saira Rahman · gratis, serve approvazione, esaurito
+
+### 🟧 Mercoledì 18 novembre
+
+#### 17:00 · [AI Build Lab for Founders: Build](https://luma.com/q3n5hmt1)
+
+<a href="https://luma.com/q3n5hmt1"><img src="https://images.lumacdn.com/uploads/8w/c0ca4e26-5228-4284-a1eb-35b971256ae3.jpg" width="560" alt="AI Build Lab for Founders: Build"></a>
+
+- 📍 40 W 4th St, New York, NY · 1.2 mi · AI
+- 👤 NYU Stern Berkley Center for Entrepreneurship · gratis, 147 posti rimasti
+
+---
+
 ## 🟦 Controllo del 22 ottobre 2026, 20:00 · 6 nuovi
 
 ### 🟧 Giovedì 5 novembre
