@@ -1,5 +1,34 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 24 ottobre 2026, 19:21 · 3 nuovi
+
+### 🟧 Mercoledì 4 novembre
+
+#### 09:30 · [Wednesday Coworking - Founders, Builders, Creatives, Researchers, and Supporters](https://luma.com/wed-1104)
+
+<a href="https://luma.com/wed-1104"><img src="https://images.lumacdn.com/uploads/m2/d4d3e0eb-b1c1-43d5-9dd2-f5e9e1ba3e8b.jpg" width="560" alt="Wednesday Coworking - Founders, Builders, Creatives, Researchers, and Supporters"></a>
+
+- 📍 Moxy NYC Lower East Side, New York, New York · 0.8 mi · TECH
+- 👤 organizzatore n/d · gratis
+
+#### 12:00 · [Propel Demo Day · Innovation in Public Cohort Showcase](https://luma.com/propeldemoday)
+
+<a href="https://luma.com/propeldemoday"><img src="https://images.lumacdn.com/gallery-images/3y/6bf5fa4e-7fa0-40dd-b7b3-dee5d83d276d.png" width="560" alt="Propel Demo Day · Innovation in Public Cohort Showcase"></a>
+
+- 📍 The Wilson, New York, NY · 2.4 mi · TECH
+- 👤 Stephen Michael · gratis
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [The Agentic Buyer: Networking Mixer & Panel](https://luma.com/allthings-99kk)
+
+<a href="https://luma.com/allthings-99kk"><img src="https://images.lumacdn.com/uploads/hf/f2f6db4c-7c8b-434c-92f6-b6d2e5b81751.png" width="560" alt="The Agentic Buyer: Networking Mixer &amp; Panel"></a>
+
+- 📍 The Yard: Herald Square Coworking Office Space Manhattan, New York, NY · 2.6 mi · AI
+- 👤 Christian Robinson, Alberto Apodaca, Nina · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 24 ottobre 2026, 16:56 · 4 nuovi
 
 ### 🟧 Mercoledì 28 ottobre
