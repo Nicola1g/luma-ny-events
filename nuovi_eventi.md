@@ -1,5 +1,79 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 24 ottobre 2026, 00:46 · 8 nuovi
+
+### 🟧 Sabato 24 ottobre
+
+#### 11:00 · [Spooky Civic AI Hackathon: Build Weekend](https://luma.com/onzzmytl)
+
+<a href="https://luma.com/onzzmytl"><img src="https://images.lumacdn.com/uploads/5p/182a7a53-14f8-4307-a1cc-714f47c97b8b.png" width="560" alt="Spooky Civic AI Hackathon: Build Weekend"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · AI
+- 👤 Maria Ashby, Sahar Mor (Bond AI), The AI Collective · gratis, serve approvazione
+
+### 🟧 Lunedì 26 ottobre
+
+#### 18:30 · [You Built It. Now Get Users: GTM Strategies That Actually Work](https://luma.com/afp-get-users-gtm)
+
+<a href="https://luma.com/afp-get-users-gtm"><img src="https://images.lumacdn.com/uploads/tk/ef8ef29b-add3-4f80-9190-9e003c0714cd.png" width="560" alt="You Built It. Now Get Users: GTM Strategies That Actually Work"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · TECH
+- 👤 Alisha Outridge · a pagamento
+
+### 🟧 Mercoledì 28 ottobre
+
+#### 18:30 · [iMessage Agent Founder Pitch @Corgi](https://luma.com/photonhq-k0ni)
+
+<a href="https://luma.com/photonhq-k0ni"><img src="https://images.lumacdn.com/uploads/qa/73fd3fd8-88fb-40f1-92ca-9e4afffbe308.jpg" width="560" alt="iMessage Agent Founder Pitch @Corgi"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · AI
+- 👤 Julie Chen, Daniel Tian, jamie · gratis, serve approvazione, 187 posti rimasti
+
+### 🟧 Sabato 31 ottobre
+
+#### 14:00 · [Solo Unicorn Roundtable · Series 05 | AI at Work](https://luma.com/b596n8vw)
+
+<a href="https://luma.com/b596n8vw"><img src="https://images.lumacdn.com/uploads/f7/a1d316a1-11ed-4c60-b808-e8e46c020588.png" width="560" alt="Solo Unicorn Roundtable · Series 05 | AI at Work"></a>
+
+- 📍 349 5th Ave, New York, NY · 2.7 mi · AI
+- 👤 「一人独角兽」俱乐部 SoloUnicorn Club, Jessica · gratis, serve approvazione, 11 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 13:00 · [The Human Advantage: Building Startups in the Age of AI](https://luma.com/2wtejsyq)
+
+<a href="https://luma.com/2wtejsyq"><img src="https://images.lumacdn.com/gallery-images/kq/f2ffdd00-cfd5-4956-8a0a-66d57af05754.png" width="560" alt="The Human Advantage: Building Startups in the Age of AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 7.8 mi · AI
+- 👤 Lang Center · gratis
+
+#### 18:00 · [The Art of Thinking Differently](https://luma.com/sitatldf)
+
+<a href="https://luma.com/sitatldf"><img src="https://images.lumacdn.com/uploads/mt/01c6c105-c25a-42a8-82bf-1c3018bae93d.png" width="560" alt="The Art of Thinking Differently"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.4 mi · TECH
+- 👤 Asaf Wolff, Sara Amado, Dror Dotan · gratis, serve approvazione, 30 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 17:00 · [The Next Wave: AI and the Future of Ocean Conservation, with Ocean Agentics](https://luma.com/AI-OceanConservation)
+
+<a href="https://luma.com/AI-OceanConservation"><img src="https://images.lumacdn.com/uploads/vg/f368ab27-da81-453e-b6f3-9b911cc814e2.png" width="560" alt="The Next Wave: AI and the Future of Ocean Conservation, with Ocean Agentics"></a>
+
+- 📍 526 Hudson St, New York, NY · 1.5 mi · AI
+- 👤 organizzatore n/d · gratis, 97 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Shinola x North.cloud](https://luma.com/north-te5m)
+
+<a href="https://luma.com/north-te5m"><img src="https://images.lumacdn.com/uploads/ju/2a890b87-7440-488b-984b-16c65dde9485.png" width="560" alt="Shinola x North.cloud"></a>
+
+- 📍 177 Franklin St, New York, NY · 0.5 mi · AI
+- 👤 Sara Gharnit, Gopal Trivedi, Alekya · gratis, serve approvazione, 17 posti rimasti
+
+---
+
 ## 🟦 Controllo del 23 ottobre 2026, 17:29 · 5 nuovi
 
 ### 🟧 Sabato 24 ottobre
