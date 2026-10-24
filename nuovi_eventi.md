@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 24 ottobre 2026, 12:02 · 3 nuovi
+
+### 🟧 Sabato 24 ottobre
+
+#### 10:00 · [AI Collusion Research Sprint 2026 - New York City - Apart Research](https://luma.com/ai-collusion-research-sprint-2026-nyc)
+
+<a href="https://luma.com/ai-collusion-research-sprint-2026-nyc"><img src="https://images.lumacdn.com/api-uploads/h4/a3656e2d-a28e-418a-9593-6ac543b8b85b.png" width="560" alt="AI Collusion Research Sprint 2026 - New York City - Apart Research"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Apart Research, CB, Jessie Hsia · gratis
+
+### 🟧 Giovedì 29 ottobre
+
+#### 19:00 · [NeuroNYC Academic Panel + Happy Hour: From AI to Brain Repair and Back](https://luma.com/7umjxaa5)
+
+<a href="https://luma.com/7umjxaa5"><img src="https://images.lumacdn.com/event-covers/a9/90392a8c-9430-48eb-a278-04b5a47ed3f2.jpg" width="560" alt="NeuroNYC Academic Panel + Happy Hour: From AI to Brain Repair and Back"></a>
+
+- 📍 Kings County, New York (indirizzo visibile solo agli iscritti) · 2.8 mi · AI
+- 👤 NeuroNYC, Saar Lively, Fargol · gratis, serve approvazione, 91 posti rimasti
+
+### 🟧 Martedì 3 novembre
+
+#### 18:00 · [Sobremesa No. 1: Human in the Loop](https://luma.com/k5wb9haq)
+
+<a href="https://luma.com/k5wb9haq"><img src="https://images.lumacdn.com/uploads/xa/0920a11a-6cae-42dc-b695-9e7409b6cbab.png" width="560" alt="Sobremesa No. 1: Human in the Loop"></a>
+
+- 📍 Fabrik NYC, New York, NY · 0.7 mi · AI
+- 👤 Clau Romero · gratis, serve approvazione, 12 posti rimasti
+
+---
+
 ## 🟦 Controllo del 24 ottobre 2026, 00:46 · 8 nuovi
 
 ### 🟧 Sabato 24 ottobre
