@@ -1,5 +1,45 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 24 ottobre 2026, 16:56 · 4 nuovi
+
+### 🟧 Mercoledì 28 ottobre
+
+#### 08:00 · [Coffee Circle with Daring Ventures](https://luma.com/yscf6u4w)
+
+<a href="https://luma.com/yscf6u4w"><img src="https://images.lumacdn.com/uploads/k1/d6b78ddb-69af-4d14-9c3c-6bf0093a7f10.png" width="560" alt="Coffee Circle with Daring Ventures"></a>
+
+- 📍 The Hugh, New York, NY · 3.7 mi · TECH
+- 👤 Maddi Holman · gratis
+
+### 🟧 Sabato 31 ottobre
+
+#### 09:00 · [Founders Running Club :: New York 🇺🇸](https://luma.com/wsf4r70w)
+
+<a href="https://luma.com/wsf4r70w"><img src="https://images.lumacdn.com/uploads/4s/10c10d0a-ec05-4562-9a99-735db950fc28.jpg" width="560" alt="Founders Running Club :: New York 🇺🇸"></a>
+
+- 📍 Abingdon Square, New York, New York · 1.7 mi · TECH
+- 👤 Founders Running Club, George Levin, Pasha · gratis
+
+### 🟧 Venerdì 6 novembre
+
+#### 11:30 · [Level Up With Lovable](https://luma.com/35iuoq3d)
+
+<a href="https://luma.com/35iuoq3d"><img src="https://images.lumacdn.com/uploads/sn/208dd9f5-0e9c-4cf4-b937-a912e95280fc.png" width="560" alt="Level Up With Lovable"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 Yuna Chu · gratis, serve approvazione
+
+### 🟧 Giovedì 7 gennaio
+
+#### 17:00 · [Beyond the Backtest: AI, Trading Strategies & the Research Behind Them](https://luma.com/2ad2xzcw)
+
+<a href="https://luma.com/2ad2xzcw"><img src="https://images.lumacdn.com/uploads/yx/d991b24d-3f0e-4747-8604-0ece65e0b8b1.png" width="560" alt="Beyond the Backtest: AI, Trading Strategies &amp; the Research Behind Them"></a>
+
+- 📍 Community Classrooms at Pier 57, New York, NY · 2.1 mi · AI
+- 👤 AI Velocity Trading · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 24 ottobre 2026, 12:02 · 3 nuovi
 
 ### 🟧 Sabato 24 ottobre
