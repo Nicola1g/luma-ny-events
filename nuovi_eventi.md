@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 25 ottobre 2026, 00:52 · 1 nuovi
+
+### 🟧 Martedì 27 ottobre
+
+#### 17:00 · [Tech@NYU Hackday x Rho: Startup Pitch Night](https://luma.com/o9rmldcr)
+
+<a href="https://luma.com/o9rmldcr"><img src="https://images.lumacdn.com/uploads/va/7146a650-00c4-40a2-8772-d687be39e380.jpg" width="560" alt="Tech@NYU Hackday x Rho: Startup Pitch Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 Pope Cruz, Charice Huang, Tech@NYU · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 24 ottobre 2026, 19:21 · 3 nuovi
 
 ### 🟧 Mercoledì 4 novembre
