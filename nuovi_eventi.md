@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 25 ottobre 2026, 16:56 · 3 nuovi
+
+### 🟧 Mercoledì 11 novembre
+
+#### 17:30 · [Social Selling: Building Your Own Brand \[Curricular Event\]](https://luma.com/cp0xwxpe)
+
+<a href="https://luma.com/cp0xwxpe"><img src="https://images.lumacdn.com/uploads/uz/df8f7a2a-f849-4b60-b0e7-0389cc2ccf3c.jpg" width="560" alt="Social Selling: Building Your Own Brand [Curricular Event]"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 2.7 mi · TECH
+- 👤 Mercan Topkara, Ngozi Odita, SLP NYC Alumni Engagement Committee · gratis, serve approvazione, 62 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 17:00 · [AI/ML Lecture & Networking @ Intuit](https://luma.com/kc7iwng2)
+
+<a href="https://luma.com/kc7iwng2"><img src="https://images.lumacdn.com/uploads/0f/bc83780f-294d-4869-853a-e2f8b57a77f5.png" width="560" alt="AI/ML Lecture &amp; Networking @ Intuit"></a>
+
+- 📍 Intuit Inc, New York, NY · 1.5 mi · AI
+- 👤 Keifer Lee · gratis, serve approvazione, 145 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:30 · [Pitch Roast Live](https://luma.com/pitchroastnov)
+
+<a href="https://luma.com/pitchroastnov"><img src="https://images.lumacdn.com/event-covers/kh/fd2da85e-a5b4-41cd-86dd-9b0106c4d45e" width="560" alt="Pitch Roast Live"></a>
+
+- 📍 Caveat, New York, New York · 1.3 mi · TECH
+- 👤 Noah Obstfeld · a pagamento, 124 posti rimasti
+
+---
+
 ## 🟦 Controllo del 25 ottobre 2026, 12:31 · 4 nuovi
 
 ### 🟧 Lunedì 9 novembre
