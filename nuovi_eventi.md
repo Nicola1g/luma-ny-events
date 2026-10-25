@@ -1,5 +1,43 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 25 ottobre 2026, 12:31 · 4 nuovi
+
+### 🟧 Lunedì 9 novembre
+
+#### 15:00 · [EigenQ Executive Forum: A New Reality of Financial Cyber Defense](https://luma.com/ugwzk19i)
+
+<a href="https://luma.com/ugwzk19i"><img src="https://images.lumacdn.com/uploads/td/15f3453b-8b3d-4211-8d11-de529d48d039.png" width="560" alt="EigenQ Executive Forum: A New Reality of Financial Cyber Defense"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.3 mi · TECH
+- 👤 EigenQ · gratis, serve approvazione
+
+### 🟧 Mercoledì 11 novembre
+
+#### 12:30 · [Finding Your First Technical Partner: Co-Founder or First Hire?](https://luma.com/qksihyix)
+
+<a href="https://luma.com/qksihyix"><img src="https://images.lumacdn.com/gallery-images/6v/8eb55214-a49e-4cae-ad8a-9187371c15cd.png" width="560" alt="Finding Your First Technical Partner: Co-Founder or First Hire?"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 7.7 mi · TECH
+- 👤 Lang Center · gratis
+
+#### 17:30 · [The future of human-AI collaboration hosted by Moody Pines.](https://luma.com/jofo9ilo)
+
+<a href="https://luma.com/jofo9ilo"><img src="https://images.lumacdn.com/uploads/ie/94863729-a4cc-480d-8939-e9796a8e5789.png" width="560" alt="The future of human-AI collaboration hosted by Moody Pines."></a>
+
+- 📍 Tatiana by Kwame Onwuachi, New York, NY · 4.3 mi · AI
+- 👤 Monika Podsiadlo, Andrew Rolfsen · gratis, serve approvazione, 16 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:30 · [Future of Storytelling Salon](https://luma.com/branddinner)
+
+<a href="https://luma.com/branddinner"><img src="https://images.lumacdn.com/uploads/9y/d46b710d-5de7-4771-8b92-d98a1d9bdbc6.png" width="560" alt="Future of Storytelling Salon"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · AI
+- 👤 Andrew Yeung, Alexander T, Josh · gratis, serve approvazione, 11 posti rimasti
+
+---
+
 ## 🟦 Controllo del 25 ottobre 2026, 00:52 · 1 nuovi
 
 ### 🟧 Martedì 27 ottobre
