@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 26 ottobre 2026, 09:14 · 3 nuovi
+
+### 🟧 Mercoledì 11 novembre
+
+#### 14:00 · [Notion Build Bar NYC](https://luma.com/buildbar-nyc-nov)
+
+<a href="https://luma.com/buildbar-nyc-nov"><img src="https://images.lumacdn.com/uploads/ki/29a86cdc-bdbd-4ec3-aff1-2e01fefe6bd9.png" width="560" alt="Notion Build Bar NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.9 mi · TECH
+- 👤 Nancy Chen · gratis, serve approvazione
+
+### 🟧 Giovedì 12 novembre
+
+#### 18:00 · [Third Space · Nature-Inspired Tech Founders Apero by Anima · NYC](https://luma.com/mzl0crhq)
+
+<a href="https://luma.com/mzl0crhq"><img src="https://images.lumacdn.com/uploads/37/e44264a3-30c2-4f0c-aca5-753cc0678faa.jpg" width="560" alt="Third Space · Nature-Inspired Tech Founders Apero by Anima · NYC"></a>
+
+- 📍 Gide Loyrette Nouel LLP, New York, NY · 3.4 mi · TECH
+- 👤 Sandra Rey, Cassandra DELAGE · gratis, serve approvazione, 28 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Solo Unicorn: AI-Native Demo Night](https://luma.com/oy4ad0qp)
+
+<a href="https://luma.com/oy4ad0qp"><img src="https://images.lumacdn.com/uploads/02/0283b172-d628-463c-8b2f-aaa9983b3cf5.png" width="560" alt="Solo Unicorn: AI-Native Demo Night"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · AI
+- 👤 Solo Unicorn Club, Jessica, Linda · gratis, serve approvazione, 77 posti rimasti
+
+---
+
 ## 🟦 Controllo del 26 ottobre 2026, 00:56 · 3 nuovi
 
 ### 🟧 Domenica 1 novembre
