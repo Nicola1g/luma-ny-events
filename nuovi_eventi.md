@@ -1,5 +1,211 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 26 ottobre 2026, 16:35 · 24 nuovi
+
+### 🟧 Martedì 27 ottobre
+
+#### 09:30 · [HR Brunch & Learn: AI Tools + 2027 Benefits Roundtable](https://luma.com/october-hr-brunch-and-learn)
+
+<a href="https://luma.com/october-hr-brunch-and-learn"><img src="https://images.lumacdn.com/uploads/9y/166d72d0-08ce-473e-8f3f-2d3a0e8afedf.png" width="560" alt="HR Brunch &amp; Learn: AI Tools + 2027 Benefits Roundtable"></a>
+
+- 📍 The Landing, New York, NY · 2.8 mi · AI
+- 👤 Tim Frazier · gratis, serve approvazione, 42 posti rimasti
+
+### 🟧 Giovedì 29 ottobre
+
+#### 10:00 · [The Warehouse: Tech Coworking](https://luma.com/eztqz93o)
+
+<a href="https://luma.com/eztqz93o"><img src="https://images.lumacdn.com/uploads/d3/e05069fb-2293-4668-a5a8-5893526a3eca.png" width="560" alt="The Warehouse: Tech Coworking"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 Celia Davis · gratis
+
+#### 19:00 · [GreyMatter Dinner: AI and the Future of mental health](https://luma.com/y9kw54hy)
+
+<a href="https://luma.com/y9kw54hy"><img src="https://images.lumacdn.com/uploads/28/eba2c421-7139-48e7-aeeb-5875330f03bd.jpg" width="560" alt="GreyMatter Dinner: AI and the Future of mental health"></a>
+
+- 📍 Society Cafe, New York, NY · 1.7 mi · AI
+- 👤 Natalie Bartlett, Andrew Barr, Love Carang · gratis, serve approvazione
+
+### 🟧 Domenica 1 novembre
+
+#### 15:00 · [Informationbanker Fintech & AI networking walk](https://luma.com/u2aue20h)
+
+<a href="https://luma.com/u2aue20h"><img src="https://images.lumacdn.com/uploads/sq/c67b3d4f-be58-455e-ab4b-f30b6079aa1b.jpg" width="560" alt="Informationbanker Fintech &amp; AI networking walk"></a>
+
+- 📍 15 Broad St, New York, New York · 0.5 mi · AI
+- 👤 Rutger van Faassen, Benji Schwartz, Rohit Khanna · gratis
+
+### 🟧 Lunedì 2 novembre
+
+#### 17:00 · [Beyond Mapping: The Convergence of GIS and Asset Management](https://luma.com/pj3yelxk)
+
+<a href="https://luma.com/pj3yelxk"><img src="https://images.lumacdn.com/uploads/xf/c26b8bb8-6aaa-492f-97f4-2694c3f5bee1.png" width="560" alt="Beyond Mapping: The Convergence of GIS and Asset Management"></a>
+
+- 📍 285 Madison Ave, New York, NY · 3.0 mi · TECH
+- 👤 GISMO NYC · gratis, serve approvazione, 27 posti rimasti
+
+### 🟧 Martedì 3 novembre
+
+#### 17:30 · [AIMLC Meetup: Did AI Broke The Navier-Stokes Equations?](https://luma.com/zshgy0bc)
+
+<a href="https://luma.com/zshgy0bc"><img src="https://images.lumacdn.com/uploads/l3/fe203239-61ff-4189-9957-5d849390d245.png" width="560" alt="AIMLC Meetup: Did AI Broke The Navier-Stokes Equations?"></a>
+
+- 📍 11 W 19th St, New York, NY · 2.0 mi · AI
+- 👤 Vladimir Eremin · gratis
+
+#### 18:00 · [Mobile App Build Night @Corgi Cafe](https://luma.com/ro1mshjx)
+
+<a href="https://luma.com/ro1mshjx"><img src="https://images.lumacdn.com/uploads/p3/71c5b231-981c-4bc8-9c01-bbb220765a17.png" width="560" alt="Mobile App Build Night @Corgi Cafe"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · AI
+- 👤 Samuel Klacman, Maddie, Ella Molony Cook · gratis, serve approvazione, 110 posti rimasti
+
+### 🟧 Mercoledì 4 novembre
+
+#### 14:00 · [AEG NY Affordability & Grid Optimization Task Force Roundtable with NYPA](https://luma.com/ny26q3-task-force)
+
+<a href="https://luma.com/ny26q3-task-force"><img src="https://images.lumacdn.com/uploads/j9/d1b2ddcd-3ee3-4f76-9fb8-19db4b8af190.png" width="560" alt="AEG NY Affordability &amp; Grid Optimization Task Force Roundtable with NYPA"></a>
+
+- 📍 Kirkland & Ellis LLP, New York, NY · 3.7 mi · TECH
+- 👤 organizzatore n/d · gratis, serve approvazione, 18 posti rimasti
+
+#### 17:00 · [IV Accelerator Demo Day | Cohort I](https://luma.com/j8h3isuk)
+
+<a href="https://luma.com/j8h3isuk"><img src="https://images.lumacdn.com/uploads/u6/ec5bf674-5afa-4238-819c-4ec26977acd7.png" width="560" alt="IV Accelerator Demo Day | Cohort I"></a>
+
+- 📍 Casa Cece, New York, NY · 2.9 mi · AI
+- 👤 Doug Nissinoff · gratis, serve approvazione
+
+#### 18:00 · [Pizza & Build: Mobile App Hackathon](https://luma.com/w8nxixi0)
+
+<a href="https://luma.com/w8nxixi0"><img src="https://images.lumacdn.com/uploads/4r/60fcd679-0790-4b81-bcea-921838959533.png" width="560" alt="Pizza &amp; Build: Mobile App Hackathon"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 Samuel Klacman, Ella Molony Cook, katie donham · gratis, serve approvazione, 112 posti rimasti
+
+### 🟧 Giovedì 5 novembre
+
+#### 07:30 · [Within Walk for Female Founders](https://luma.com/wdffruph)
+
+<a href="https://luma.com/wdffruph"><img src="https://images.lumacdn.com/uploads/os/ac81f4ce-eb29-4002-a9c1-3424df9be20e.png" width="560" alt="Within Walk for Female Founders"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.5 mi · TECH
+- 👤 Roslyn McLarty · gratis
+
+### 🟧 Lunedì 9 novembre
+
+#### 18:00 · [UXC Design Week | Day 1: Idea2Launch](https://luma.com/hbxbdqo2)
+
+<a href="https://luma.com/hbxbdqo2"><img src="https://images.lumacdn.com/uploads/iw/78f5ab39-4cbf-41d3-a8bf-60a922617de8.png" width="560" alt="UXC Design Week | Day 1: Idea2Launch"></a>
+
+- 📍 NYU 370 Jay Street, Brooklyn, NY · 1.7 mi · AI
+- 👤 UXC NYU · gratis
+
+#### 18:30 · [Women + AI NYC: The First Dinner](https://luma.com/vn5a6mm4)
+
+<a href="https://luma.com/vn5a6mm4"><img src="https://images.lumacdn.com/uploads/9f/ec8c1dc2-3335-4c77-b8fb-06606343cfc4.png" width="560" alt="Women + AI NYC: The First Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 kylee lessard, Niki Shetty, Sarah Gibbons · a pagamento, serve approvazione, 23 posti rimasti
+
+### 🟧 Martedì 10 novembre
+
+#### 17:30 · [UXC Design Week | Day 2: Craft2Code](https://luma.com/tlppv7j3)
+
+<a href="https://luma.com/tlppv7j3"><img src="https://images.lumacdn.com/uploads/o2/7afd36e9-a503-4531-8957-e91f786bc0a7.png" width="560" alt="UXC Design Week | Day 2: Craft2Code"></a>
+
+- 📍 NYU 370 Jay Street, Brooklyn, NY · 1.7 mi · AI
+- 👤 UXC NYU · gratis
+
+### 🟧 Mercoledì 11 novembre
+
+#### 17:00 · [Female Founders and Funders](https://luma.com/fierce-tqat)
+
+<a href="https://luma.com/fierce-tqat"><img src="https://images.lumacdn.com/uploads/kt/9bd67d8a-282c-40af-9b44-02b9752482bd.jpg" width="560" alt="Female Founders and Funders"></a>
+
+- 📍 Luminary, New York, NY · 2.5 mi · TECH
+- 👤 Natalie Boykoff · a pagamento
+
+#### 17:30 · [UXC Design Week | Day 3: Project2Post](https://luma.com/iokee67n)
+
+<a href="https://luma.com/iokee67n"><img src="https://images.lumacdn.com/uploads/6p/c145d70a-0dda-4c5d-8df1-4cef757cd7de.png" width="560" alt="UXC Design Week | Day 3: Project2Post"></a>
+
+- 📍 NYU 370 Jay Street, Brooklyn, NY · 1.7 mi · TECH
+- 👤 UXC NYU · gratis
+
+### 🟧 Giovedì 12 novembre
+
+#### 12:15 · [The Domestic Machine: A History of Knitting Machines & The Community's Open-Source Hardware Ethos](https://luma.com/5uszu961)
+
+<a href="https://luma.com/5uszu961"><img src="https://images.lumacdn.com/uploads/rf/8583127b-3cc1-4d37-8f85-7e50ff9e95c8.png" width="560" alt="The Domestic Machine: A History of Knitting Machines &amp; The Community&#x27;s Open-Source Hardware Ethos"></a>
+
+- 📍 Zahn Innovation Center at The City College of New York, New York, New York · 8.0 mi · TECH
+- 👤 Zahn Innovation Center at CCNY · gratis
+
+### 🟧 Domenica 15 novembre
+
+#### 13:00 · [The Deployment Room: 6 Active Funds, Funding Founders (Seed to Series B) - November 15th](https://luma.com/Lunchseries4)
+
+<a href="https://luma.com/Lunchseries4"><img src="https://images.lumacdn.com/uploads/ob/26c20603-f529-4f1e-955d-8278c6f58743.jpg" width="560" alt="The Deployment Room: 6 Active Funds, Funding Founders (Seed to Series B) - November 15th"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · TECH
+- 👤 Dylan Oriundo · a pagamento, serve approvazione, 36 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 16:00 · [NYC Tech Leaders Meetup + Repack for Impact](https://luma.com/o9dumcp2)
+
+<a href="https://luma.com/o9dumcp2"><img src="https://images.lumacdn.com/uploads/3t/7a845815-c7cc-43ed-aad7-1fd9e04a3200.jpg" width="560" alt="NYC Tech Leaders Meetup + Repack for Impact"></a>
+
+- 📍 Rescuing Leftover Cuisine, New York, NY · 0.6 mi · TECH
+- 👤 Chad Pytel, Stephanie Kuroda · gratis, serve approvazione, 9 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 17:30 · [Treehub AI x Health Pitch Night NYC](https://luma.com/nl4iy17g)
+
+<a href="https://luma.com/nl4iy17g"><img src="https://images.lumacdn.com/api-uploads/gy/d649788b-4db6-429f-9dbe-9e9b604e02ba.png" width="560" alt="Treehub AI x Health Pitch Night NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.1 mi · AI
+- 👤 Treehub, Brittany Sigler · gratis, serve approvazione
+
+#### 18:45 · [Meticulous: eng leads @ quality meats](https://luma.com/cg48q75v)
+
+<a href="https://luma.com/cg48q75v"><img src="https://images.lumacdn.com/uploads/ew/3a4a5abf-a802-4832-aafb-f7e3e70f48e2.png" width="560" alt="Meticulous: eng leads @ quality meats"></a>
+
+- 📍 Quality Meats, New York, NY · 3.9 mi · TECH
+- 👤 Young Kim · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Venerdì 20 novembre
+
+#### 17:00 · [Worn: Smart Glasses Hackathon](https://luma.com/smart-glass-hack-nyc)
+
+<a href="https://luma.com/smart-glass-hack-nyc"><img src="https://images.lumacdn.com/uploads/6w/94395fb5-f570-45e7-9958-28e68cdff593.jpg" width="560" alt="Worn: Smart Glasses Hackathon"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.9 mi · TECH
+- 👤 Somya Gupta, Stephen Jin, Olivia Iarmak · gratis, serve approvazione
+
+### 🟧 Domenica 22 novembre
+
+#### 09:00 · [Non-Slop Hackathon | Pangram x Nous Research x Reducto](https://luma.com/enrexhqq)
+
+<a href="https://luma.com/enrexhqq"><img src="https://images.lumacdn.com/uploads/ls/164d395e-b240-4775-adca-57566520e207.png" width="560" alt="Non-Slop Hackathon | Pangram x Nous Research x Reducto"></a>
+
+- 📍 25 Flatbush Ave, Brooklyn, NY · 2.2 mi · AI
+- 👤 Pangram Labs, witcheer x, Nous Research · gratis, serve approvazione, 47 posti rimasti
+
+### 🟧 Domenica 6 dicembre
+
+#### 13:00 · [Breaking Walled Gardens](https://luma.com/m5ozspht)
+
+<a href="https://luma.com/m5ozspht"><img src="https://images.lumacdn.com/uploads/qr/d0e1eed6-9de5-4055-80be-288dd1686d68.png" width="560" alt="Breaking Walled Gardens"></a>
+
+- 📍 Index Greenpoint, Brooklyn, NY · 3.0 mi · TECH
+- 👤 sam · a pagamento, 26 posti rimasti
+
+---
+
 ## 🟦 Controllo del 26 ottobre 2026, 09:14 · 3 nuovi
 
 ### 🟧 Mercoledì 11 novembre
