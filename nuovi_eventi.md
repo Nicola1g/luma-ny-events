@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 26 ottobre 2026, 00:56 · 3 nuovi
+
+### 🟧 Domenica 1 novembre
+
+#### 15:00 · [Open Session](https://luma.com/9wtz3vhs)
+
+<a href="https://luma.com/9wtz3vhs"><img src="https://images.lumacdn.com/uploads/im/9e05d7c5-3c89-4ab6-96a5-0b7bc4eeb9c3.png" width="560" alt="Open Session"></a>
+
+- 📍 Warren Weaver Hall (CIWW), New York, NY · 1.2 mi · TECH
+- 👤 Justin Asher · gratis
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:30 · [The Finance Leaders' Table](https://luma.com/m9q8a4am)
+
+<a href="https://luma.com/m9q8a4am"><img src="https://images.lumacdn.com/uploads/9c/d03e1deb-28fb-4e5a-86f1-ca416b923475.png" width="560" alt="The Finance Leaders&#x27; Table"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · TECH
+- 👤 Valli Ventures, Cristina Ciaravalli · gratis, serve approvazione
+
+### 🟧 Lunedì 16 novembre
+
+#### 19:30 · [Executives: A toast for the holidays!](https://luma.com/sttv6tgw)
+
+<a href="https://luma.com/sttv6tgw"><img src="https://images.lumacdn.com/uploads/ok/60a5604a-1537-4bb4-af9a-5ca4eb4a4f95.png" width="560" alt="Executives: A toast for the holidays!"></a>
+
+- 📍 Piermont, NY (indirizzo visibile solo agli iscritti) · 22.4 mi · TECH
+- 👤 Asaf Wolff, Dror Dotan · gratis, serve approvazione, 12 posti rimasti
+
+---
+
 ## 🟦 Controllo del 25 ottobre 2026, 16:56 · 3 nuovi
 
 ### 🟧 Mercoledì 11 novembre
