@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 26 ottobre 2026, 20:32 · 1 nuovi
+
+### 🟧 Giovedì 5 novembre
+
+#### 18:00 · [Culture Slop, in conversation at times](https://luma.com/sxsm3y1q)
+
+<a href="https://luma.com/sxsm3y1q"><img src="https://images.lumacdn.com/uploads/3z/1592061a-62ec-41d1-ba36-6555d735e59f.jpg" width="560" alt="Culture Slop, in conversation at times"></a>
+
+- 📍 times, New York, NY · 0.6 mi · TECH
+- 👤 KYLE FITZPATRICK · gratis, serve approvazione, 70 posti rimasti
+
+---
+
 ## 🟦 Controllo del 26 ottobre 2026, 16:35 · 24 nuovi
 
 ### 🟧 Martedì 27 ottobre
