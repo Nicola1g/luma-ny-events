@@ -1,5 +1,127 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 27 ottobre 2026, 11:25 · 14 nuovi
+
+### 🟧 Martedì 27 ottobre
+
+#### 18:30 · [NYC AI Security Dinner/ HH](https://luma.com/x7q10pnr)
+
+<a href="https://luma.com/x7q10pnr"><img src="https://images.lumacdn.com/uploads/je/5270e11e-2ddd-49c5-a7b3-bcdcf38dc506.jpg" width="560" alt="NYC AI Security Dinner/ HH"></a>
+
+- 📍 The Ivory Peacock, New York, NY · 2.3 mi · AI
+- 👤 Aum Upadhyay · gratis, serve approvazione, 7 posti rimasti
+
+### 🟧 Giovedì 29 ottobre
+
+#### 18:30 · [⚡ Fractal Weekly Demo Party #12 ⚡](https://luma.com/1d8tvnhx)
+
+<a href="https://luma.com/1d8tvnhx"><img src="https://images.lumacdn.com/gallery-images/yl/35c06a9f-fe5b-4598-93de-bdde26f03157" width="560" alt="⚡ Fractal Weekly Demo Party #12 ⚡"></a>
+
+- 📍 Fractal Tech, Brooklyn, NY · 3.1 mi · TECH
+- 👤 Liam Duffy · gratis, serve approvazione
+
+### 🟧 Lunedì 2 novembre
+
+#### 11:30 · [AEG New York 26Q4 Mobility & Clean Transportation Stakeholder Challenge](https://luma.com/ny26q4)
+
+<a href="https://luma.com/ny26q4"><img src="https://images.lumacdn.com/uploads/4m/e1e768c5-4bc2-4ca6-8e09-c93f56d42bf8.png" width="560" alt="AEG New York 26Q4 Mobility &amp; Clean Transportation Stakeholder Challenge"></a>
+
+- 📍 Con Edison, New York, NY · 1.7 mi · TECH
+- 👤 organizzatore n/d · a pagamento, serve approvazione, 9 posti rimasti
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:00 · [Agentics Spotlight: Skills, Harnesses & Agent Identity](https://luma.com/agentics-bos4)
+
+<a href="https://luma.com/agentics-bos4"><img src="https://images.lumacdn.com/api-uploads/tn/582752f5-f107-4725-9952-dbeb28c23440.png" width="560" alt="Agentics Spotlight: Skills, Harnesses &amp; Agent Identity"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · AI
+- 👤 Nori Agentic, Jesse Vincent · gratis, serve approvazione
+
+#### 18:30 · [Adapty x Sideshift: App Leaders Run Pickleball](https://luma.com/app-xk99)
+
+<a href="https://luma.com/app-xk99"><img src="https://images.lumacdn.com/uploads/cn/4f54b3eb-d159-474b-9420-fcf0839e453f.png" width="560" alt="Adapty x Sideshift: App Leaders Run Pickleball"></a>
+
+- 📍 Indoor Pickleball X - Brooklyn, Brooklyn, NY · 3.3 mi · TECH
+- 👤 burak ilhan, Freddy Fang, Jadon Davis · gratis, serve approvazione, 46 posti rimasti
+
+### 🟧 Giovedì 5 novembre
+
+#### 17:00 · [Members Only: Founders and Funders Edition](https://luma.com/bb9z1j7u)
+
+<a href="https://luma.com/bb9z1j7u"><img src="https://images.lumacdn.com/uploads/ow/7b71c640-129b-41a4-a943-7e58bdd07a41.png" width="560" alt="Members Only: Founders and Funders Edition"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.5 mi · TECH
+- 👤 Maulik Mehta, Apriele Minott, Alison Wong · gratis, serve approvazione, 22 posti rimasti
+
+#### 17:30 · [Building a New Market: Compute as an Asset Class](https://luma.com/compute-spcnyc)
+
+<a href="https://luma.com/compute-spcnyc"><img src="https://images.lumacdn.com/uploads/lx/fd244a74-9046-4856-9330-72dcde04fd3d.jpg" width="560" alt="Building a New Market: Compute as an Asset Class"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 1.3 mi · AI
+- 👤 South Park Commons, Dylan Itzikowitz · gratis, serve approvazione
+
+#### 18:00 · [First Concepts Creative Sprint NYC](https://luma.com/qtaumm0n)
+
+<a href="https://luma.com/qtaumm0n"><img src="https://images.lumacdn.com/uploads/mz/c4313993-d405-4552-8606-866ab8607957.png" width="560" alt="First Concepts Creative Sprint NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Alex Peacock, Polina Sali, Conor Hoey · gratis, serve approvazione, 36 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 17:30 · [The AI Founder Playbook: Physical AI & Robotics](https://luma.com/7em4xq6e)
+
+<a href="https://luma.com/7em4xq6e"><img src="https://images.lumacdn.com/uploads/bl/21338f35-c2a2-46e2-b92c-48df5b857ea9.png" width="560" alt="The AI Founder Playbook: Physical AI &amp; Robotics"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · AI
+- 👤 V Star PR, Kenneth Huynh · gratis, serve approvazione, 11 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [Investing in AI: How to Diversify with Founder Economics - An intimate dinner for private investors](https://luma.com/v73ziawa)
+
+<a href="https://luma.com/v73ziawa"><img src="https://images.lumacdn.com/uploads/85/7045c97e-2665-48ef-82de-d7b083039ae7.png" width="560" alt="Investing in AI: How to Diversify with Founder Economics - An intimate dinner for private investors"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 organizzatore n/d · gratis, serve approvazione, 16 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 17:30 · [Ahead of Anthropic's IPO: What's Next for AI Startups?](https://luma.com/omfr6c0z)
+
+<a href="https://luma.com/omfr6c0z"><img src="https://images.lumacdn.com/uploads/6e/5a94e38f-a860-4cd4-b0be-56b803e7ef56.png" width="560" alt="Ahead of Anthropic&#x27;s IPO: What&#x27;s Next for AI Startups?"></a>
+
+- 📍 31 W 52nd St, New York, NY · 3.6 mi · AI
+- 👤 EchoHer, Michelle Wang, Chris Doyle · gratis, serve approvazione
+
+#### 18:00 · [Does creativity mean what it used to? Agentic design systems and the role humans play](https://luma.com/qnwjmt06)
+
+<a href="https://luma.com/qnwjmt06"><img src="https://images.lumacdn.com/uploads/yk/2ac8fab9-7447-4e43-ad31-78c54a883689.jpg" width="560" alt="Does creativity mean what it used to? Agentic design systems and the role humans play"></a>
+
+- 📍 Jungle Bird, New York, NY · 2.1 mi · AI
+- 👤 ustwo · gratis, 67 posti rimasti
+
+### 🟧 Martedì 1 dicembre
+
+#### 17:30 · [Startup Fundraising 2027: What Investors Really Want](https://luma.com/ql6i4h9t)
+
+<a href="https://luma.com/ql6i4h9t"><img src="https://images.lumacdn.com/uploads/13/870f4c4c-f46e-4cc0-8722-dcf0ab2af907.jpg" width="560" alt="Startup Fundraising 2027: What Investors Really Want"></a>
+
+- 📍 Apprentice, Jersey City, NJ · 1.5 mi · TECH
+- 👤 Ben Yurcisin, Amari Williams · gratis, 197 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 18:00 · [WoCS NYC X Kobalt Labs: End-of-Year Social](https://luma.com/ryw7pfg1)
+
+<a href="https://luma.com/ryw7pfg1"><img src="https://images.lumacdn.com/uploads/3l/31da0c90-c6a8-4ec1-947f-6c46468a3b0e.png" width="560" alt="WoCS NYC X Kobalt Labs: End-of-Year Social"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · TECH
+- 👤 Women of Customer Success · gratis, 46 posti rimasti
+
+---
+
 ## 🟦 Controllo del 27 ottobre 2026, 05:07 · 8 nuovi
 
 ### 🟧 Giovedì 29 ottobre
