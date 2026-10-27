@@ -1,5 +1,166 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 27 ottobre 2026, 18:22 · 19 nuovi
+
+### 🟧 Martedì 27 ottobre
+
+#### 17:45 · [Knicks Night at the Garden](https://luma.com/dining-reit)
+
+<a href="https://luma.com/dining-reit"><img src="https://images.lumacdn.com/uploads/ql/e0a5ecdf-ed5c-4752-a5b8-4bcd95f7597f.png" width="560" alt="Knicks Night at the Garden"></a>
+
+- 📍 Madison Square Garden, New York, NY · 2.7 mi · TECH
+- 👤 Brett Foreman · gratis, serve approvazione, esaurito
+
+### 🟧 Giovedì 29 ottobre
+
+#### 09:00 · [The Yorkseed AI Breakfast: East Meets West & Beyond](https://luma.com/nt5sj4m3)
+
+<a href="https://luma.com/nt5sj4m3"><img src="https://images.lumacdn.com/uploads/3p/8fb493f3-92ba-4151-a186-34347feed756.png" width="560" alt="The Yorkseed AI Breakfast: East Meets West &amp; Beyond"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · AI
+- 👤 Jessica Sophia Wong (Yorkseed Founder), Yorkseed Global Venture Network, HappyBoards 🧀 · gratis, serve approvazione, 29 posti rimasti
+
+#### 17:00 · [AI Builders Speed Dating hackathon hosted by Lyzr AI & Plug and Play](https://luma.com/yr5jxu9b)
+
+<a href="https://luma.com/yr5jxu9b"><img src="https://images.lumacdn.com/uploads/6n/204c3f6d-746a-43e0-9e9a-2578b6d20a73.gif" width="560" alt="AI Builders Speed Dating hackathon hosted by Lyzr AI &amp; Plug and Play"></a>
+
+- 📍 Jersey City, NJ (indirizzo visibile solo agli iscritti) · 1.7 mi · AI
+- 👤 Ankita Singh, Aviral, Prasad Sawant · gratis, serve approvazione, 77 posti rimasti
+
+### 🟧 Venerdì 30 ottobre
+
+#### 09:30 · [European CoWorking Day (Halloween Edition)](https://luma.com/736k4eq8)
+
+<a href="https://luma.com/736k4eq8"><img src="https://images.lumacdn.com/uploads/pe/6797226c-a0c0-47eb-b305-382d46c741d5.png" width="560" alt="European CoWorking Day (Halloween Edition)"></a>
+
+- 📍 417 5th Ave, New York, NY · 2.9 mi · TECH
+- 👤 Transatlantic Innovation Hub NY, Amina Instinct, Tori Hanson · gratis, serve approvazione, 35 posti rimasti
+
+### 🟧 Sabato 31 ottobre
+
+#### 10:00 · [BRING IT TO LIFE: A HALLOWEEN BUILDATHON, GAME LAB & PARTY 🎃](https://luma.com/55hewd0g)
+
+<a href="https://luma.com/55hewd0g"><img src="https://images.lumacdn.com/uploads/tx/f219ffc8-7cb3-4f0e-9ee9-dd7e8a061994.jpg" width="560" alt="BRING IT TO LIFE: A HALLOWEEN BUILDATHON, GAME LAB &amp; PARTY 🎃"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.9 mi · TECH
+- 👤 Human Bloom Collective, Adedunla Akerele-Ale, Social IRL · gratis
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:00 · [New York Networking Mixer](https://luma.com/PSC11426)
+
+<a href="https://luma.com/PSC11426"><img src="https://images.lumacdn.com/uploads/l7/2ce6908d-532c-49f5-892c-5c9a2fb2dd50.png" width="560" alt="New York Networking Mixer"></a>
+
+- 📍 LOLITA, New York, NY · 3.3 mi · TECH
+- 👤 PreSales Collective · gratis, serve approvazione
+
+#### 18:00 · [AI Founders Dinner](https://luma.com/5f6nic9a)
+
+<a href="https://luma.com/5f6nic9a"><img src="https://images.lumacdn.com/uploads/h8/cfbed169-5bd5-45f6-9594-6eadeeeccce3.jpg" width="560" alt="AI Founders Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · AI
+- 👤 Moshe Neuman · a pagamento, serve approvazione, 5 posti rimasti
+
+### 🟧 Venerdì 6 novembre
+
+#### 10:00 · [Founders Friday by Neo with David Caputo](https://luma.com/a7vd80h1)
+
+<a href="https://luma.com/a7vd80h1"><img src="https://images.lumacdn.com/uploads/r9/bf0816ce-52a5-496f-b491-86babaa22ea8.png" width="560" alt="Founders Friday by Neo with David Caputo"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Neo, David Caputo · gratis, 97 posti rimasti
+
+#### 19:00 · [Ornn - Series A Party](https://luma.com/emwr47v4)
+
+<a href="https://luma.com/emwr47v4"><img src="https://images.lumacdn.com/uploads/ue/7c8f7428-0e8e-470f-aa41-458fb3c9ac95.png" width="560" alt="Ornn - Series A Party"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · TECH
+- 👤 Genevieve Harris, Carolyn Price, Wayne Nelms · gratis, serve approvazione, 134 posti rimasti
+
+### 🟧 Martedì 10 novembre
+
+#### 14:30 · [Charlie O'Donnell @ Fordham](https://luma.com/xvi7hm30)
+
+<a href="https://luma.com/xvi7hm30"><img src="https://images.lumacdn.com/uploads/in/6686e7b9-7515-42b3-a9b9-6ace850133ed.png" width="560" alt="Charlie O&#x27;Donnell @ Fordham"></a>
+
+- 📍 William D. Walsh Family Library, Bronx, NY · 11.9 mi · TECH
+- 👤 Nathan Dee, Fordham Foundry, Manikandan Ponperumal · gratis
+
+#### 17:30 · [OffScript: A Night of Improv for Founders & Teams](https://luma.com/qdg026l9)
+
+<a href="https://luma.com/qdg026l9"><img src="https://images.lumacdn.com/uploads/pi/961a68c6-ec3d-4693-9f85-0ac3bc636339.png" width="560" alt="OffScript: A Night of Improv for Founders &amp; Teams"></a>
+
+- 📍 Pubkey, New York, NY · 1.4 mi · TECH
+- 👤 York Effect, Caroline Jerome · a pagamento, serve approvazione, 37 posti rimasti
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:00 · [AI Monetization Exec Dinner: New York | Stripe AI Monetization Community](https://luma.com/ai-monetization-nyc)
+
+<a href="https://luma.com/ai-monetization-nyc"><img src="https://images.lumacdn.com/uploads/a5/a7bf467b-1c4b-46cd-8225-3d7f59fac06b.png" width="560" alt="AI Monetization Exec Dinner: New York | Stripe AI Monetization Community"></a>
+
+- 📍 Cuerno, New York, NY · 3.5 mi · AI
+- 👤 Bethany Stachenfeld, Stripe Community, fynn · gratis, serve approvazione, 7 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 17:00 · [Blue Ridge Labs' Founder Showcase](https://luma.com/nksh5f7g)
+
+<a href="https://luma.com/nksh5f7g"><img src="https://images.lumacdn.com/uploads/u1/b366f32e-05d0-4100-9c8f-18cb71fa351a.png" width="560" alt="Blue Ridge Labs&#x27; Founder Showcase"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Robin Hood | Blue Ridge Labs, Alex Ross, Kelly Ifill · gratis, serve approvazione, 311 posti rimasti
+
+#### 18:00 · [Her Tech Mastermind Circles](https://luma.com/hertech-pybr)
+
+<a href="https://luma.com/hertech-pybr"><img src="https://images.lumacdn.com/uploads/k8/05fa336f-6cfd-4908-8175-c5a8509595f7.jpg" width="560" alt="Her Tech Mastermind Circles"></a>
+
+- 📍 Fabrik NYC, New York, NY · 0.7 mi · TECH
+- 👤 Rochelle Sonnenberg, Fabrik NYC · a pagamento, serve approvazione
+
+#### 18:00 · [The Impact of AI on Investing: Opportunities and the Investment Process](https://luma.com/w79xtclg)
+
+<a href="https://luma.com/w79xtclg"><img src="https://images.lumacdn.com/uploads/ig/789b5ac9-8efa-41fb-9aa7-599fba193989.png" width="560" alt="The Impact of AI on Investing: Opportunities and the Investment Process"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · AI
+- 👤 Women Leading AI · a pagamento, serve approvazione, 57 posti rimasti
+
+#### 18:30 · [Builders & Birdies](https://luma.com/fonzinyc-3t6a)
+
+<a href="https://luma.com/fonzinyc-3t6a"><img src="https://images.lumacdn.com/uploads/2y/959ed26b-9e07-42ac-93fa-58f32a01ec2d.png" width="560" alt="Builders &amp; Birdies"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · TECH
+- 👤 Lauren Cotta · gratis, serve approvazione
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Preface Ventures Happy Hour](https://luma.com/zdx5uv6h)
+
+<a href="https://luma.com/zdx5uv6h"><img src="https://images.lumacdn.com/uploads/1g/1f5990da-db69-439c-8839-84bd2d819ca5.png" width="560" alt="Preface Ventures Happy Hour"></a>
+
+- 📍 The Ritz-Carlton New York, NoMad, New York, NY · 2.4 mi · TECH
+- 👤 Julie Arndorfer, kunal agarwal, Kevin Doherty · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Venerdì 20 novembre
+
+#### 09:00 · [Brits in Tech - Coffee Meet](https://luma.com/w37qdycj)
+
+<a href="https://luma.com/w37qdycj"><img src="https://images.lumacdn.com/uploads/38/dd821d7e-f558-4522-bd76-8c8acfc2360d.png" width="560" alt="Brits in Tech - Coffee Meet"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Tori Hanson · gratis, serve approvazione, 15 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [Proxima's Quarterly Convening](https://luma.com/bmd13z8f)
+
+<a href="https://luma.com/bmd13z8f"><img src="https://images.lumacdn.com/event-covers/04/2e298431-64e8-41d9-9104-4e512b4c340b.png" width="560" alt="Proxima&#x27;s Quarterly Convening"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.4 mi · AI
+- 👤 Alexandra Mangum · a pagamento, serve approvazione, 56 posti rimasti
+
+---
+
 ## 🟦 Controllo del 27 ottobre 2026, 11:25 · 14 nuovi
 
 ### 🟧 Martedì 27 ottobre
