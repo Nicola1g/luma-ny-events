@@ -1,5 +1,79 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 27 ottobre 2026, 05:07 · 8 nuovi
+
+### 🟧 Giovedì 29 ottobre
+
+#### 18:00 · [Aethir After Hours: AI Infra Night](https://luma.com/mz1z6wkc)
+
+<a href="https://luma.com/mz1z6wkc"><img src="https://images.lumacdn.com/uploads/e0/c671fb07-1c56-46fd-b211-3610132be444.png" width="560" alt="Aethir After Hours: AI Infra Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · AI
+- 👤 Joe W, Aethir, Mark Rydon · gratis, serve approvazione, 77 posti rimasti
+
+#### 19:00 · [soho](https://luma.com/cr9uw1ui)
+
+<a href="https://luma.com/cr9uw1ui"><img src="https://images.lumacdn.com/uploads/8w/0280ea7d-3a7b-4b2b-8728-e6fbcfb873c7.png" width="560" alt="soho"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · TECH
+- 👤 Ryan Cheah · gratis, serve approvazione
+
+### 🟧 Venerdì 30 ottobre
+
+#### 17:00 · [AI FDE Career: From Projects to Offers](https://luma.com/e19qkkx8)
+
+<a href="https://luma.com/e19qkkx8"><img src="https://images.lumacdn.com/uploads/a5/17738804-744a-4b0c-b5df-69e93105b15c.jpg" width="560" alt="AI FDE Career: From Projects to Offers"></a>
+
+- 📍 30 Hudson Yards 6 floor, New York, NY · 2.9 mi · AI
+- 👤 Azure Partners, Rosetta Yu, Ran Lyu · gratis, serve approvazione
+
+### 🟧 Domenica 1 novembre
+
+#### 12:00 · [CYP Founders Lunch](https://luma.com/197hbiwu)
+
+<a href="https://luma.com/197hbiwu"><img src="https://images.lumacdn.com/uploads/h4/8b882d52-4990-4cf5-bf07-c27254df6d54.png" width="560" alt="CYP Founders Lunch"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.5 mi · TECH
+- 👤 nicolino berlingeri · a pagamento, serve approvazione, 20 posti rimasti
+
+### 🟧 Martedì 3 novembre
+
+#### 18:30 · [WinC x Tech@NYU: AI & Sustainability with ecogpt](https://luma.com/11rd4851)
+
+<a href="https://luma.com/11rd4851"><img src="https://images.lumacdn.com/uploads/nb/63d1b9d0-b8e5-45d6-8c81-3e0790f8d6e2.jpg" width="560" alt="WinC x Tech@NYU: AI &amp; Sustainability with ecogpt"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · AI
+- 👤 Pope Cruz, Sanjana Chauhan, Tech@NYU · gratis, serve approvazione
+
+### 🟧 Venerdì 13 novembre
+
+#### 19:00 · [Kintra x Duets: UFC 334 Private Dinner](https://luma.com/1dnwa986)
+
+<a href="https://luma.com/1dnwa986"><img src="https://images.lumacdn.com/uploads/sp/385fc1f1-dc9e-4137-96f3-ad374a20db25.png" width="560" alt="Kintra x Duets: UFC 334 Private Dinner"></a>
+
+- 📍 Carversteak, New York, NY · 3.5 mi · TECH
+- 👤 Joshua Benjamin, Corwin Miller, Caitlin Glazebrook · gratis, serve approvazione, 12 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [First Citizens Innovation Banking x Withum x Valli Ventures: Fintech Founder Wine Tasting](https://luma.com/9fyyx5ta)
+
+<a href="https://luma.com/9fyyx5ta"><img src="https://images.lumacdn.com/uploads/8s/0cf339b8-3e61-4c1e-86f5-f9cdb391f6ab.jpg" width="560" alt="First Citizens Innovation Banking x Withum x Valli Ventures: Fintech Founder Wine Tasting"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · TECH
+- 👤 Valli Ventures · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 17:30 · [Tech Social | Supermoon, MongoDB, Concord Visa, & Multiplier](https://luma.com/c7o6oxwa)
+
+<a href="https://luma.com/c7o6oxwa"><img src="https://images.lumacdn.com/uploads/zs/702623ad-d0bb-40ee-8d39-14f6efa3f5f2.png" width="560" alt="Tech Social | Supermoon, MongoDB, Concord Visa, &amp; Multiplier"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · TECH
+- 👤 Supermoon, Elena Obukhova, Max Kuivenhoven · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 26 ottobre 2026, 20:32 · 1 nuovi
 
 ### 🟧 Giovedì 5 novembre
