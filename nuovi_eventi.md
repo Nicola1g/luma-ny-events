@@ -1,5 +1,63 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 28 ottobre 2026, 01:52 · 6 nuovi
+
+### 🟧 Mercoledì 28 ottobre
+
+#### 18:30 · [The Deployment Room: Penthouse Edition - Seed-Series B Founder & Investor Mixer](https://luma.com/uglytalk-thebuilderseries)
+
+<a href="https://luma.com/uglytalk-thebuilderseries"><img src="https://images.lumacdn.com/uploads/li/0ac0d724-67be-4c01-9acf-32140d444022.jpg" width="560" alt="The Deployment Room: Penthouse Edition - Seed-Series B Founder &amp; Investor Mixer"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Ugly Talk HQ, Dylan Oriundo, The Builder Series · a pagamento, serve approvazione
+
+### 🟧 Sabato 31 ottobre
+
+#### 13:00 · [AI Kickback](https://luma.com/rnvudhnt)
+
+<a href="https://luma.com/rnvudhnt"><img src="https://images.lumacdn.com/uploads/by/12ba0a7a-e4bc-4008-829c-b81926e2b0d1.jpg" width="560" alt="AI Kickback"></a>
+
+- 📍 Moxy NYC Times Square, New York, NY · 2.9 mi · AI
+- 👤 Leonzo Vargas, Brian "Berg" Carson · gratis, 21 posti rimasti
+
+### 🟧 Lunedì 2 novembre
+
+#### 18:00 · [Open Source Higgsfield: ComfyUI Build Night](https://luma.com/nyc-yjfm)
+
+<a href="https://luma.com/nyc-yjfm"><img src="https://images.lumacdn.com/uploads/64/6695f96e-d590-447c-8882-00a53af9d906.gif" width="560" alt="Open Source Higgsfield: ComfyUI Build Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 ZeroSpace, Xuelong Mu, ComfyUI Allyson Toy · gratis, 79 posti rimasti
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:00 · [Ukrainian Tech Meetup v.22](https://luma.com/cec69urf)
+
+<a href="https://luma.com/cec69urf"><img src="https://images.lumacdn.com/uploads/sz/5ba083d0-45ff-4776-a2ae-8ff2452cf59d.png" width="560" alt="Ukrainian Tech Meetup v.22"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Olesia Kvasnetska, Andrii Chornous, Kostiantyn Diug · gratis, serve approvazione
+
+### 🟧 Giovedì 12 novembre
+
+#### 11:00 · [iOS App Development](https://luma.com/nel0ptl4)
+
+<a href="https://luma.com/nel0ptl4"><img src="https://images.lumacdn.com/uploads/d5/f36c2cf0-d44b-4883-981c-4a2a37485c24.png" width="560" alt="iOS App Development"></a>
+
+- 📍 NYU MakerSpace, Brooklyn, NY · 1.6 mi · TECH
+- 👤 NYU MakerSpace Design Lab · gratis, 36 posti rimasti
+
+### 🟧 Sabato 14 novembre
+
+#### 09:00 · [GISMO presents NYC GeoAI Hackathon 2026](https://luma.com/j4en9k5r)
+
+<a href="https://luma.com/j4en9k5r"><img src="https://images.lumacdn.com/uploads/jq/915589af-5984-488b-9b2c-abbde84030a2.png" width="560" alt="GISMO presents NYC GeoAI Hackathon 2026"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.6 mi · AI
+- 👤 GISMO NYC · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 27 ottobre 2026, 18:22 · 19 nuovi
 
 ### 🟧 Martedì 27 ottobre
