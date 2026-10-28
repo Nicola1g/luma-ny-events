@@ -1,5 +1,177 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 28 ottobre 2026, 16:21 · 20 nuovi
+
+### 🟧 Giovedì 29 ottobre
+
+#### 12:30 · [EEG X Tina He, Pace Capital](https://luma.com/itivsd0j)
+
+<a href="https://luma.com/itivsd0j"><img src="https://images.lumacdn.com/uploads/ta/dce2948f-9278-443f-906a-d908ac4fb31b.png" width="560" alt="EEG X Tina He, Pace Capital"></a>
+
+- 📍 NYU Stern School of Business, New York, NY · 1.2 mi · TECH
+- 👤 EEG · gratis, serve approvazione, 184 posti rimasti
+
+#### 18:00 · [October NYC - Marvins Founder Activity](https://luma.com/ipbxne0b)
+
+<a href="https://luma.com/ipbxne0b"><img src="https://images.lumacdn.com/event-covers/ak/4f77e788-472c-46ec-ae32-0fdfb31920f2.png" width="560" alt="October NYC - Marvins Founder Activity"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · TECH
+- 👤 Marvin Ventures Events, Melissa Avutan · gratis, serve approvazione
+
+### 🟧 Venerdì 30 ottobre
+
+#### 07:00 · [Ship 'n Run: a run club for founders & builders](https://luma.com/shipnrun1030)
+
+<a href="https://luma.com/shipnrun1030"><img src="https://images.lumacdn.com/uploads/c3/3a7c709a-f16d-4b13-802b-cb5c7e3370d3.png" width="560" alt="Ship &#x27;n Run: a run club for founders &amp; builders"></a>
+
+- 📍 Hoboken, NJ (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 MJ Durkin, Jackie Anzaroot · gratis, serve approvazione
+
+#### 14:00 · [StepFun x NYU PMC Case Jam](https://luma.com/emizwtqr)
+
+<a href="https://luma.com/emizwtqr"><img src="https://images.lumacdn.com/uploads/f9/e8736212-5f03-47c0-ba1b-9bdb17e82ca4.png" width="560" alt="StepFun x NYU PMC Case Jam"></a>
+
+- 📍 NYU Stern School of Business, New York, NY · 1.2 mi · AI
+- 👤 Eason Wang · gratis
+
+### 🟧 Martedì 3 novembre
+
+#### 09:00 · [Brew & Build: Persona x Corgi NYC EDITION](https://luma.com/personacorgicafeny)
+
+<a href="https://luma.com/personacorgicafeny"><img src="https://images.lumacdn.com/uploads/ig/333ee60d-2f8c-4d36-b5d0-3b72feb2cea9.png" width="560" alt="Brew &amp; Build: Persona x Corgi NYC EDITION"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Jasmine Yuen, Ed Giansante, Maddie · gratis, serve approvazione
+
+#### 09:00 · [Electric Ride & Site Visit with First Student](https://luma.com/aeg-26q4-sitevisit)
+
+<a href="https://luma.com/aeg-26q4-sitevisit"><img src="https://images.lumacdn.com/uploads/qg/af576030-f9df-4166-9794-909be276d695.png" width="560" alt="Electric Ride &amp; Site Visit with First Student"></a>
+
+- 📍 W New York – Union Square, New York, NY · 1.9 mi · TECH
+- 👤 organizzatore n/d · gratis, serve approvazione, 19 posti rimasti
+
+#### 17:00 · [Mahjong Invitational for NYC Engineers](https://luma.com/ybhmzrsp)
+
+<a href="https://luma.com/ybhmzrsp"><img src="https://images.lumacdn.com/uploads/ou/4e863dee-4e8a-450b-bd99-360c3350e46e.png" width="560" alt="Mahjong Invitational for NYC Engineers"></a>
+
+- 📍 Koreatown, New York, NY · 2.6 mi · TECH
+- 👤 Solstice · gratis, serve approvazione
+
+#### 20:00 · [Citizen AI - AI Cafe](https://luma.com/etyrec58)
+
+<a href="https://luma.com/etyrec58"><img src="https://images.lumacdn.com/uploads/my/f740a8b0-8b0f-4121-8a63-70d627ee75e4.png" width="560" alt="Citizen AI - AI Cafe"></a>
+
+- 📍 Qahwah House - Broadway, New York, NY · 6.7 mi · AI
+- 👤 Cristian Capotescu · gratis
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:00 · [Make It in Brooklyn Sustainable Materials Pitch Contest](https://luma.com/g0gwtoi3)
+
+<a href="https://luma.com/g0gwtoi3"><img src="https://images.lumacdn.com/uploads/3h/7c8c7100-c452-4624-b444-1c1bfb31678e.jpg" width="560" alt="Make It in Brooklyn Sustainable Materials Pitch Contest"></a>
+
+- 📍 The Malin Brooklyn Heights, Brooklyn, NY · 1.6 mi · TECH
+- 👤 Downtown Brooklyn Partnership · a pagamento
+
+#### 18:30 · [NYC Startup Healthcare Meetup](https://luma.com/0jpz0tn4)
+
+<a href="https://luma.com/0jpz0tn4"><img src="https://images.lumacdn.com/uploads/gj/5044a6ab-5ae4-4528-8838-34af17bdc6ac.png" width="560" alt="NYC Startup Healthcare Meetup"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 David Ongchoco, Kino Song, Grace Dai · gratis, serve approvazione, 95 posti rimasti
+
+### 🟧 Giovedì 5 novembre
+
+#### 18:00 · [App Founder Drinks](https://luma.com/y67pxmuz)
+
+<a href="https://luma.com/y67pxmuz"><img src="https://images.lumacdn.com/uploads/at/1b70a309-4c35-4712-88d1-c0f31c03ce24.png" width="560" alt="App Founder Drinks"></a>
+
+- 📍 123 Washington St, New York, NY · 0.5 mi · TECH
+- 👤 Samuel Klacman, Yash Alluri · gratis
+
+### 🟧 Venerdì 6 novembre
+
+#### 20:30 · [Startup Mixer: Rho x PearVC x CEC](https://luma.com/qqcj493r)
+
+<a href="https://luma.com/qqcj493r"><img src="https://images.lumacdn.com/uploads/u0/2cc56756-b5fe-458b-bd14-01e7b66aee50.png" width="560" alt="Startup Mixer: Rho x PearVC x CEC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.9 mi · TECH
+- 👤 Raina Maiga, Harris Stolzenberg, Pilar Pheffer · gratis, serve approvazione
+
+### 🟧 Martedì 10 novembre
+
+#### 18:00 · [Hemingway NYC - The Local](https://luma.com/hemingway-1ark)
+
+<a href="https://luma.com/hemingway-1ark"><img src="https://images.lumacdn.com/uploads/lp/a076478b-6eb2-4192-8065-10a127578b72.png" width="560" alt="Hemingway NYC - The Local"></a>
+
+- 📍 Little Rebel, New York, NY · 1.7 mi · TECH
+- 👤 Gaia Brignone, Rebecca Benghiat · gratis, serve approvazione, 7 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 09:30 · [Education x AI Futures Workshop, with Plan A](https://luma.com/education-aifutures)
+
+<a href="https://luma.com/education-aifutures"><img src="https://images.lumacdn.com/uploads/cz/48a6f282-6ded-4c50-aff9-a6c2de7d05b4.png" width="560" alt="Education x AI Futures Workshop, with Plan A"></a>
+
+- 📍 526 Hudson St, New York, NY · 1.5 mi · AI
+- 👤 organizzatore n/d · gratis, 95 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 18:00 · [Gen&Juice NYC: Drinks with AI Creators, Filmmakers & Comedians](https://luma.com/pwmtfrkh)
+
+<a href="https://luma.com/pwmtfrkh"><img src="https://images.lumacdn.com/uploads/na/ee667d4b-e6cb-4e78-8f7b-576e03a6113d.png" width="560" alt="Gen&amp;Juice NYC: Drinks with AI Creators, Filmmakers &amp; Comedians"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · AI
+- 👤 Tiffani Lee, Jalina Stewart, Michael Trainor · gratis, 49 posti rimasti
+
+### 🟧 Sabato 14 novembre
+
+#### 09:00 · [Ground Truth: The Live Agents Hackathon - powered by You.com | 500 USD Cash prize](https://luma.com/live-agents-hack-nyc)
+
+<a href="https://luma.com/live-agents-hack-nyc"><img src="https://images.lumacdn.com/uploads/ca/46927a44-b28e-4859-b8db-055f2ffcf7eb.png" width="560" alt="Ground Truth: The Live Agents Hackathon - powered by You.com | 500 USD Cash prize"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 1.7 mi · AI
+- 👤 Somya Gupta, Dylan Oriundo, Olivia Iarmak · gratis, serve approvazione, 337 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 17:30 · [Voice AI Workshop - NYC](https://luma.com/pwwt80eq)
+
+<a href="https://luma.com/pwwt80eq"><img src="https://images.lumacdn.com/uploads/ek/cf03f56e-ef14-4067-8bca-e39702b0e1cb.jpg" width="560" alt="Voice AI Workshop - NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · AI
+- 👤 Agora, Hermes, Bryce James · gratis, serve approvazione
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [The authorized heist: Escape to Vice City for an AppSec games night in NYC](https://luma.com/303f2pq5)
+
+<a href="https://luma.com/303f2pq5"><img src="https://images.lumacdn.com/uploads/3f/541985a4-7012-4feb-993a-18209ddaad97.png" width="560" alt="The authorized heist: Escape to Vice City for an AppSec games night in NYC"></a>
+
+- 📍 115 E 23rd St, New York, NY · 2.2 mi · TECH
+- 👤 Sanjana Iyer · gratis, 27 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 19:00 · [Rise & Scale | New York](https://luma.com/m6a4ww1p)
+
+<a href="https://luma.com/m6a4ww1p"><img src="https://images.lumacdn.com/uploads/qa/d22d87e7-9904-40f3-8895-58c29761bcbb.png" width="560" alt="Rise &amp; Scale | New York"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · AI
+- 👤 Freya Merritt, Calum Adair, David Lyness · gratis, serve approvazione, 11 posti rimasti
+
+### 🟧 Lunedì 7 dicembre
+
+#### 18:00 · [Brits in Tech Christmas Curry](https://luma.com/the-2cs3)
+
+<a href="https://luma.com/the-2cs3"><img src="https://images.lumacdn.com/uploads/c5/387a0e61-8b9e-4f93-9341-5bc8f6e696af.png" width="560" alt="Brits in Tech Christmas Curry"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.7 mi · TECH
+- 👤 Tori Hanson · a pagamento, serve approvazione, 19 posti rimasti
+
+---
+
 ## 🟦 Controllo del 28 ottobre 2026, 09:07 · 1 nuovi
 
 ### 🟧 Martedì 10 novembre
