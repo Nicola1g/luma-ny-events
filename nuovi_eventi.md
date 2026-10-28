@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 28 ottobre 2026, 09:07 · 1 nuovi
+
+### 🟧 Martedì 10 novembre
+
+#### 17:30 · [Apache Spark NYC Meetup November 2026](https://luma.com/3rm6r8u2)
+
+<a href="https://luma.com/3rm6r8u2"><img src="https://images.lumacdn.com/uploads/2n/8767cb8a-25f9-4cb0-8baf-0450203507b8.png" width="560" alt="Apache Spark NYC Meetup November 2026"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 Geffen Fridman, Brad Miro · gratis, serve approvazione, 65 posti rimasti
+
+---
+
 ## 🟦 Controllo del 28 ottobre 2026, 01:52 · 6 nuovi
 
 ### 🟧 Mercoledì 28 ottobre
