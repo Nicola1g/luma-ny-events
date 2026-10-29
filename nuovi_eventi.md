@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 29 ottobre 2026, 06:08 · 2 nuovi
+
+### 🟧 Venerdì 6 novembre
+
+#### 18:00 · [App After Dark: Mobile App Hackathon](https://luma.com/b9ixpacf)
+
+<a href="https://luma.com/b9ixpacf"><img src="https://images.lumacdn.com/uploads/ha/6cd55964-8943-4db9-bc50-dff3d0f77466.png" width="560" alt="App After Dark: Mobile App Hackathon"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · AI
+- 👤 Samuel Klacman, Jonathan K, The AI Collective · gratis, serve approvazione, 96 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 20:00 · [Icarus Therapeutics - The Next Horizon](https://luma.com/93tc7199)
+
+<a href="https://luma.com/93tc7199"><img src="https://images.unsplash.com/photo-1735846673080-0ab7f6398c66?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxfHxJY2FydXN8ZW58MHx8fHwxNzkyMjU0MjY1fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Icarus Therapeutics - The Next Horizon"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Nate Hughes · gratis, serve approvazione, 9 posti rimasti
+
+---
+
 ## 🟦 Controllo del 28 ottobre 2026, 21:02 · 6 nuovi
 
 ### 🟧 Mercoledì 28 ottobre
