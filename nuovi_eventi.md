@@ -1,5 +1,61 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 28 ottobre 2026, 21:02 · 6 nuovi
+
+### 🟧 Mercoledì 28 ottobre
+
+#### 18:00 · [AI Table Stakes: Women's Executive Dinner](https://luma.com/l4ndr6a5)
+
+<a href="https://luma.com/l4ndr6a5"><img src="https://images.lumacdn.com/uploads/90/bea99724-1f51-4bbf-8516-3086c9bdeca7.png" width="560" alt="AI Table Stakes: Women&#x27;s Executive Dinner"></a>
+
+- 📍 & Son Steakeasy, New York, NY · 1.5 mi · AI
+- 👤 Piper Martz, Gabrielle San Nicola, Kat Madrid · a pagamento, esaurito
+
+### 🟧 Lunedì 2 novembre
+
+#### 18:00 · [CREATIVE CODING/ START-UP NETWORKING NIGHT!!!](https://luma.com/zgxs3axe)
+
+<a href="https://luma.com/zgxs3axe"><img src="https://images.lumacdn.com/uploads/x2/1c3ce293-7b2a-487f-acd6-133a7ccec95c.jpg" width="560" alt="CREATIVE CODING/ START-UP NETWORKING NIGHT!!!"></a>
+
+- 📍 279 Broome St, New York, NY · 0.9 mi · TECH
+- 👤 COMMON Art Week Nyc · gratis
+
+### 🟧 Lunedì 9 novembre
+
+#### 18:00 · ['Gundo Gals: Builders Meet Backers](https://luma.com/hwpjc8hp)
+
+<a href="https://luma.com/hwpjc8hp"><img src="https://images.lumacdn.com/uploads/la/f76cb103-4889-4431-9be7-bdc4abed2884.png" width="560" alt="&#x27;Gundo Gals: Builders Meet Backers"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Jennie Kim · gratis, serve approvazione, 15 posti rimasti
+
+### 🟧 Martedì 10 novembre
+
+#### 16:00 · [Artifact Apex & VIP Dinner](https://luma.com/6y23bhqc)
+
+<a href="https://luma.com/6y23bhqc"><img src="https://images.lumacdn.com/uploads/5s/746ff53e-7988-4c64-a03a-1afe3243ce42.png" width="560" alt="Artifact Apex &amp; VIP Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · AI
+- 👤 Jordan Sklar, Rafael Casas · gratis, serve approvazione
+
+#### 18:00 · [The Shortlist x Oak HC FT Founder Showcase](https://luma.com/shortlistoak)
+
+<a href="https://luma.com/shortlistoak"><img src="https://images.lumacdn.com/uploads/49/36adfc21-3660-48fc-9916-c99132d60f3b.png" width="560" alt="The Shortlist x Oak HC FT Founder Showcase"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Sangavi Suresh, Andrew Yeung, Ivor Stratford · gratis, serve approvazione, 247 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 17:30 · [dev/ai/nyc](https://luma.com/xwio3j22)
+
+<a href="https://luma.com/xwio3j22"><img src="https://images.lumacdn.com/uploads/ku/f48fe12b-8b54-4e8d-b563-c70a8e614c97.png" width="560" alt="dev/ai/nyc"></a>
+
+- 📍 166 Crosby St 11th floor, New York, NY · 1.1 mi · AI
+- 👤 Automattic Events · gratis, 390 posti rimasti
+
+---
+
 ## 🟦 Controllo del 28 ottobre 2026, 16:21 · 20 nuovi
 
 ### 🟧 Giovedì 29 ottobre
