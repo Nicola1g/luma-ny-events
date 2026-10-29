@@ -1,5 +1,220 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 29 ottobre 2026, 14:32 · 25 nuovi
+
+### 🟧 Venerdì 30 ottobre
+
+#### 08:30 · [European Founders Coffee Hour](https://luma.com/headline-she5)
+
+<a href="https://luma.com/headline-she5"><img src="https://images.lumacdn.com/uploads/hp/a8e29968-c7d7-400a-9392-f0b6c348fc11.jpg" width="560" alt="European Founders Coffee Hour"></a>
+
+- 📍 BUDDY BUDDY · Nut Butter Coffee Bar, New York, NY · 1.2 mi · TECH
+- 👤 Alexandria Lopez, Luis Schmitz, Matthew Brown · gratis, serve approvazione, esaurito
+
+### 🟧 Lunedì 2 novembre
+
+#### 18:00 · [From a Data Swamp to a Data Agent You Can Trust](https://luma.com/il0xoz9a)
+
+<a href="https://luma.com/il0xoz9a"><img src="https://images.lumacdn.com/uploads/ek/5034e4ee-5276-4118-a0d0-d7681959fe56.png" width="560" alt="From a Data Swamp to a Data Agent You Can Trust"></a>
+
+- 📍 307 W 38th St studio 1401, New York, NY · 3.0 mi · AI
+- 👤 Virtus Lab · gratis, serve approvazione
+
+### 🟧 Martedì 3 novembre
+
+#### 17:00 · [5 to 9](https://luma.com/jjbkcojw)
+
+<a href="https://luma.com/jjbkcojw"><img src="https://images.lumacdn.com/uploads/ww/c13b3506-9cf5-4546-81c1-ecaa0857d201.png" width="560" alt="5 to 9"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.3 mi · TECH
+- 👤 Ryan Cheah, Sabrina Wu, Dana Zhang · gratis, serve approvazione
+
+### 🟧 Mercoledì 4 novembre
+
+#### 09:00 · [ON_Discourse Breakfast Club for AI Builders: Demo's & Discourse](https://luma.com/o3u8lq3t)
+
+<a href="https://luma.com/o3u8lq3t"><img src="https://images.lumacdn.com/uploads/ja/f4cfb798-8ab8-406e-b88e-4d7ddc15a3f3.png" width="560" alt="ON_Discourse Breakfast Club for AI Builders: Demo&#x27;s &amp; Discourse"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 0.3 mi · AI
+- 👤 Toby Daniels · gratis, serve approvazione, 57 posti rimasti
+
+#### 17:30 · [Film Screening & Conversation on How Tech Can Support Parents](https://luma.com/10hhlxnc)
+
+<a href="https://luma.com/10hhlxnc"><img src="https://images.lumacdn.com/uploads/w6/c9a34358-7292-42a3-a275-46c6bc0fd768.png" width="560" alt="Film Screening &amp; Conversation on How Tech Can Support Parents"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.6 mi · TECH
+- 👤 Liv Jenks, Liza Gurtin · gratis, serve approvazione, 8 posti rimasti
+
+#### 18:00 · [Women in Tech Art Cafe](https://luma.com/vaoa616e)
+
+<a href="https://luma.com/vaoa616e"><img src="https://images.lumacdn.com/uploads/gb/76a32228-058f-4b4e-909a-5a9b822bd6b2.png" width="560" alt="Women in Tech Art Cafe"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · TECH
+- 👤 amy, Naime Phanichewa, Courtney Dye · gratis, serve approvazione, 35 posti rimasti
+
+### 🟧 Giovedì 5 novembre
+
+#### 08:30 · [Coffee, Founders & GTM: Stanford x Harvard](https://luma.com/btfbbduh)
+
+<a href="https://luma.com/btfbbduh"><img src="https://images.lumacdn.com/uploads/nx/6715af31-07a7-4228-9275-b1e453a57e41.png" width="560" alt="Coffee, Founders &amp; GTM: Stanford x Harvard"></a>
+
+- 📍 BUDDY BUDDY · Nut Butter Coffee Bar, New York, NY · 1.2 mi · TECH
+- 👤 Nandini Mullaji, Matthew Brown, Alexandria Lopez · gratis, serve approvazione, 10 posti rimasti
+
+#### 11:00 · [YOUR DIGITAL ADVANTAGE WORKSHOP- Turn Visibility into Opportunity w. Ashley Coppola](https://luma.com/1yf62y3w)
+
+<a href="https://luma.com/1yf62y3w"><img src="https://images.lumacdn.com/uploads/3d/c9d79005-2b10-424d-829c-7a70ace8aa35.png" width="560" alt="YOUR DIGITAL ADVANTAGE WORKSHOP- Turn Visibility into Opportunity w. Ashley Coppola"></a>
+
+- 📍 360 Madison Ave 9th floor, New York, NY · 3.3 mi · AI
+- 👤 Keller Williams NYC · gratis
+
+#### 15:00 · [Site Visit | Public Interest Technology Infrastructure: PIT Pop-Up](https://luma.com/nyu-jobi)
+
+<a href="https://luma.com/nyu-jobi"><img src="https://images.lumacdn.com/uploads/7a/cf2b6adc-b951-4566-8460-4f867d909a38.jpg" width="560" alt="Site Visit | Public Interest Technology Infrastructure: PIT Pop-Up"></a>
+
+- 📍 Oculus World Trade Center, New York, NY · 0.3 mi · TECH
+- 👤 CUSP at NYU Tandon, Manny Patole · gratis, serve approvazione, 11 posti rimasti
+
+#### 18:00 · [MuSE::Suno hands-on session](https://luma.com/ba2xlfm3)
+
+<a href="https://luma.com/ba2xlfm3"><img src="https://images.lumacdn.com/uploads/m9/e0b5fc13-b333-4947-b849-f5464ab604ca.webp" width="560" alt="MuSE::Suno hands-on session"></a>
+
+- 📍 NYU 370 Jay Street, Brooklyn, NY · 1.7 mi · AI
+- 👤 Kristyn Cho · gratis, serve approvazione, 43 posti rimasti
+
+#### 18:00 · [Ghosts in the System - How AI Powers Scale](https://luma.com/yxxzlmuc)
+
+<a href="https://luma.com/yxxzlmuc"><img src="https://images.lumacdn.com/uploads/n1/818df555-2f89-4717-93e3-6bb0e6f68a7e.png" width="560" alt="Ghosts in the System - How AI Powers Scale"></a>
+
+- 📍 625 6th Ave, New York, NY · 2.0 mi · AI
+- 👤 Corinne Milbury, Chloe Pi, Denise Yu · gratis
+
+#### 18:00 · [Presence & Peat: A Private Dinner on AI and the Future of Society](https://luma.com/dnljx2l4)
+
+<a href="https://luma.com/dnljx2l4"><img src="https://images.lumacdn.com/uploads/3z/ddd99bc9-2536-4ac7-ba2b-70ac046153df.png" width="560" alt="Presence &amp; Peat: A Private Dinner on AI and the Future of Society"></a>
+
+- 📍 Zero Bond, New York, NY · 1.1 mi · AI
+- 👤 Tessa · gratis, serve approvazione, 5 posti rimasti
+
+### 🟧 Domenica 8 novembre
+
+#### 14:00 · [Kernel Magazine Issue 6 Launch Party!](https://luma.com/6abt2g5k)
+
+<a href="https://luma.com/6abt2g5k"><img src="https://images.lumacdn.com/uploads/1z/d7ba6ff2-0206-467f-820f-516d844356c0.png" width="560" alt="Kernel Magazine Issue 6 Launch Party!"></a>
+
+- 📍 366 Devoe St unit 1, Brooklyn, NY · 3.7 mi · TECH
+- 👤 Reboot · a pagamento
+
+### 🟧 Martedì 10 novembre
+
+#### 18:00 · [Contech Alliance @ AECtech Week: Additive Manufacturing Panel & Happy Hour](https://luma.com/aec-tech-contech)
+
+<a href="https://luma.com/aec-tech-contech"><img src="https://images.lumacdn.com/uploads/md/c25fcc5e-98fb-4739-81d6-999c75663545.png" width="560" alt="Contech Alliance @ AECtech Week: Additive Manufacturing Panel &amp; Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.3 mi · TECH
+- 👤 Contech Alliance · a pagamento, serve approvazione, 95 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 08:00 · [Quantum Breakfast Roundtable](https://luma.com/y3en8grr)
+
+<a href="https://luma.com/y3en8grr"><img src="https://images.lumacdn.com/uploads/6l/4c8a8329-5e95-4e1c-8467-3046699887e0.png" width="560" alt="Quantum Breakfast Roundtable"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · TECH
+- 👤 Columbia Engineering · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Sabato 14 novembre
+
+#### 10:00 · [NYC November Run | Bio-Health Athletic Club](https://luma.com/cwjwj8fd)
+
+<a href="https://luma.com/cwjwj8fd"><img src="https://images.lumacdn.com/event-covers/6p/b42c155b-c5ab-49c9-b4d4-3c8cd9e5946d" width="560" alt="NYC November Run | Bio-Health Athletic Club"></a>
+
+- 📍 Maine Monument, New York, NY · 4.0 mi · TECH
+- 👤 Matt Stergiou, Phillip Eckert · gratis
+
+### 🟧 Lunedì 16 novembre
+
+#### 07:15 · [Fintech Run Club](https://luma.com/96o2rjof)
+
+<a href="https://luma.com/96o2rjof"><img src="https://images.unsplash.com/photo-1449358070958-884ac9579399?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwzfHxjZW50cmFsJTIwcGFyayUyMHJ1bnxlbnwwfHx8fDE3OTMyMDc3MjZ8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Fintech Run Club"></a>
+
+- 📍 Columbus Circle, New York, NY · 4.0 mi · TECH
+- 👤 Jillian Deveaux, Ilana Fass · gratis, serve approvazione
+
+### 🟧 Martedì 17 novembre
+
+#### 16:00 · [Tech:NYC's Decoded Futures Demo Day](https://luma.com/lzv4ybyo)
+
+<a href="https://luma.com/lzv4ybyo"><img src="https://images.lumacdn.com/uploads/a1/3884884f-02d2-47b8-a526-b80d8e62c384.png" width="560" alt="Tech:NYC&#x27;s Decoded Futures Demo Day"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · AI
+- 👤 Caroline McKechnie · gratis, serve approvazione
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [TriEdge presents: An Evening with Israel's National AI Directorate](https://luma.com/triedge-byig)
+
+<a href="https://luma.com/triedge-byig"><img src="https://images.lumacdn.com/uploads/2e/739994a6-62d9-4267-8841-87fc3b02cb1a.png" width="560" alt="TriEdge presents: An Evening with Israel&#x27;s National AI Directorate"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.0 mi · AI
+- 👤 Julian Nagler · gratis, serve approvazione
+
+### 🟧 Giovedì 19 novembre
+
+#### 13:00 · [Tech:NYC's Decoded Futures Build Day](https://luma.com/s83tas5t)
+
+<a href="https://luma.com/s83tas5t"><img src="https://images.lumacdn.com/uploads/ai/30044020-b408-4f99-b138-dd56ea564418.png" width="560" alt="Tech:NYC&#x27;s Decoded Futures Build Day"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 Caroline McKechnie · gratis, serve approvazione
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 18:00 · [Pepper Holiday Dinner](https://luma.com/dwhkzqok)
+
+<a href="https://luma.com/dwhkzqok"><img src="https://images.lumacdn.com/uploads/s7/daa39f63-12d8-4a38-abec-16261f5897a8.jpg" width="560" alt="Pepper Holiday Dinner"></a>
+
+- 📍 Flatiron District, New York, NY · 2.1 mi · TECH
+- 👤 Pepper NYC, Rachel Silverman · a pagamento, serve approvazione, 41 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 16:00 · [Decoded Futures at Tech:NYC Present: A Year of Building and Celebration](https://luma.com/e8vhlaj4)
+
+<a href="https://luma.com/e8vhlaj4"><img src="https://images.lumacdn.com/uploads/li/fd6b0c36-9ff2-45de-b6b6-9d2926151ac9.png" width="560" alt="Decoded Futures at Tech:NYC Present: A Year of Building and Celebration"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 Caroline McKechnie · gratis, serve approvazione
+
+### 🟧 Lunedì 7 dicembre
+
+#### 18:30 · [Neocloud and AI Executive Dinner Party](https://luma.com/y5glde64)
+
+<a href="https://luma.com/y5glde64"><img src="https://images.lumacdn.com/uploads/g3/19891743-ddbe-4e65-9855-e7fc202734b4.png" width="560" alt="Neocloud and AI Executive Dinner Party"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · AI
+- 👤 Mel Sucuoglu, Sebastian Metti, Michelle Shen · gratis, serve approvazione, 13 posti rimasti
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 18:30 · [Pitch Roast Live Dune](https://luma.com/pitchroastdec)
+
+<a href="https://luma.com/pitchroastdec"><img src="https://images.lumacdn.com/event-covers/kh/fd2da85e-a5b4-41cd-86dd-9b0106c4d45e" width="560" alt="Pitch Roast Live Dune"></a>
+
+- 📍 Caveat, New York, New York · 1.3 mi · TECH
+- 👤 Noah Obstfeld · a pagamento, 127 posti rimasti
+
+### 🟧 Giovedì 17 dicembre
+
+#### 18:30 · [Data Salon: Agents and Stakeholders](https://luma.com/w1r41e2v)
+
+<a href="https://luma.com/w1r41e2v"><img src="https://images.lumacdn.com/uploads/4n/a701e7f7-026b-49aa-a15c-d1834c1750a0.png" width="560" alt="Data Salon: Agents and Stakeholders"></a>
+
+- 📍 Fractal Tech, Brooklyn, NY · 3.1 mi · AI
+- 👤 Akpanoluo Etteh, Fractal NYC · gratis, 97 posti rimasti
+
+---
+
 ## 🟦 Controllo del 29 ottobre 2026, 06:08 · 2 nuovi
 
 ### 🟧 Venerdì 6 novembre
