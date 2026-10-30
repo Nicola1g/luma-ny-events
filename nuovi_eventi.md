@@ -1,5 +1,122 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 30 ottobre 2026, 14:04 · 13 nuovi
+
+### 🟧 Venerdì 30 ottobre
+
+#### 19:00 · [DINNER 09｜盲盒火锅 · AI / Tech 讨论局 🍲🥢](https://luma.com/te8ibgmg)
+
+<a href="https://luma.com/te8ibgmg"><img src="https://images.lumacdn.com/uploads/bs/ce993b9b-d619-47df-ba04-5a32487224e1.png" width="560" alt="DINNER 09｜盲盒火锅 · AI / Tech 讨论局 🍲🥢"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · AI
+- 👤 table unknown · a pagamento, serve approvazione
+
+### 🟧 Domenica 1 novembre
+
+#### 18:00 · [21st x E0 Labs](https://luma.com/f06ok8wt)
+
+<a href="https://luma.com/f06ok8wt"><img src="https://images.lumacdn.com/uploads/u1/a7eb4ba5-6a9b-4139-9aee-4665023998cf.png" width="560" alt="21st x E0 Labs"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Ryan Cheah, Sabrina Wu, Sophie Zhang · gratis, serve approvazione
+
+### 🟧 Lunedì 2 novembre
+
+#### 18:00 · [Can your agents actually ship?](https://luma.com/h2s57o3p)
+
+<a href="https://luma.com/h2s57o3p"><img src="https://images.lumacdn.com/uploads/wg/8741a1bc-f659-4276-baa6-d94a526f8a0c.jpg" width="560" alt="Can your agents actually ship?"></a>
+
+- 📍 307 W 38th St studio 1401, New York, NY · 3.0 mi · AI
+- 👤 Virtus Lab · gratis, serve approvazione
+
+### 🟧 Giovedì 5 novembre
+
+#### 10:00 · [The Warehouse: Tech Coworking](https://luma.com/intmpgiz)
+
+<a href="https://luma.com/intmpgiz"><img src="https://images.lumacdn.com/uploads/d3/e05069fb-2293-4668-a5a8-5893526a3eca.png" width="560" alt="The Warehouse: Tech Coworking"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Celia Davis, Dominic Smith, Yiting Liu · gratis
+
+#### 15:30 · [New York CISO Happy Hour](https://luma.com/kolenko-vhix)
+
+<a href="https://luma.com/kolenko-vhix"><img src="https://images.lumacdn.com/api-uploads/bd/8ae57f78-f2c1-4733-bf1e-b708900bd63d.jpg" width="560" alt="New York CISO Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · TECH
+- 👤 Kathy Kolenko, Richard Greenberg · gratis, serve approvazione, 195 posti rimasti
+
+### 🟧 Sabato 7 novembre
+
+#### 09:00 · [LOCALHOST NYC: Sovereign AI Hackathon 🗽](https://luma.com/cognee-m0ow)
+
+<a href="https://luma.com/cognee-m0ow"><img src="https://images.lumacdn.com/uploads/6d/720d25ac-0673-4af3-9342-0cbfea5e393f.png" width="560" alt="LOCALHOST NYC: Sovereign AI Hackathon 🗽"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · AI
+- 👤 dmarz, cognee, Rahul Parundekar · gratis, serve approvazione
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:00 · [The Debug Table: Build Night + Claude MCP Demo](https://luma.com/fo7wti06)
+
+<a href="https://luma.com/fo7wti06"><img src="https://images.lumacdn.com/uploads/rw/04d13265-1e15-4f99-81dc-ac750aeb8a48.jpg" width="560" alt="The Debug Table: Build Night + Claude MCP Demo"></a>
+
+- 📍 Whole Foods Market, New York, NY · 2.4 mi · AI
+- 👤 Maria Campbell · gratis, 3 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [CFO Happy Hour](https://luma.com/fv6p65gk)
+
+<a href="https://luma.com/fv6p65gk"><img src="https://images.lumacdn.com/uploads/o3/2324b329-a284-4a78-b4d3-8b43130fbf0d.jpg" width="560" alt="CFO Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 The NYT CFO · gratis, serve approvazione, 24 posti rimasti
+
+#### 18:30 · [Build & Connect NYC: Learn How to Ship Software with AI](https://luma.com/ai-cdn0)
+
+<a href="https://luma.com/ai-cdn0"><img src="https://images.lumacdn.com/uploads/bh/4e0c01c0-51fa-4f0d-92b8-18dca4d0ba46.png" width="560" alt="Build &amp; Connect NYC: Learn How to Ship Software with AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · AI
+- 👤 Boaz Descalo (AIfirst.fyi), Yael Barsheshet · gratis, serve approvazione
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Cybersecurity, AI & Leadership with John Israel](https://luma.com/j9344p1b)
+
+<a href="https://luma.com/j9344p1b"><img src="https://images.lumacdn.com/uploads/4f/bef39eda-92c1-4ecb-9421-c31304ecd4d7.png" width="560" alt="Cybersecurity, AI &amp; Leadership with John Israel"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 2.9 mi · AI
+- 👤 Asaf Wolff, Hadas Mishli Netzer · gratis, serve approvazione, 10 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Beyond the AI Hype: What Investors Are Actually Betting On in 2027](https://luma.com/4kr5h4jt)
+
+<a href="https://luma.com/4kr5h4jt"><img src="https://images.lumacdn.com/uploads/wd/4e2601d6-8e02-4d74-938e-e8f2fa83caca.png" width="560" alt="Beyond the AI Hype: What Investors Are Actually Betting On in 2027"></a>
+
+- 📍 11 W 42nd St, New York, NY · 3.1 mi · AI
+- 👤 The Asian, Sneha Saigal, Naimeesha · gratis, serve approvazione
+
+### 🟧 Venerdì 4 dicembre
+
+#### 17:30 · [With Healthy Skepticism: On AI, Design Quality, and Service Design](https://luma.com/dmpm83tv)
+
+<a href="https://luma.com/dmpm83tv"><img src="https://images.lumacdn.com/uploads/n2/3d5ff0f1-c1a0-407a-ac0c-9393e4993041.png" width="560" alt="With Healthy Skepticism: On AI, Design Quality, and Service Design"></a>
+
+- 📍 136 W 21st St, New York, NY · 2.1 mi · AI
+- 👤 Grace kwon · a pagamento, serve approvazione, 44 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 17:00 · [Twilio Assemble NYC: The Future of Comms + AI](https://luma.com/xrgbe8p6)
+
+<a href="https://luma.com/xrgbe8p6"><img src="https://images.lumacdn.com/uploads/qz/a3c736e1-c9f5-47b9-b475-4aa36bd2b434.png" width="560" alt="Twilio Assemble NYC: The Future of Comms + AI"></a>
+
+- 📍 74Wythe, Brooklyn, NY · 2.6 mi · AI
+- 👤 Twilio, Eman Aleem, Jacopo Piazza · gratis, 434 posti rimasti
+
+---
+
 ## 🟦 Controllo del 30 ottobre 2026, 06:11 · 2 nuovi
 
 ### 🟧 Lunedì 2 novembre
