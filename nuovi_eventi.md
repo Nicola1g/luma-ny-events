@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 30 ottobre 2026, 06:11 · 2 nuovi
+
+### 🟧 Lunedì 2 novembre
+
+#### 17:00 · [SuperDoc NYC Happy Hour](https://luma.com/uhh32rdc)
+
+<a href="https://luma.com/uhh32rdc"><img src="https://images.lumacdn.com/uploads/cu/4628c48f-d3a9-4616-8b50-23c7ced44996.png" width="560" alt="SuperDoc NYC Happy Hour"></a>
+
+- 📍 Donna, New York, NY · 1.3 mi · TECH
+- 👤 Josh Elkes · gratis
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:00 · [November NYC Internet Meetup](https://luma.com/5bamz6b8)
+
+<a href="https://luma.com/5bamz6b8"><img src="https://images.unsplash.com/photo-1562575214-da9fcf59b907?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMnx8bmV0d29ya3xlbnwwfHx8fDE3ODgyMjc3NTZ8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="November NYC Internet Meetup"></a>
+
+- 📍 Hidden Lane Bar, New York, NY · 1.8 mi · TECH
+- 👤 Nathanael Jean-Francois, Michael Costello, Faisal Guerra · gratis, 47 posti rimasti
+
+---
+
 ## 🟦 Controllo del 29 ottobre 2026, 21:07 · 12 nuovi
 
 ### 🟧 Martedì 3 novembre
