@@ -1,5 +1,70 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 30 ottobre 2026, 18:27 · 7 nuovi
+
+### 🟧 Lunedì 2 novembre
+
+#### 19:00 · [Breaking Into Product Design: A Fireside Chat](https://luma.com/jma56hn3)
+
+<a href="https://luma.com/jma56hn3"><img src="https://images.lumacdn.com/uploads/0w/1b0e8543-a7fc-417c-828c-7ec6b22bec46.jpg" width="560" alt="Breaking Into Product Design: A Fireside Chat"></a>
+
+- 📍 KJRI New York, New York, NY · 4.4 mi · TECH
+- 👤 Ashley Sugiarto · gratis
+
+### 🟧 Lunedì 9 novembre
+
+#### 18:00 · [Publishing on the Agentic Web](https://luma.com/y2fcwzol)
+
+<a href="https://luma.com/y2fcwzol"><img src="https://images.lumacdn.com/uploads/ea/123ccf48-c594-4286-a94f-c990d4ff56b1.jpg" width="560" alt="Publishing on the Agentic Web"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · AI
+- 👤 Betaworks · gratis, serve approvazione, 156 posti rimasti
+
+### 🟧 Martedì 10 novembre
+
+#### 17:00 · [Anew Salon: A Conversation with Nabiha Syed, CEO of Mozilla Foundation](https://luma.com/anewsalon-nabihasyed)
+
+<a href="https://luma.com/anewsalon-nabihasyed"><img src="https://images.lumacdn.com/uploads/m1/a0e642bb-9151-4da5-9a43-9f478a593522.png" width="560" alt="Anew Salon: A Conversation with Nabiha Syed, CEO of Mozilla Foundation"></a>
+
+- 📍 526 Hudson St, New York, NY · 1.5 mi · TECH
+- 👤 organizzatore n/d · gratis, 79 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 09:00 · [Terrarium Founders Breakfast: Designing and Closing Pilots](https://luma.com/77g0kbq0)
+
+<a href="https://luma.com/77g0kbq0"><img src="https://images.lumacdn.com/uploads/bs/ada4a576-f6b0-4300-8b77-e2b21ecd8d85.png" width="560" alt="Terrarium Founders Breakfast: Designing and Closing Pilots"></a>
+
+- 📍 22 Vanderbilt, New York, NY · 3.2 mi · TECH
+- 👤 Yaniv Sadka, Mark Rosenblum, Tara Kaess · gratis, serve approvazione, 18 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 13:00 · [Next Gen Girls Summit:Tech Edition](https://luma.com/genztea-quim)
+
+<a href="https://luma.com/genztea-quim"><img src="https://images.lumacdn.com/uploads/aw/05ccf611-44d2-40d7-8de8-f5b20990734d.png" width="560" alt="Next Gen Girls Summit:Tech Edition"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.2 mi · TECH
+- 👤 Natalie Neptune, Cooperman Business Center · gratis, serve approvazione, 97 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [Stacksync x Supabase New York: AI That Does the Work](https://luma.com/stacksync-supabase-nyc)
+
+<a href="https://luma.com/stacksync-supabase-nyc"><img src="https://images.lumacdn.com/api-uploads/g6/4f534fd6-9865-4e6f-b6ad-e20a60916862.png" width="560" alt="Stacksync x Supabase New York: AI That Does the Work"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.5 mi · AI
+- 👤 Ignacio Malpartida, Walter Alvarez Ajata, Brittany Garrett · gratis, serve approvazione
+
+#### 19:00 · [Bereisheet Tech HR Meet-up](https://luma.com/plr4byht)
+
+<a href="https://luma.com/plr4byht"><img src="https://images.lumacdn.com/event-covers/r4/31e12ef5-726b-4bed-af1b-3f7d4a644187.jpg" width="560" alt="Bereisheet Tech HR Meet-up"></a>
+
+- 📍 Piermont, NY (indirizzo visibile solo agli iscritti) · 23.2 mi · TECH
+- 👤 Asaf Wolff, Ayelet (Ally) Nathaniel · gratis, serve approvazione, 20 posti rimasti
+
+---
+
 ## 🟦 Controllo del 30 ottobre 2026, 14:04 · 13 nuovi
 
 ### 🟧 Venerdì 30 ottobre
