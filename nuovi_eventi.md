@@ -1,5 +1,107 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 29 ottobre 2026, 21:07 · 12 nuovi
+
+### 🟧 Martedì 3 novembre
+
+#### 17:30 · [BCIs: Inflection or Peak?](https://luma.com/zhxf3by7)
+
+<a href="https://luma.com/zhxf3by7"><img src="https://images.lumacdn.com/event-covers/72/a017def3-e648-4e74-bcc9-c8df63255a10.png" width="560" alt="BCIs: Inflection or Peak?"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · TECH
+- 👤 Peter Zhegin, Lucy Wang, e184 · gratis, serve approvazione, 1 posti rimasti
+
+#### 19:00 · [NYC Free Flow Sauna Class for Founders & Leaders](https://luma.com/personafreeflownyc)
+
+<a href="https://luma.com/personafreeflownyc"><img src="https://images.lumacdn.com/uploads/pv/043078a7-d4e7-4b1e-851a-22bb3f37d94a.webp" width="560" alt="NYC Free Flow Sauna Class for Founders &amp; Leaders"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · TECH
+- 👤 Jasmine Yuen, Ed Giansante, Maddie · gratis, serve approvazione, 7 posti rimasti
+
+### 🟧 Mercoledì 4 novembre
+
+#### 16:00 · [Who controls the narrative? Financial Marketing in the age of AI](https://luma.com/5k1h7plm)
+
+<a href="https://luma.com/5k1h7plm"><img src="https://images.lumacdn.com/gallery-images/65/35bcb6b8-cb65-427f-9473-5db313436fe3.png" width="560" alt="Who controls the narrative? Financial Marketing in the age of AI"></a>
+
+- 📍 IBM One Madison Avenue, New York, NY · 2.2 mi · AI
+- 👤 Megan McCabe · gratis, serve approvazione, 48 posti rimasti
+
+#### 18:00 · [New York CISO Dinner](https://luma.com/kolenko-wgb4)
+
+<a href="https://luma.com/kolenko-wgb4"><img src="https://images.lumacdn.com/api-uploads/oo/a3d058d7-e8b4-4c74-8e6a-11fdb3acbb51.jpg" width="560" alt="New York CISO Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.8 mi · TECH
+- 👤 Kathy Kolenko, Richard Greenberg · gratis, serve approvazione
+
+#### 18:00 · [NYBCI26 x Neurotech Futures x NeuroNYC Mixer!](https://luma.com/z1by345e)
+
+<a href="https://luma.com/z1by345e"><img src="https://images.lumacdn.com/uploads/hy/56a8c57b-6efa-4409-82d6-e927c5466e42.png" width="560" alt="NYBCI26 x Neurotech Futures x NeuroNYC Mixer!"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Naveen Rao · gratis, esaurito
+
+### 🟧 Giovedì 5 novembre
+
+#### 10:00 · [Open Lab Fridays at Viam](https://luma.com/hfe0izm3)
+
+<a href="https://luma.com/hfe0izm3"><img src="https://images.lumacdn.com/uploads/wv/93b003d1-eab6-46bf-b772-1ef790252f2f.png" width="560" alt="Open Lab Fridays at Viam"></a>
+
+- 📍 Viam, New York, NY · 4.3 mi · TECH
+- 👤 Camila Lamoratta, Alyssa Demirjian, Shannon Bradshaw · gratis, serve approvazione
+
+#### 18:00 · [Claude for Marketers: A Hands-On Workshop](https://luma.com/fqinwhvw)
+
+<a href="https://luma.com/fqinwhvw"><img src="https://images.lumacdn.com/uploads/5l/dbe17a3b-99b1-4208-991c-0bdc69dc7790.png" width="560" alt="Claude for Marketers: A Hands-On Workshop"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Alex Disler, Matt Shenton, Vladimir Litoshenko · gratis, serve approvazione, 21 posti rimasti
+
+### 🟧 Mercoledì 11 novembre
+
+#### 10:00 · [Fierce Founders Coworking Day](https://luma.com/fierce-9jgs)
+
+<a href="https://luma.com/fierce-9jgs"><img src="https://images.lumacdn.com/uploads/tu/55b4e97a-d2a1-4195-9049-f89196f68cdd.jpg" width="560" alt="Fierce Founders Coworking Day"></a>
+
+- 📍 Luminary, New York, NY · 2.5 mi · TECH
+- 👤 Natalie Boykoff, Melissa Wallace · a pagamento, serve approvazione
+
+### 🟧 Giovedì 12 novembre
+
+#### 18:00 · [Claude for CMOs: The New Marketing Operating Model](https://luma.com/claude-h03c)
+
+<a href="https://luma.com/claude-h03c"><img src="https://images.lumacdn.com/api-uploads/0q/e4705512-6443-4166-86fa-9b665cc96612.png" width="560" alt="Claude for CMOs: The New Marketing Operating Model"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Lara Shackelford, Francisco Opazo · gratis, serve approvazione, 17 posti rimasti
+
+#### 18:30 · [UXC Design Week | Day 4: Portfolio2Hire - Portfolio Reviews](https://luma.com/ctkvjq1t)
+
+<a href="https://luma.com/ctkvjq1t"><img src="https://images.lumacdn.com/uploads/29/c9e6eac8-2130-4974-9f43-cb9c7ee65142.png" width="560" alt="UXC Design Week | Day 4: Portfolio2Hire - Portfolio Reviews"></a>
+
+- 📍 NYU 370 Jay Street, Brooklyn, NY · 1.7 mi · TECH
+- 👤 UXC NYU · gratis, serve approvazione, 16 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [The Postgres Mistakes that we all still make](https://luma.com/kr6ojy0g)
+
+<a href="https://luma.com/kr6ojy0g"><img src="https://images.lumacdn.com/uploads/7k/17d85aff-633c-4cb7-b232-120892612baa.png" width="560" alt="The Postgres Mistakes that we all still make"></a>
+
+- 📍 5 Bryant Pk, New York, NY · 3.0 mi · TECH
+- 👤 Mila Zhou · gratis
+
+### 🟧 Giovedì 3 dicembre
+
+#### 17:00 · [The Future of Fintech: Dinner, Drinks, & Conversation](https://luma.com/vuhauwjq)
+
+<a href="https://luma.com/vuhauwjq"><img src="https://images.lumacdn.com/uploads/1d/3ace7308-8310-4011-9b3e-a9b8cd8eb11d.png" width="560" alt="The Future of Fintech: Dinner, Drinks, &amp; Conversation"></a>
+
+- 📍 130 William St, New York, NY · 0.2 mi · TECH
+- 👤 Laasya Kanumuri · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 29 ottobre 2026, 14:32 · 25 nuovi
 
 ### 🟧 Venerdì 30 ottobre
