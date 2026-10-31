@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 31 ottobre 2026, 15:21 · 1 nuovi
+
+### 🟧 Venerdì 6 novembre
+
+#### 12:15 · [AI 究竟属于谁？｜CEC 对话马文彦暨《Who Owns AI?》新书分享会](https://luma.com/29mmkvic)
+
+<a href="https://luma.com/29mmkvic"><img src="https://images.lumacdn.com/uploads/p6/38af282b-ddf2-404e-9bd0-bba7302a8a47.png" width="560" alt="AI 究竟属于谁？｜CEC 对话马文彦暨《Who Owns AI?》新书分享会"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 Tom Wang · gratis, serve approvazione, 32 posti rimasti
+
+---
+
 ## 🟦 Controllo del 31 ottobre 2026, 08:43 · 2 nuovi
 
 ### 🟧 Sabato 7 novembre
