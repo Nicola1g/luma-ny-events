@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 31 ottobre 2026, 08:43 · 2 nuovi
+
+### 🟧 Sabato 7 novembre
+
+#### 14:00 · [Intro to Soldering & Electronics: Make a Mini Piano](https://luma.com/vwjbgb4s)
+
+<a href="https://luma.com/vwjbgb4s"><img src="https://images.lumacdn.com/uploads/uj/bf4a07c2-755e-4ecd-a736-4e5b2363ba6c.png" width="560" alt="Intro to Soldering &amp; Electronics: Make a Mini Piano"></a>
+
+- 📍 67 35th St, Brooklyn, NY · 3.9 mi · TECH
+- 👤 Desk Job · a pagamento, 4 posti rimasti
+
+### 🟧 Lunedì 9 novembre
+
+#### 13:00 · [Ahmed N. Tantawy in conversation with Jurij Paraszczak](https://luma.com/nyu-kvsu)
+
+<a href="https://luma.com/nyu-kvsu"><img src="https://images.lumacdn.com/uploads/0x/f6936b22-baab-452d-a30c-a79007af0b3d.png" width="560" alt="Ahmed N. Tantawy in conversation with Jurij Paraszczak"></a>
+
+- 📍 370 Jay St, Brooklyn, NY · 1.7 mi · TECH
+- 👤 CUSP at NYU Tandon · gratis
+
+---
+
 ## 🟦 Controllo del 31 ottobre 2026, 01:54 · 5 nuovi
 
 ### 🟧 Lunedì 2 novembre
