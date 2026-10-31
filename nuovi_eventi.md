@@ -1,5 +1,54 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 31 ottobre 2026, 01:54 · 5 nuovi
+
+### 🟧 Lunedì 2 novembre
+
+#### 18:00 · [UGLY TALK: FAILURE IS KEY TO SUCCESS](https://luma.com/rm95oikr)
+
+<a href="https://luma.com/rm95oikr"><img src="https://images.lumacdn.com/uploads/cr/e8ce76ca-1b78-4420-8f3f-148bfe598d7e.jpg" width="560" alt="UGLY TALK: FAILURE IS KEY TO SUCCESS"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.6 mi · TECH
+- 👤 Ugly Talk HQ, Victoria Yampolsky, The Startup Station · gratis, serve approvazione
+
+### 🟧 Martedì 3 novembre
+
+#### 19:00 · [CEE Drinks in Manhattan X Metis Ventures](https://luma.com/gpw9skxc)
+
+<a href="https://luma.com/gpw9skxc"><img src="https://images.lumacdn.com/uploads/y6/fe1b9388-b1e5-495c-80cb-0de375a182a1.png" width="560" alt="CEE Drinks in Manhattan X Metis Ventures"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.6 mi · TECH
+- 👤 Mircea Ghita · gratis, serve approvazione, 23 posti rimasti
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:00 · [DeepTech DeepDive With ØDX](https://luma.com/try3xe9d)
+
+<a href="https://luma.com/try3xe9d"><img src="https://images.lumacdn.com/uploads/jl/da408a5d-7717-4be6-b0f8-595ecf878cb2.jpg" width="560" alt="DeepTech DeepDive With ØDX"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · AI
+- 👤 Ryan Levychin, Ishita Wadhwa, Nathaniel Norman · gratis, serve approvazione, 42 posti rimasti
+
+### 🟧 Giovedì 5 novembre
+
+#### 08:00 · [Founders Breakfast Club with Rho](https://luma.com/h21a8d7s)
+
+<a href="https://luma.com/h21a8d7s"><img src="https://images.lumacdn.com/uploads/12/ffdb8f40-699e-4a37-84f1-929ba316aa2e.png" width="560" alt="Founders Breakfast Club with Rho"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · TECH
+- 👤 Stephan Rihs, NYC Founders & Operators, Jacqui Teng · gratis, serve approvazione, 3 posti rimasti
+
+### 🟧 Sabato 7 novembre
+
+#### 09:00 · [Corgi Run Club NYC](https://luma.com/ngq8owfr)
+
+<a href="https://luma.com/ngq8owfr"><img src="https://images.lumacdn.com/uploads/qd/21e57ab1-9657-45be-9c66-ae6f30a59556.png" width="560" alt="Corgi Run Club NYC"></a>
+
+- 📍 Pier 34 at Hudson River Park, New York, NY · 1.0 mi · TECH
+- 👤 Maddie · gratis
+
+---
+
 ## 🟦 Controllo del 30 ottobre 2026, 18:27 · 7 nuovi
 
 ### 🟧 Lunedì 2 novembre
