@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 1 novembre 2026, 01:19 · 2 nuovi
+
+### 🟧 Martedì 3 novembre
+
+#### 18:30 · [Intro to Laser Cutting & Engraving: Basic Use & Safety](https://luma.com/f1e5pxmn)
+
+<a href="https://luma.com/f1e5pxmn"><img src="https://images.lumacdn.com/uploads/1d/e0f5178f-4a2c-4d72-b161-b530f7f8249f.jpg" width="560" alt="Intro to Laser Cutting &amp; Engraving: Basic Use &amp; Safety"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 dillon rowe, Fat Cat Fab Lab · a pagamento, 1 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 17:30 · [A Claude SMB Salon in Soho NY | Tinker Lab by VCM](https://luma.com/xdthaw46)
+
+<a href="https://luma.com/xdthaw46"><img src="https://images.lumacdn.com/uploads/5i/a8d43bd2-1690-4999-883e-3fb6e04faf82.png" width="560" alt="A Claude SMB Salon in Soho NY | Tinker Lab by VCM"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Vibe Code Mama, VCM operation · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 31 ottobre 2026, 20:11 · 1 nuovi
 
 ### 🟧 Giovedì 12 novembre
