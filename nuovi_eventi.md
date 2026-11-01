@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 31 ottobre 2026, 20:11 · 1 nuovi
+
+### 🟧 Giovedì 12 novembre
+
+#### 18:00 · [Pepper NYC - Healthcare Data - Meetup 26Q4](https://luma.com/n3mpdswl)
+
+<a href="https://luma.com/n3mpdswl"><img src="https://images.lumacdn.com/event-covers/ij/ea4ad88a-02d5-4c74-bb41-ee0a93f54966.png" width="560" alt="Pepper NYC - Healthcare Data - Meetup 26Q4"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.5 mi · TECH
+- 👤 Xavier Barnes, Pepper NYC · a pagamento, serve approvazione
+
+---
+
 ## 🟦 Controllo del 31 ottobre 2026, 15:21 · 1 nuovi
 
 ### 🟧 Venerdì 6 novembre
