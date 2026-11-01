@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 1 novembre 2026, 11:06 · 3 nuovi
+
+### 🟧 Mercoledì 11 novembre
+
+#### 09:00 · [Build City x NEAR Legion: NEAR Private AI Hackathon NYC](https://luma.com/36b8xbzn)
+
+<a href="https://luma.com/36b8xbzn"><img src="https://images.lumacdn.com/uploads/q9/b3ce3169-d912-434c-8d97-8497962c9034.png" width="560" alt="Build City x NEAR Legion: NEAR Private AI Hackathon NYC"></a>
+
+- 📍 The Wilson, New York, NY · 2.4 mi · AI
+- 👤 Build City, Navneet Shrivastava, Tony Singh · gratis
+
+### 🟧 Giovedì 12 novembre
+
+#### 07:30 · [Surgical Outcomes Hackathon](https://luma.com/d5y8l7ir)
+
+<a href="https://luma.com/d5y8l7ir"><img src="https://images.unsplash.com/photo-1635585558406-23471c000853?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxMDd8fHN1cmdlcnl8ZW58MHx8fHwxNzkzMzA2ODAwfDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Surgical Outcomes Hackathon"></a>
+
+- 📍 Regina M. McGinn, MD Medical Education Center, Staten Island, NY · 9.8 mi · TECH
+- 👤 Tamar Gordis, Gabrielle Dabrowski · gratis, 47 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Claude for Marketers: A Hands-On Workshop](https://luma.com/9aegwolg)
+
+<a href="https://luma.com/9aegwolg"><img src="https://images.lumacdn.com/uploads/uu/9b4a2772-bc3a-40f7-bdf8-8197db3fe920.png" width="560" alt="Claude for Marketers: A Hands-On Workshop"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · AI
+- 👤 Alex Disler, Matt Shenton, Vladimir Litoshenko · gratis, serve approvazione, 17 posti rimasti
+
+---
+
 ## 🟦 Controllo del 1 novembre 2026, 01:19 · 2 nuovi
 
 ### 🟧 Martedì 3 novembre
