@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 1 novembre 2026, 17:09 · 3 nuovi
+
+### 🟧 Mercoledì 4 novembre
+
+#### 17:30 · [AI After Hours: Forecasting in the Age of AI](https://luma.com/k8r0a007)
+
+<a href="https://luma.com/k8r0a007"><img src="https://images.lumacdn.com/uploads/po/dcab5758-11b7-4e25-8413-a6a355f68897.png" width="560" alt="AI After Hours: Forecasting in the Age of AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · AI
+- 👤 organizzatore n/d · gratis, serve approvazione, 22 posti rimasti
+
+### 🟧 Sabato 7 novembre
+
+#### 13:00 · [AI Kickback](https://luma.com/skx8fxyk)
+
+<a href="https://luma.com/skx8fxyk"><img src="https://images.lumacdn.com/uploads/by/12ba0a7a-e4bc-4008-829c-b81926e2b0d1.jpg" width="560" alt="AI Kickback"></a>
+
+- 📍 Moxy NYC Times Square, New York, NY · 2.9 mi · AI
+- 👤 Leonzo Vargas, Brian "Berg" Carson · gratis, 22 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Nanonite Social: NYC Nanotechnology Meetup](https://luma.com/txvn5a2j)
+
+<a href="https://luma.com/txvn5a2j"><img src="https://images.lumacdn.com/uploads/dh/9ffb8f29-644a-487d-8d9d-10cbbd3e1067.png" width="560" alt="Nanonite Social: NYC Nanotechnology Meetup"></a>
+
+- 📍 Time Out Market Union Square, New York, NY · 1.7 mi · TECH
+- 👤 Jacob Trevino · gratis
+
+---
+
 ## 🟦 Controllo del 1 novembre 2026, 11:06 · 3 nuovi
 
 ### 🟧 Mercoledì 11 novembre
