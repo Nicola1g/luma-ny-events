@@ -1,5 +1,141 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 2 novembre 2026, 14:34 · 16 nuovi
+
+### 🟧 Lunedì 2 novembre
+
+#### 13:00 · [Personal Agent Workshop Part 1](https://luma.com/k08b77og)
+
+<a href="https://luma.com/k08b77og"><img src="https://images.lumacdn.com/uploads/xo/60e0ae98-371e-42cb-9291-2fd58a761cbd.png" width="560" alt="Personal Agent Workshop Part 1"></a>
+
+- 📍 5 MetroTech Center room 400, Brooklyn, NY · 1.7 mi · AI
+- 👤 Dave Nielsen, Yuxin Ren · gratis, serve approvazione, 41 posti rimasti
+
+#### 19:00 · [90/30 NYC: Last AI Built by Humans](https://luma.com/2lw679of)
+
+<a href="https://luma.com/2lw679of"><img src="https://images.lumacdn.com/uploads/0p/c359b247-9217-46ff-a885-e85f3186e347.jpg" width="560" alt="90/30 NYC: Last AI Built by Humans"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · AI
+- 👤 James Burrell, Vinayak Sharma, Nikillan Rajesh · gratis
+
+### 🟧 Mercoledì 4 novembre
+
+#### 15:00 · [BCI Readiness Forum](https://luma.com/bci-readiness-nyc-2026)
+
+<a href="https://luma.com/bci-readiness-nyc-2026"><img src="https://images.lumacdn.com/uploads/c7/c53a90ad-1cde-464f-9e47-9ccbb58e440c.png" width="560" alt="BCI Readiness Forum"></a>
+
+- 📍 Alumni Ventures, New York, NY · 2.7 mi · TECH
+- 👤 Alumni Ventures, Evy Chen, Naveen Rao · gratis, serve approvazione
+
+#### 18:00 · [Lawtrades: Private Screening of You Can See Everything](https://luma.com/lawtrades-h6on)
+
+<a href="https://luma.com/lawtrades-h6on"><img src="https://images.lumacdn.com/uploads/2t/4536ab5b-333e-47b9-b439-fc551a1a98e8.webp" width="560" alt="Lawtrades: Private Screening of You Can See Everything"></a>
+
+- 📍 The Cinemas NYC, New York, NY · 0.4 mi · AI
+- 👤 Tommie Tavares-Ferreira, Ashish Walia, Raad · gratis, serve approvazione
+
+### 🟧 Giovedì 5 novembre
+
+#### 08:00 · [Founders Fitness Club presented by FH x FCIB](https://luma.com/founders-lo1v)
+
+<a href="https://luma.com/founders-lo1v"><img src="https://images.lumacdn.com/uploads/2d/e518f3e4-3e9a-4be9-bb2d-2fa1364bdda2.png" width="560" alt="Founders Fitness Club presented by FH x FCIB"></a>
+
+- 📍 Grind House Manhattan, New York, NY · 1.9 mi · TECH
+- 👤 Louisa Li, Damian Tenuta, Lou Abrams · gratis, serve approvazione, esaurito
+
+#### 18:00 · [Founder Golf with Cluster & Hammock (a16z speedrun)](https://luma.com/o6v4jnuf)
+
+<a href="https://luma.com/o6v4jnuf"><img src="https://images.lumacdn.com/uploads/7x/7e47ea91-2412-4d7e-8f7a-848a55ef187a.jpg" width="560" alt="Founder Golf with Cluster &amp; Hammock (a16z speedrun)"></a>
+
+- 📍 Chelsea Piers Golf Club, New York, NY · 2.3 mi · TECH
+- 👤 Enrique Goudet, Luis Costa, Will Dennis · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Martedì 10 novembre
+
+#### 11:00 · [Game Design in Python](https://luma.com/4y6rezqc)
+
+<a href="https://luma.com/4y6rezqc"><img src="https://images.lumacdn.com/uploads/bi/175e52ef-1771-43b9-a809-e8bd05aced7e.png" width="560" alt="Game Design in Python"></a>
+
+- 📍 NYU MakerSpace, Brooklyn, NY · 1.6 mi · TECH
+- 👤 NYU MakerSpace Design Lab · gratis, 36 posti rimasti
+
+### 🟧 Mercoledì 11 novembre
+
+#### 16:00 · [nextNYC x Queen One Startup Marketers Happy Hour + Panel: AI — Best or worst thing ever for marketing?](https://luma.com/nextnyc-dapf)
+
+<a href="https://luma.com/nextnyc-dapf"><img src="https://images.lumacdn.com/uploads/rl/299b444c-04c8-46ae-a335-9fa6ae22a615.png" width="560" alt="nextNYC x Queen One Startup Marketers Happy Hour + Panel: AI — Best or worst thing ever for marketing?"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · AI
+- 👤 nextNYC · gratis, serve approvazione
+
+### 🟧 Giovedì 12 novembre
+
+#### 09:00 · [Coffee CARTesia comes to New York!](https://luma.com/0960vqe8)
+
+<a href="https://luma.com/0960vqe8"><img src="https://images.lumacdn.com/uploads/du/f9febc7c-5bdb-4b78-ac3c-e294ac6f5c07.png" width="560" alt="Coffee CARTesia comes to New York!"></a>
+
+- 📍 Hudson River Park, New York, NY · 1.2 mi · AI
+- 👤 Cartesia Events · gratis, serve approvazione
+
+#### 18:30 · [Why You Don’t Trust AI (And What You Can Do About It) w/ Daniel Dobrygowski](https://luma.com/pe4g09px)
+
+<a href="https://luma.com/pe4g09px"><img src="https://images.lumacdn.com/uploads/2a/b2b25db1-2705-40d3-af1e-cdddfcf8f4c9.png" width="560" alt="Why You Don’t Trust AI (And What You Can Do About It) w/ Daniel Dobrygowski"></a>
+
+- 📍 Soldato Books & Records, Rutherford, NJ · 9.4 mi · AI
+- 👤 Tiffany Decker · gratis, 65 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 10:00 · [Founders Friday by Neo with Becky Mercer Bavli](https://luma.com/hq1142s2)
+
+<a href="https://luma.com/hq1142s2"><img src="https://images.lumacdn.com/uploads/dy/545e837b-dc9e-4d51-a4f0-be2f2f3cbb34.png" width="560" alt="Founders Friday by Neo with Becky Mercer Bavli"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.3 mi · TECH
+- 👤 Neo · gratis, 90 posti rimasti
+
+#### 11:00 · [Startup Accelerator Program info session](https://luma.com/patvxguh)
+
+<a href="https://luma.com/patvxguh"><img src="https://images.lumacdn.com/event-covers/pi/a0630756-a075-44b4-b2a5-925d510968a6" width="560" alt="Startup Accelerator Program info session"></a>
+
+- 📍 NYU Entrepreneurial Institute (Leslie eLab), New York, New York · 1.3 mi · TECH
+- 👤 Jen Curtis · gratis
+
+#### 18:00 · [Factory Docking Station | Columbia x NYU](https://luma.com/factory-columbiaxnyu)
+
+<a href="https://luma.com/factory-columbiaxnyu"><img src="https://images.lumacdn.com/uploads/yj/445d5946-4c25-4605-9d0a-c1cefac26e42.png" width="560" alt="Factory Docking Station | Columbia x NYU"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · AI
+- 👤 Ashley Jepson · gratis, serve approvazione
+
+### 🟧 Sabato 14 novembre
+
+#### 15:00 · [Your Code Speaks for Itself. Can You?](https://luma.com/xkeypmhx)
+
+<a href="https://luma.com/xkeypmhx"><img src="https://images.lumacdn.com/event-covers/w3/a5b34535-d0f0-4cee-9e2b-b4a0448744ac" width="560" alt="Your Code Speaks for Itself. Can You?"></a>
+
+- 📍 Equal Space ES550 Tech & Innovation Campus, Newark, NJ · 8.8 mi · TECH
+- 👤 Raphael Husbands, Mariah Bayne · gratis
+
+### 🟧 Lunedì 7 dicembre
+
+#### 18:00 · [A Civic Tech’ish Happy Hour: Holiday Edition](https://luma.com/5vw9be8v)
+
+<a href="https://luma.com/5vw9be8v"><img src="https://images.lumacdn.com/uploads/c7/6c22996e-a577-458d-aa67-5e3184334577.gif" width="560" alt="A Civic Tech’ish Happy Hour: Holiday Edition"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 Jonathan Internicola · gratis, serve approvazione, 162 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 09:00 · [Monthly Coffee with Crystal Venture Partners](https://luma.com/76004g7k)
+
+<a href="https://luma.com/76004g7k"><img src="https://images.lumacdn.com/uploads/yi/93a48bc1-e0ab-418c-9808-bc4d1acde54e.png" width="560" alt="Monthly Coffee with Crystal Venture Partners"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 Isabel Fields · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 2 novembre 2026, 01:20 · 5 nuovi
 
 ### 🟧 Giovedì 5 novembre
