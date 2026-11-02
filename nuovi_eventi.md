@@ -1,5 +1,54 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 2 novembre 2026, 01:20 · 5 nuovi
+
+### 🟧 Giovedì 5 novembre
+
+#### 18:15 · [Inside TPM: Technical Product Management across Industries](https://luma.com/lls8cxxu)
+
+<a href="https://luma.com/lls8cxxu"><img src="https://images.lumacdn.com/uploads/bv/262134ab-afd8-4de6-a296-bb48025a1cf5.png" width="560" alt="Inside TPM: Technical Product Management across Industries"></a>
+
+- 📍 NYU Global Center for Academic and Spiritual Life, New York, NY · 1.3 mi · TECH
+- 👤 Charice Huang, Pope Cruz, Tech@NYU · gratis
+
+### 🟧 Martedì 10 novembre
+
+#### 17:00 · [Tech@NYU x Claude: Hackday 007](https://luma.com/30c62y79)
+
+<a href="https://luma.com/30c62y79"><img src="https://images.lumacdn.com/uploads/wo/a01849fb-4d40-4860-9db0-144c1b46b8b0.png" width="560" alt="Tech@NYU x Claude: Hackday 007"></a>
+
+- 📍 NYU Global Center for Academic and Spiritual Life, New York, NY · 1.3 mi · AI
+- 👤 Charice Huang, Tech@NYU, Pope Cruz · gratis
+
+### 🟧 Domenica 15 novembre
+
+#### 14:00 · [Women as Operators Presents: Wine 101](https://luma.com/106ume4w)
+
+<a href="https://luma.com/106ume4w"><img src="https://images.lumacdn.com/uploads/d2/cb7f357b-80ad-4170-8159-7cd6cd4d5058.png" width="560" alt="Women as Operators Presents: Wine 101"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.4 mi · TECH
+- 👤 Nickolas Monterroso, Shweta S, Kree Zhang · gratis, serve approvazione, 22 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 08:00 · [NYC UXR Coffee Hang ☕️](https://luma.com/bue35gl6)
+
+<a href="https://luma.com/bue35gl6"><img src="https://images.lumacdn.com/gallery-images/rr/1d8b007f-cd7e-4b06-97c5-f7c3b71c93bf.png" width="560" alt="NYC UXR Coffee Hang ☕️"></a>
+
+- 📍 Devoción, Brooklyn, NY · 2.0 mi · TECH
+- 👤 Kaela Gallo, Angie Avera · gratis, 17 posti rimasti
+
+### 🟧 Sabato 12 dicembre
+
+#### 14:00 · [NJ Code & Coffee - December meetup](https://luma.com/k275iuoq)
+
+<a href="https://luma.com/k275iuoq"><img src="https://images.lumacdn.com/event-covers/w3/a5b34535-d0f0-4cee-9e2b-b4a0448744ac" width="560" alt="NJ Code &amp; Coffee - December meetup"></a>
+
+- 📍 Equal Space ES550 Tech & Innovation Campus, Newark, NJ · 8.8 mi · TECH
+- 👤 Raphael Husbands · gratis
+
+---
+
 ## 🟦 Controllo del 1 novembre 2026, 17:09 · 3 nuovi
 
 ### 🟧 Mercoledì 4 novembre
