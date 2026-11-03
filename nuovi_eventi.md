@@ -1,5 +1,166 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 3 novembre 2026, 14:34 · 19 nuovi
+
+### 🟧 Giovedì 5 novembre
+
+#### 18:00 · [EA Data & Tech Meetup](https://luma.com/njbsozin)
+
+<a href="https://luma.com/njbsozin"><img src="https://images.unsplash.com/photo-1644088379091-d574269d422f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw0fHxkYXRhfGVufDB8fHx8MTc3MDA1MDU3MXwy&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="EA Data &amp; Tech Meetup"></a>
+
+- 📍 Juke Bar, New York, New York · 1.7 mi · TECH
+- 👤 Jonathan Calenzani · gratis, serve approvazione
+
+#### 18:00 · [NYC DSSG | Data Diplomats For Nonprofits - November Happy Hour](https://luma.com/f0decmbv)
+
+<a href="https://luma.com/f0decmbv"><img src="https://images.lumacdn.com/gallery-images/image-gen/thanksgiving/scissor-cut-contour-a-paper-handprint-turkey-craft-placed-at-a-table-setting-colorful-feathers-made-from-traced-fingers.png" width="560" alt="NYC DSSG | Data Diplomats For Nonprofits - November Happy Hour"></a>
+
+- 📍 Pioneers Bar NYC, New York, NY · 2.5 mi · TECH
+- 👤 DSSG NYC | Data Diplomats for Nonprofits · gratis
+
+#### 18:30 · [Boba Making for VCs and Founders](https://luma.com/whcrrc4g)
+
+<a href="https://luma.com/whcrrc4g"><img src="https://images.lumacdn.com/uploads/9o/e1f67251-d5a2-4a5e-b82d-2a84e03fc023.png" width="560" alt="Boba Making for VCs and Founders"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.4 mi · TECH
+- 👤 Theophila Lee, Jazalyn Cruz, Weilyn Chong · gratis, serve approvazione, 12 posti rimasti
+
+#### 18:45 · [Business Models for Human Flourishing](https://luma.com/n1kayp7d)
+
+<a href="https://luma.com/n1kayp7d"><img src="https://images.lumacdn.com/gallery-images/uy/c9489957-0894-4e39-99f1-198788400949.png" width="560" alt="Business Models for Human Flourishing"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 Tusk & Quill · a pagamento, 21 posti rimasti
+
+### 🟧 Sabato 7 novembre
+
+#### 09:00 · [First Light · A FoundersBrief Run Club](https://luma.com/yafclnv6)
+
+<a href="https://luma.com/yafclnv6"><img src="https://images.lumacdn.com/uploads/ei/8100c855-227f-46f7-9144-b1ea3ebfa715.png" width="560" alt="First Light · A FoundersBrief Run Club"></a>
+
+- 📍 Pier 46 at Hudson River Park, New York, NY · 1.5 mi · TECH
+- 👤 Christian Holland, Ben Cociuba · gratis, serve approvazione, esaurito
+
+#### 14:00 · [Solo Unicorn November Social Mixer](https://luma.com/abgfd5j8)
+
+<a href="https://luma.com/abgfd5j8"><img src="https://images.lumacdn.com/uploads/u5/e3b50342-9e3b-46a8-8d07-67d930ec8895.png" width="560" alt="Solo Unicorn November Social Mixer"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Solo Unicorn Club, Jessica · gratis, serve approvazione, 88 posti rimasti
+
+### 🟧 Martedì 10 novembre
+
+#### 18:30 · [CTO dinner for healthcare startup leaders: co-hosted by Craniometrix and Light-it](https://luma.com/qd2wohcw)
+
+<a href="https://luma.com/qd2wohcw"><img src="https://images.lumacdn.com/uploads/vk/85cd1449-590f-42a7-aff7-1d102b1258ce.png" width="560" alt="CTO dinner for healthcare startup leaders: co-hosted by Craniometrix and Light-it"></a>
+
+- 📍 10 E 33rd St, New York, NY · 2.6 mi · AI
+- 👤 Paloma Corona, Nicole, Josefina Ruiz · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Mercoledì 11 novembre
+
+#### 17:00 · [ElevenLabs LATAM Customer & Partners Mixer | Summit NYC](https://luma.com/4kdzz9fb)
+
+<a href="https://luma.com/4kdzz9fb"><img src="https://images.lumacdn.com/uploads/d2/11131a7d-97d9-486a-ba21-207f345e35e2.png" width="560" alt="ElevenLabs LATAM Customer &amp; Partners Mixer | Summit NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.3 mi · TECH
+- 👤 Arturo Camargo, Noka Reyes · gratis, serve approvazione
+
+#### 18:00 · [Fireside chat with Reeti Sanghrajka](https://luma.com/yuekqoyg)
+
+<a href="https://luma.com/yuekqoyg"><img src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxfHxzY2llbmNlfGVufDB8fHx8MTc5MzYyNTMzNnww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Fireside chat with Reeti Sanghrajka"></a>
+
+- 📍 Bioventure Elab, New York, NY · 4.2 mi · TECH
+- 👤 Nicholas Bartelo · gratis
+
+### 🟧 Giovedì 12 novembre
+
+#### 10:00 · [Civic Tech x Public Sector Coworking Day](https://luma.com/0wd5on6g)
+
+<a href="https://luma.com/0wd5on6g"><img src="https://images.lumacdn.com/uploads/6u/824cd0c5-0b21-43df-8bb0-32f4d3cb7d2b.png" width="560" alt="Civic Tech x Public Sector Coworking Day"></a>
+
+- 📍 18 W 40th St, New York, NY · 3.0 mi · TECH
+- 👤 Nancy Wang, Jason Malefakis · a pagamento, serve approvazione
+
+#### 18:00 · [Can AI help nonprofits fundraise?](https://luma.com/6xqgrd69)
+
+<a href="https://luma.com/6xqgrd69"><img src="https://images.lumacdn.com/uploads/sa/c16908d4-c283-4190-a86f-0e44ffc7289b.png" width="560" alt="Can AI help nonprofits fundraise?"></a>
+
+- 📍 215 Park Ave S suite 2001, New York, NY · 1.9 mi · AI
+- 👤 Aboard Team · gratis, serve approvazione, 110 posti rimasti
+
+### 🟧 Lunedì 16 novembre
+
+#### 17:00 · [Agents, Unleashed. Governance, Built In.](https://luma.com/e6ypfnyp)
+
+<a href="https://luma.com/e6ypfnyp"><img src="https://images.lumacdn.com/uploads/pk/70803eca-acb3-450b-8aae-93ee53679fbc.png" width="560" alt="Agents, Unleashed. Governance, Built In."></a>
+
+- 📍 Amali, New York, NY · 4.0 mi · AI
+- 👤 Nimble Events, Hetz Ventures · gratis, serve approvazione, 26 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Turning a New Leaf: Canadians in Tech](https://luma.com/x87s3cjv)
+
+<a href="https://luma.com/x87s3cjv"><img src="https://images.lumacdn.com/uploads/is/a70dfd81-4544-4a81-95ef-6d5ed4273b67.jpg" width="560" alt="Turning a New Leaf: Canadians in Tech"></a>
+
+- 📍 29 W 30th St, New York, NY · 2.5 mi · TECH
+- 👤 Fortuna Health · gratis, 33 posti rimasti
+
+#### 18:00 · [Closing the Gap Between Business Systems & AI: An Executive Dinner](https://luma.com/uvwycivl)
+
+<a href="https://luma.com/uvwycivl"><img src="https://images.lumacdn.com/uploads/ac/da2cc76d-2dab-452d-9a62-e067b1bb087a.webp" width="560" alt="Closing the Gap Between Business Systems &amp; AI: An Executive Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.7 mi · AI
+- 👤 Atolio · gratis, serve approvazione, 10 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 17:00 · [Founder, Funder, Or Just Finder Pt 4](https://luma.com/22vh9u2d)
+
+<a href="https://luma.com/22vh9u2d"><img src="https://images.lumacdn.com/uploads/a3/3e5fa3df-4438-42c5-ab7d-bbcd192000c9.jpg" width="560" alt="Founder, Funder, Or Just Finder Pt 4"></a>
+
+- 📍 Hotel Seville NoMad - The Unbound Collection by Hyatt, New York, NY · 2.4 mi · TECH
+- 👤 Peiheng Wu · gratis
+
+### 🟧 Martedì 12 gennaio
+
+#### 19:00 · [Build with AI Meetup - Jan](https://luma.com/78jpwbkg)
+
+<a href="https://luma.com/78jpwbkg"><img src="https://images.lumacdn.com/uploads/rr/46da5cb9-0d5f-4087-91ea-cdd1503da953.png" width="560" alt="Build with AI Meetup - Jan"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.6 mi · AI
+- 👤 Team @ AudaciousAF · gratis
+
+### 🟧 Martedì 9 febbraio
+
+#### 18:00 · [Entrepreneurs Roundtable 222 - New York City’s Longest-Running Startup Event Series, Since 2007](https://luma.com/itrtme3w)
+
+<a href="https://luma.com/itrtme3w"><img src="https://images.lumacdn.com/event-covers/bt/b7398614-1abe-4335-99e5-482bbea4e4f2.jpg" width="560" alt="Entrepreneurs Roundtable 222 - New York City’s Longest-Running Startup Event Series, Since 2007"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 Murat Aktihanoglu, ShoYoung Shin, Jonathan Axelrod · gratis, serve approvazione, 397 posti rimasti
+
+### 🟧 Martedì 9 marzo
+
+#### 18:00 · [Entrepreneurs Roundtable 223 - New York City’s Longest-Running Startup Event Series, Since 2007](https://luma.com/v9l5jxky)
+
+<a href="https://luma.com/v9l5jxky"><img src="https://images.lumacdn.com/event-covers/bt/b7398614-1abe-4335-99e5-482bbea4e4f2.jpg" width="560" alt="Entrepreneurs Roundtable 223 - New York City’s Longest-Running Startup Event Series, Since 2007"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Murat Aktihanoglu, ShoYoung Shin, Jonathan Axelrod · gratis, serve approvazione, 397 posti rimasti
+
+### 🟧 Martedì 6 aprile
+
+#### 18:00 · [Entrepreneurs Roundtable 224 - New York City’s Longest-Running Startup Event Series, Since 2007](https://luma.com/ky3g27ws)
+
+<a href="https://luma.com/ky3g27ws"><img src="https://images.lumacdn.com/event-covers/bt/b7398614-1abe-4335-99e5-482bbea4e4f2.jpg" width="560" alt="Entrepreneurs Roundtable 224 - New York City’s Longest-Running Startup Event Series, Since 2007"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Murat Aktihanoglu, ShoYoung Shin, Jonathan Axelrod · gratis, serve approvazione, 397 posti rimasti
+
+---
+
 ## 🟦 Controllo del 3 novembre 2026, 06:00 · 3 nuovi
 
 ### 🟧 Giovedì 5 novembre
