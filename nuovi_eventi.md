@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 3 novembre 2026, 06:00 · 3 nuovi
+
+### 🟧 Giovedì 5 novembre
+
+#### 18:00 · [Not So Boring AI](https://luma.com/trwqymvi)
+
+<a href="https://luma.com/trwqymvi"><img src="https://images.lumacdn.com/gallery-images/uz/49704622-9e5f-46ed-ad62-46dc3ed83c20" width="560" alt="Not So Boring AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · AI
+- 👤 GEORGE · gratis, serve approvazione
+
+### 🟧 Venerdì 13 novembre
+
+#### 17:00 · [NYC Claude Art & AI: Go-to-Market (G2M) Meetup](https://luma.com/claude-cgq5)
+
+<a href="https://luma.com/claude-cgq5"><img src="https://images.lumacdn.com/api-uploads/s0/ae76caea-7ed9-4121-aff8-c00cf7cae5f8.png" width="560" alt="NYC Claude Art &amp; AI: Go-to-Market (G2M) Meetup"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 Kel-Kel · gratis, serve approvazione, 152 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:30 · [Growing a Startup / GTM](https://luma.com/umky1xds)
+
+<a href="https://luma.com/umky1xds"><img src="https://images.lumacdn.com/uploads/fj/fd31d5f5-ea19-4a47-9144-82863c6156a4.png" width="560" alt="Growing a Startup / GTM"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · TECH
+- 👤 Charice Huang, Tech@NYU, Pope Cruz · gratis
+
+---
+
 ## 🟦 Controllo del 2 novembre 2026, 21:57 · 18 nuovi
 
 ### 🟧 Mercoledì 4 novembre
