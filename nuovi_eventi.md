@@ -1,5 +1,163 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 2 novembre 2026, 21:57 · 18 nuovi
+
+### 🟧 Mercoledì 4 novembre
+
+#### 18:00 · [Secrets of AI-Pilled Organizations](https://luma.com/lvql9buv)
+
+<a href="https://luma.com/lvql9buv"><img src="https://images.lumacdn.com/uploads/kc/f7458708-b9b1-4466-829a-0dde5eeb7f6b.png" width="560" alt="Secrets of AI-Pilled Organizations"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.7 mi · AI
+- 👤 Helen Moore · gratis, serve approvazione
+
+### 🟧 Giovedì 5 novembre
+
+#### 18:00 · [LinkedIn Executive & Leaders Community | Q4 Private Dinner NYC](https://luma.com/7f3wdf8g)
+
+<a href="https://luma.com/7f3wdf8g"><img src="https://images.lumacdn.com/uploads/fb/58904af9-c5a3-4bcb-915f-971bbf8ba4d5.jpg" width="560" alt="LinkedIn Executive &amp; Leaders Community | Q4 Private Dinner NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Moe Emeesh · gratis, serve approvazione, 3 posti rimasti
+
+### 🟧 Venerdì 6 novembre
+
+#### 09:00 · [TechWalk | NYC, 11/6 w/ Social Paws](https://luma.com/techwalk-rhl5)
+
+<a href="https://luma.com/techwalk-rhl5"><img src="https://images.lumacdn.com/uploads/3z/c698d857-490c-46d3-8bdd-4390499dd2f8.png" width="560" alt="TechWalk | NYC, 11/6 w/ Social Paws"></a>
+
+- 📍 Central Park, New York, NY · 5.3 mi · TECH
+- 👤 Caroline Gomes, Christine Farrier Rosemin, Ben Bartolone · gratis
+
+#### 14:30 · [Google Gemini AI Workshop & Mini Buildathon | CEC](https://luma.com/1lbty2g9)
+
+<a href="https://luma.com/1lbty2g9"><img src="https://images.lumacdn.com/uploads/8q/efa13469-1a50-466b-9e81-28c5fce6ffc0.png" width="560" alt="Google Gemini AI Workshop &amp; Mini Buildathon | CEC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · AI
+- 👤 Tom Wang · gratis, serve approvazione, 1 posti rimasti
+
+### 🟧 Lunedì 9 novembre
+
+#### 17:30 · [ALL18 Alumni Demo Day](https://luma.com/alumnidd)
+
+<a href="https://luma.com/alumnidd"><img src="https://images.lumacdn.com/uploads/3m/a1f3d376-e693-455b-9e57-f1a5a5da1792.png" width="560" alt="ALL18 Alumni Demo Day"></a>
+
+- 📍 270 Lafayette St suite 200, New York, NY · 0.9 mi · AI
+- 👤 Jocelyn Robancho · gratis, serve approvazione
+
+### 🟧 Martedì 10 novembre
+
+#### 15:00 · [Peec AI: Perspective](https://luma.com/perspective-Nov10)
+
+<a href="https://luma.com/perspective-Nov10"><img src="https://images.lumacdn.com/uploads/zg/e7417c9a-a816-47e4-89f8-1addd36c93af.jpg" width="560" alt="Peec AI: Perspective"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · AI
+- 👤 Peec AI · gratis, serve approvazione
+
+#### 19:45 · [Virtual Q&A w/ Joe Benton (METR / Anthropic)](https://luma.com/lduthqmp)
+
+<a href="https://luma.com/lduthqmp"><img src="https://images.lumacdn.com/uploads/p9/9e0a4074-5458-4542-950a-dd5bd6381f18.png" width="560" alt="Virtual Q&amp;A w/ Joe Benton (METR / Anthropic)"></a>
+
+- 📍 31 Washington Pl, New York, NY · 1.3 mi · AI
+- 👤 NYU AI Safety Association · gratis
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:30 · [Dev & Drinks](https://luma.com/for6uy1c)
+
+<a href="https://luma.com/for6uy1c"><img src="https://images.lumacdn.com/uploads/ka/1f493d36-9cca-4bed-9a47-00f5812338fd.png" width="560" alt="Dev &amp; Drinks"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · AI
+- 👤 Lauren Cotta, Lily Yang, Sebastian Cuadros · gratis, serve approvazione
+
+#### 18:30 · [Profound + iPullRank Open Mic Night](https://luma.com/ophmew6e)
+
+<a href="https://luma.com/ophmew6e"><img src="https://images.lumacdn.com/uploads/er/74009daa-a202-464b-a33d-839c85facf61.png" width="560" alt="Profound + iPullRank Open Mic Night"></a>
+
+- 📍 226 E 54th St, New York, NY · 3.7 mi · AI
+- 👤 Kaylin Wallen, Eleanor Hooker, Justin Champion · gratis, serve approvazione, 70 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 16:00 · [Pratt Institute: Boba / Cafe](https://luma.com/gmtfpoky)
+
+<a href="https://luma.com/gmtfpoky"><img src="https://images.lumacdn.com/uploads/04/48591b70-1635-45e1-ba7a-d1261cab4089.jpg" width="560" alt="Pratt Institute: Boba / Cafe"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · TECH
+- 👤 Figma at Pratt !, Figma Team · gratis, serve approvazione, 1 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 09:00 · [TechWalk | NYC, 11/13 w/ Twilio](https://luma.com/techwalk-mewd)
+
+<a href="https://luma.com/techwalk-mewd"><img src="https://images.lumacdn.com/uploads/h5/ce7b8a8d-37e4-4831-929c-a55e83631e05.png" width="560" alt="TechWalk | NYC, 11/13 w/ Twilio"></a>
+
+- 📍 Central Park, New York, NY · 5.3 mi · TECH
+- 👤 Caroline Gomes, Christine Farrier Rosemin, Ben Bartolone · gratis
+
+### 🟧 Martedì 17 novembre
+
+#### 17:30 · [Legal Tech & Libations](https://luma.com/qzvjvmyu)
+
+<a href="https://luma.com/qzvjvmyu"><img src="https://images.lumacdn.com/uploads/zu/e2779d24-476c-44a5-92fa-933a8e37a3c4.png" width="560" alt="Legal Tech &amp; Libations"></a>
+
+- 📍 Cello Wine & Cocktail Bistro, New York, NY · 3.6 mi · AI
+- 👤 Eunchae Hong, Jared Shulman, Jerry Shu · gratis
+
+### 🟧 Venerdì 20 novembre
+
+#### 09:00 · [TechWalk | NYC, 11/20 w/ Twilio](https://luma.com/techwalk-6qu1)
+
+<a href="https://luma.com/techwalk-6qu1"><img src="https://images.lumacdn.com/uploads/co/377604c9-4c3a-44d0-b6a4-b27824cf7147.png" width="560" alt="TechWalk | NYC, 11/20 w/ Twilio"></a>
+
+- 📍 Central Park, New York, NY · 5.3 mi · TECH
+- 👤 Caroline Gomes, Christine Farrier Rosemin, Ben Bartolone · gratis
+
+#### 09:30 · [Distribution Is Your Moat ft. Rachel Schindler](https://luma.com/271b2tj2)
+
+<a href="https://luma.com/271b2tj2"><img src="https://images.lumacdn.com/uploads/4i/810973e9-e0f5-4c38-acd8-0d34ec026838.png" width="560" alt="Distribution Is Your Moat ft. Rachel Schindler"></a>
+
+- 📍 Betaworks, New York, NY · 1.9 mi · TECH
+- 👤 Ari Spool · gratis, 72 posti rimasti
+
+### 🟧 Martedì 24 novembre
+
+#### 17:00 · [GWC x SpaceXAI Hackday](https://luma.com/ic89ckxm)
+
+<a href="https://luma.com/ic89ckxm"><img src="https://images.lumacdn.com/uploads/xn/b41b24c0-507c-4143-86e0-2f7e09871225.png" width="560" alt="GWC x SpaceXAI Hackday"></a>
+
+- 📍 NYU Global Center for Academic and Spiritual Life, New York, NY · 1.3 mi · AI
+- 👤 Charice Huang, Tech@NYU, Pope Cruz · gratis
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [NYC PM Prototyping Night](https://luma.com/858zh6oi)
+
+<a href="https://luma.com/858zh6oi"><img src="https://images.lumacdn.com/uploads/25/1629b4cd-719d-4810-ae76-aaea6b47d0d8.png" width="560" alt="NYC PM Prototyping Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 SeGe Jung · gratis, serve approvazione, 8 posti rimasti
+
+### 🟧 Venerdì 4 dicembre
+
+#### 14:00 · [Rust NYC: The UnConf 2026](https://luma.com/fkm536ya)
+
+<a href="https://luma.com/fkm536ya"><img src="https://images.lumacdn.com/uploads/7y/2efb1fb2-3f96-4574-896b-20718220f1b1.png" width="560" alt="Rust NYC: The UnConf 2026"></a>
+
+- 📍 Jay Conference Chelsea - Conference Center & Events Venue, New York, NY · 2.3 mi · TECH
+- 👤 Ross Townsend · gratis, 176 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 17:30 · [Pitch for $5K: 1PB Founder Pitch Night](https://luma.com/u4kf6id2)
+
+<a href="https://luma.com/u4kf6id2"><img src="https://images.lumacdn.com/uploads/yi/d344ebfd-05be-47d1-bcc9-adb01fe62ce1.jpg" width="560" alt="Pitch for $5K: 1PB Founder Pitch Night"></a>
+
+- 📍 The Grisly Pear - Midtown, New York, NY · 3.8 mi · TECH
+- 👤 Flaviu Simihaian, Silvia Carasel, Jonny Imerman · gratis, 142 posti rimasti
+
+---
+
 ## 🟦 Controllo del 2 novembre 2026, 14:34 · 16 nuovi
 
 ### 🟧 Lunedì 2 novembre
