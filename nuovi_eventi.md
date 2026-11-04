@@ -1,5 +1,207 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 4 novembre 2026, 14:51 · 24 nuovi
+
+### 🟧 Domenica 8 novembre
+
+#### 14:00 · [Rochester Institute for Technology at PIT-NY Regional Hub Activation](https://luma.com/b036c1tt)
+
+<a href="https://luma.com/b036c1tt"><img src="https://images.lumacdn.com/uploads/zz/69db6d13-bf52-4bb6-8c6d-5d999a670ce5.png" width="560" alt="Rochester Institute for Technology at PIT-NY Regional Hub Activation"></a>
+
+- 📍 Oculus World Trade Center, New York, NY · 0.3 mi · TECH
+- 👤 CUNY PIT Lab · gratis
+
+#### 15:00 · [Open Session](https://luma.com/oh836gax)
+
+<a href="https://luma.com/oh836gax"><img src="https://images.lumacdn.com/uploads/c4/c061a771-d798-4c5d-ade1-6172c7d3d01d.png" width="560" alt="Open Session"></a>
+
+- 📍 Warren Weaver Hall (CIWW), New York, NY · 1.2 mi · TECH
+- 👤 Justin Asher · gratis
+
+#### 16:00 · [Astoria Game Devs Meetup](https://luma.com/nxnsz0nv)
+
+<a href="https://luma.com/nxnsz0nv"><img src="https://images.lumacdn.com/uploads/u6/67865ef0-c923-4987-a61d-a4d3cfb557ed.png" width="560" alt="Astoria Game Devs Meetup"></a>
+
+- 📍 Bohemian Hall & Beer Garden, Queens, NY · 6.3 mi · TECH
+- 👤 organizzatore n/d · gratis
+
+### 🟧 Lunedì 9 novembre
+
+#### 09:30 · [Inside NYC’s AI Policy: A Conversation with Council Member Virginia Maloney](https://luma.com/kpevi07j)
+
+<a href="https://luma.com/kpevi07j"><img src="https://images.lumacdn.com/uploads/4d/eef0e655-d15c-4266-8483-f9be6dc0e7df.png" width="560" alt="Inside NYC’s AI Policy: A Conversation with Council Member Virginia Maloney"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 5.4 mi · AI
+- 👤 Janet Escobar · gratis, serve approvazione
+
+### 🟧 Martedì 10 novembre
+
+#### 09:00 · [ElevenLabs LATAM Workshop NYC | Banking & Capital Markets](https://luma.com/d9fm6ut0)
+
+<a href="https://luma.com/d9fm6ut0"><img src="https://images.lumacdn.com/uploads/a8/828a99db-5c5e-4b26-a719-6f10b66a4ec5.png" width="560" alt="ElevenLabs LATAM Workshop NYC | Banking &amp; Capital Markets"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Arturo Camargo, Noka Reyes · gratis, serve approvazione, 11 posti rimasti
+
+#### 13:00 · [ElevenLabs LATAM Workshop NYC | Telecom, Media & Public Sector](https://luma.com/wcxy7spe)
+
+<a href="https://luma.com/wcxy7spe"><img src="https://images.lumacdn.com/uploads/kj/476d8f14-3ad3-4ce8-abb0-ecf6c9edeb6e.png" width="560" alt="ElevenLabs LATAM Workshop NYC | Telecom, Media &amp; Public Sector"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · AI
+- 👤 Arturo Camargo, Noka Reyes · gratis, serve approvazione, 12 posti rimasti
+
+#### 16:00 · [ElevenLabs LATAM Executive Round Table NYC](https://luma.com/xqg7icbo)
+
+<a href="https://luma.com/xqg7icbo"><img src="https://images.lumacdn.com/uploads/ip/12d0b130-cfee-4fff-867f-3228a56e5bba.png" width="560" alt="ElevenLabs LATAM Executive Round Table NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Arturo Camargo, Noka Reyes · gratis, serve approvazione
+
+#### 18:00 · [Listen Open Mic: AI and the Future of Research with Jenna Landi](https://luma.com/listen-1du0)
+
+<a href="https://luma.com/listen-1du0"><img src="https://images.lumacdn.com/uploads/sm/c31144e4-f7af-42ad-8f0a-2e73916364ee.png" width="560" alt="Listen Open Mic: AI and the Future of Research with Jenna Landi"></a>
+
+- 📍 666 Broadway, New York, NY · 1.1 mi · AI
+- 👤 Gunvit Bhatia, Ria Shah, Ellen Park · gratis, serve approvazione
+
+#### 20:00 · [Citizen AI - AI Cafe](https://luma.com/po364nz8)
+
+<a href="https://luma.com/po364nz8"><img src="https://images.lumacdn.com/uploads/my/f740a8b0-8b0f-4121-8a63-70d627ee75e4.png" width="560" alt="Citizen AI - AI Cafe"></a>
+
+- 📍 Qahwah House - Broadway, New York, NY · 6.7 mi · AI
+- 👤 Cristian Capotescu · gratis
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:00 · [Voice AI Mixer w/ Sprag.ai](https://luma.com/55srdrad)
+
+<a href="https://luma.com/55srdrad"><img src="https://images.lumacdn.com/uploads/mf/20b9c4ee-ef20-4ce9-b746-58f7eeaa77db.png" width="560" alt="Voice AI Mixer w/ Sprag.ai"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 unofficials.club, Alex Smith, Ian Eaves · gratis, serve approvazione
+
+### 🟧 Giovedì 12 novembre
+
+#### 16:00 · [From Narwhal Tank to $1M: A Fireside Chat + Live Demo with Pync](https://luma.com/6b5pyx87)
+
+<a href="https://luma.com/6b5pyx87"><img src="https://images.lumacdn.com/uploads/zf/fe0a6429-2150-410d-a196-d3473f17d47f.png" width="560" alt="From Narwhal Tank to $1M: A Fireside Chat + Live Demo with Pync"></a>
+
+- 📍 2 W 13th St, New York, NY · 1.7 mi · AI
+- 👤 Oas Rajvanshi · gratis, 43 posti rimasti
+
+#### 17:30 · [Claude for Legal Professionals: A Hands-On AI Workshop](https://luma.com/35fkum1y)
+
+<a href="https://luma.com/35fkum1y"><img src="https://images.lumacdn.com/uploads/65/8573b31d-665d-4a12-a991-b84713f78d01.png" width="560" alt="Claude for Legal Professionals: A Hands-On AI Workshop"></a>
+
+- 📍 40 Rector St, New York, NY · 0.6 mi · AI
+- 👤 Sia Events & Workshops, Build with Claude · gratis, serve approvazione, 25 posti rimasti
+
+#### 18:30 · [AI Demo Night #14 – Brought to you by TechUnited & BetterFutureLabs](https://luma.com/zzbjechm)
+
+<a href="https://luma.com/zzbjechm"><img src="https://images.lumacdn.com/uploads/kv/f3deede2-ba51-4b94-bccd-a6cd4a99075f.png" width="560" alt="AI Demo Night #14 – Brought to you by TechUnited &amp; BetterFutureLabs"></a>
+
+- 📍 HAX, Newark, NJ · 8.8 mi · AI
+- 👤 MJ Durkin, Jackie Anzaroot · a pagamento, 97 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 09:00 · [Robot Hackathon: Edge of Intelligence](https://luma.com/ufudokxg)
+
+<a href="https://luma.com/ufudokxg"><img src="https://images.lumacdn.com/uploads/a7/a0592f46-dd7f-4c76-a6a6-6990078adbda.png" width="560" alt="Robot Hackathon: Edge of Intelligence"></a>
+
+- 📍 Viam, New York, NY · 4.3 mi · AI
+- 👤 Camila Lamoratta, Alyssa Demirjian, Shannon Bradshaw · gratis, serve approvazione
+
+### 🟧 Sabato 14 novembre
+
+#### 10:00 · [PMAI: Vibe Coding Workshop](https://luma.com/97skc5ko)
+
+<a href="https://luma.com/97skc5ko"><img src="https://images.lumacdn.com/uploads/n4/94d3c23c-fa74-4d27-8dc7-a054aad191d9.png" width="560" alt="PMAI: Vibe Coding Workshop"></a>
+
+- 📍 Jersey City, New Jersey (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 Jeffrey Hang, Aamer Khan, Matthew Feroz · gratis, serve approvazione
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [Friends of LangChain Party (New York)](https://luma.com/6zsv3ps6)
+
+<a href="https://luma.com/6zsv3ps6"><img src="https://images.lumacdn.com/uploads/d8/789b0e17-30e3-4b16-8352-291dfcecc6eb.png" width="560" alt="Friends of LangChain Party (New York)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Amada Echeverria · gratis, serve approvazione
+
+### 🟧 Giovedì 19 novembre
+
+#### 07:30 · [Finance Transformation Breakfast Panel with Rillet, Citrin Cooperman, and Workiva](https://luma.com/rillet-uosb)
+
+<a href="https://luma.com/rillet-uosb"><img src="https://images.lumacdn.com/uploads/te/511dca9a-de96-4f22-bd5f-d9732f7cf4cc.png" width="560" alt="Finance Transformation Breakfast Panel with Rillet, Citrin Cooperman, and Workiva"></a>
+
+- 📍 Citrin Cooperman, New York, NY · 3.5 mi · AI
+- 👤 Claire Huang, Luca Muratori · gratis
+
+#### 19:00 · [Linkup Dinner Series: Women in AI](https://luma.com/his8zd1k)
+
+<a href="https://luma.com/his8zd1k"><img src="https://images.lumacdn.com/uploads/xs/0bd0c5ab-0c32-44eb-81c0-1966c6d34c61.png" width="560" alt="Linkup Dinner Series: Women in AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · AI
+- 👤 Stephanie Song · gratis, serve approvazione, 8 posti rimasti
+
+### 🟧 Domenica 22 novembre
+
+#### 15:00 · [Iris-Lean · Markus de Medeiros](https://luma.com/86pfhyb9)
+
+<a href="https://luma.com/86pfhyb9"><img src="https://images.lumacdn.com/uploads/52/0fac5fcb-5ff5-4368-b1fc-d2966373e093.png" width="560" alt="Iris-Lean · Markus de Medeiros"></a>
+
+- 📍 Warren Weaver Hall (CIWW), New York, NY · 1.2 mi · TECH
+- 👤 Justin Asher · gratis
+
+### 🟧 Lunedì 23 novembre
+
+#### 10:00 · [Bridge2Growth: Meet Italy’s Next Wave of Innovative SMEs and Startups](https://luma.com/l54va9gl)
+
+<a href="https://luma.com/l54va9gl"><img src="https://images.lumacdn.com/uploads/81/141bcbc8-5f9a-4689-b299-ed647eeed87f.png" width="560" alt="Bridge2Growth: Meet Italy’s Next Wave of Innovative SMEs and Startups"></a>
+
+- 📍 Italian Trade Commission, New York, NY · 4.4 mi · TECH
+- 👤 ITA New York · gratis, serve approvazione
+
+### 🟧 Martedì 24 novembre
+
+#### 18:00 · [Computer Vision Vibe Coding (w/ Lovable)](https://luma.com/obsjxipa)
+
+<a href="https://luma.com/obsjxipa"><img src="https://images.lumacdn.com/uploads/ob/a544a1aa-c65a-4d6f-9a27-e42291975882.png" width="560" alt="Computer Vision Vibe Coding (w/ Lovable)"></a>
+
+- 📍 20 Jay St floor 2, Brooklyn, NY · 1.2 mi · AI
+- 👤 Dan Porder, Vibe Coding Collective, Vonage Developer · gratis
+
+### 🟧 Giovedì 10 dicembre
+
+#### 17:30 · [Daytona AI Builders - NYC, December 2026](https://luma.com/ai-builders-nyc-dec)
+
+<a href="https://luma.com/ai-builders-nyc-dec"><img src="https://images.lumacdn.com/uploads/cq/989b936f-4574-47f4-8a0c-08798352a65f.png" width="560" alt="Daytona AI Builders - NYC, December 2026"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.7 mi · AI
+- 👤 Daytona, Max Kuivenhoven, MongoDB · gratis, serve approvazione, 601 posti rimasti
+
+### 🟧 Domenica 13 dicembre
+
+#### 15:00 · [Open Session](https://luma.com/9r0ui1p9)
+
+<a href="https://luma.com/9r0ui1p9"><img src="https://images.lumacdn.com/uploads/pb/aa9037a1-9556-45af-89f3-857ba2725f2e.png" width="560" alt="Open Session"></a>
+
+- 📍 Warren Weaver Hall (CIWW), New York, NY · 1.2 mi · TECH
+- 👤 Justin Asher · gratis
+
+### 🟧 Domenica 20 dicembre
+
+#### 15:00 · [Open Session](https://luma.com/zlju9ouw)
+
+<a href="https://luma.com/zlju9ouw"><img src="https://images.lumacdn.com/uploads/3s/9e104e43-dbe9-45f9-8e50-8536cdbe6242.png" width="560" alt="Open Session"></a>
+
+- 📍 Warren Weaver Hall (CIWW), New York, NY · 1.2 mi · TECH
+- 👤 Justin Asher · gratis
+
+---
+
 ## 🟦 Controllo del 4 novembre 2026, 06:06 · 6 nuovi
 
 ### 🟧 Domenica 8 novembre
