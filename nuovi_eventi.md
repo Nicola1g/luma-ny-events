@@ -1,5 +1,102 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 3 novembre 2026, 20:27 · 11 nuovi
+
+### 🟧 Venerdì 6 novembre
+
+#### 09:00 · [Open House + Coworking Experience @Microsoft Garage](https://luma.com/i0hronm8)
+
+<a href="https://luma.com/i0hronm8"><img src="https://images.lumacdn.com/uploads/6l/49bdf5bc-0fd6-474b-b2d9-1a63becb6d56.png" width="560" alt="Open House + Coworking Experience @Microsoft Garage"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.0 mi · TECH
+- 👤 Ethical Tech CoLab, Yorke Rhodes III, Alex Du · gratis, serve approvazione
+
+### 🟧 Martedì 10 novembre
+
+#### 19:00 · [Risk Appetite: The Psychology of Investing in Breakthrough Ideas - Light Dao Salon (NYC)](https://luma.com/jcmbty4p)
+
+<a href="https://luma.com/jcmbty4p"><img src="https://images.lumacdn.com/uploads/d3/ffcd5d20-959f-44a8-b4e4-e7e8ffa1dcfb.png" width="560" alt="Risk Appetite: The Psychology of Investing in Breakthrough Ideas - Light Dao Salon (NYC)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Shelley Tanner, Payam Safa · gratis, serve approvazione, 34 posti rimasti
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:00 · [Figma x Data Viz @ Parsons](https://luma.com/gz8nt1hj)
+
+<a href="https://luma.com/gz8nt1hj"><img src="https://images.lumacdn.com/uploads/7c/453e3e6c-edd6-4ec4-ab4e-9c7afda46534.png" width="560" alt="Figma x Data Viz @ Parsons"></a>
+
+- 📍 Albert and Vera List Academic Center, New York, NY · 1.8 mi · TECH
+- 👤 Figma @ Parsons, Figma · gratis
+
+### 🟧 Giovedì 12 novembre
+
+#### 17:30 · [Cool Machines by Ramp | feat. Ramp, Ro, and Crosby](https://luma.com/ramp-cool-machines-nov-12)
+
+<a href="https://luma.com/ramp-cool-machines-nov-12"><img src="https://images.lumacdn.com/uploads/m7/e8c252bc-2456-47ed-bee3-035a55fb9539.png" width="560" alt="Cool Machines by Ramp | feat. Ramp, Ro, and Crosby"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · TECH
+- 👤 Ramp Events · gratis, serve approvazione
+
+#### 18:00 · [Nomic x AECtech Week NYC](https://luma.com/gkrknnob)
+
+<a href="https://luma.com/gkrknnob"><img src="https://images.lumacdn.com/uploads/jk/aede34be-1f18-4cb4-96e6-251f1cf3b6bf.png" width="560" alt="Nomic x AECtech Week NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · AI
+- 👤 Monica Aing, Juliet Fern, Jacob Russo · gratis, serve approvazione, 226 posti rimasti
+
+#### 18:30 · [Who Writes the Code Now? Big Tech in the Age of AI](https://luma.com/6cbmijrp)
+
+<a href="https://luma.com/6cbmijrp"><img src="https://images.lumacdn.com/uploads/8k/7daf2312-4af5-44a7-88ba-e5b2131cfd12.png" width="560" alt="Who Writes the Code Now? Big Tech in the Age of AI"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · AI
+- 👤 Charice Huang, Tech@NYU, Pope Cruz · gratis
+
+#### 20:00 · [Ship It ASAPLY 🍕](https://luma.com/q2p81myc)
+
+<a href="https://luma.com/q2p81myc"><img src="https://images.lumacdn.com/gallery-images/on/46c3e91f-492f-4d35-a6f6-350285631092" width="560" alt="Ship It ASAPLY 🍕"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Chaira Harder · gratis, serve approvazione, 5 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 15:00 · [From Media to the Agentic Economy: How Curiosity Didn’t Kill the Cat](https://luma.com/ix0g6vdr)
+
+<a href="https://luma.com/ix0g6vdr"><img src="https://images.lumacdn.com/uploads/df/56cf9156-7a99-4247-985e-7908cc22bb40.jpg" width="560" alt="From Media to the Agentic Economy: How Curiosity Didn’t Kill the Cat"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · AI
+- 👤 BlockchainLab@NYU · gratis, serve approvazione
+
+### 🟧 Sabato 14 novembre
+
+#### 13:00 · [AI Kickback](https://luma.com/i28zr66d)
+
+<a href="https://luma.com/i28zr66d"><img src="https://images.lumacdn.com/uploads/by/12ba0a7a-e4bc-4008-829c-b81926e2b0d1.jpg" width="560" alt="AI Kickback"></a>
+
+- 📍 Moxy NYC Times Square, New York, NY · 2.9 mi · AI
+- 👤 Leonzo Vargas, Brian "Berg" Carson · gratis, 21 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 17:30 · [Voice AI Workshop - NYC](https://luma.com/voiceai-workshop-nyc-nov17)
+
+<a href="https://luma.com/voiceai-workshop-nyc-nov17"><img src="https://images.lumacdn.com/uploads/gc/8a467d74-4c9e-4645-9677-ec6d2875e841.jpg" width="560" alt="Voice AI Workshop - NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · AI
+- 👤 Agora, Hermes · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 17:30 · [Can AI Learn Without Humans?](https://luma.com/12xc9wku)
+
+<a href="https://luma.com/12xc9wku"><img src="https://images.lumacdn.com/uploads/7o/de4e1bb2-01f2-45c4-ae29-c0ff93dcda1d.png" width="560" alt="Can AI Learn Without Humans?"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · AI
+- 👤 OpenRouter · gratis, serve approvazione, 577 posti rimasti
+
+---
+
 ## 🟦 Controllo del 3 novembre 2026, 14:34 · 19 nuovi
 
 ### 🟧 Giovedì 5 novembre
