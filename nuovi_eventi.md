@@ -1,5 +1,63 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 4 novembre 2026, 06:06 · 6 nuovi
+
+### 🟧 Domenica 8 novembre
+
+#### 17:00 · [Outside Context](https://luma.com/7zjrvz4p)
+
+<a href="https://luma.com/7zjrvz4p"><img src="https://images.lumacdn.com/uploads/p5/9c30bf0e-221e-4f75-b61f-03792215e2c4.jpg" width="560" alt="Outside Context"></a>
+
+- 📍 The Indian Tapas, Jersey City, NJ · 1.6 mi · AI
+- 👤 Ashwin Dhanasamy · gratis
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:30 · [Shanghai After Dark | Chinese Bites & City Nights](https://luma.com/n4084ru0)
+
+<a href="https://luma.com/n4084ru0"><img src="https://images.lumacdn.com/uploads/ex/316f5d83-db26-400e-ba83-03a9011e5e5d.png" width="560" alt="Shanghai After Dark | Chinese Bites &amp; City Nights"></a>
+
+- 📍 Hinomi New York Showroom, New York, NY · 3.4 mi · TECH
+- 👤 241, Vibes by Vibescape, Dominic Smith · a pagamento, 65 posti rimasti
+
+### 🟧 Sabato 14 novembre
+
+#### 10:00 · [AI Hackathon: Hack the Unreachable](https://luma.com/yuc5v491)
+
+<a href="https://luma.com/yuc5v491"><img src="https://images.lumacdn.com/uploads/vo/f9164ad1-0fd7-4d7b-890d-a0064a27b37a.png" width="560" alt="AI Hackathon: Hack the Unreachable"></a>
+
+- 📍 Gabelli School of Business, New York, NY · 4.2 mi · AI
+- 👤 SN Attreya, Jeffrey Hang, Prerna Palawat · gratis, serve approvazione
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [A ¿Que Lo Tech!? "Frengivin"](https://luma.com/qi7vo7p2)
+
+<a href="https://luma.com/qi7vo7p2"><img src="https://images.lumacdn.com/uploads/8g/adb84752-84f5-46fa-9d76-74317fcd0ae5.png" width="560" alt="A ¿Que Lo Tech!? &quot;Frengivin&quot;"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 6.3 mi · TECH
+- 👤 ¿Que Lo Tech!? NYC, Latino World Travelers, Latinas in Tech NYC · gratis, serve approvazione, 28 posti rimasti
+
+### 🟧 Sabato 21 novembre
+
+#### 11:00 · [Co-working & Sip](https://luma.com/ijsrvrvt)
+
+<a href="https://luma.com/ijsrvrvt"><img src="https://images.lumacdn.com/gallery-images/rr/1d8b007f-cd7e-4b06-97c5-f7c3b71c93bf.png" width="560" alt="Co-working &amp; Sip"></a>
+
+- 📍 Frame Cafe Soho, New York, NY · 0.8 mi · TECH
+- 👤 Taylor Ye, Agave House · gratis, 22 posti rimasti
+
+### 🟧 Domenica 3 gennaio
+
+#### 14:00 · [Context Engineering Guild: December Edition](https://luma.com/h3llg1jp)
+
+<a href="https://luma.com/h3llg1jp"><img src="https://images.lumacdn.com/event-covers/k3/e5d8884d-13c2-44a7-af15-8fa45e1182d8.png" width="560" alt="Context Engineering Guild: December Edition"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · AI
+- 👤 Atin Woodard · gratis, serve approvazione, 95 posti rimasti
+
+---
+
 ## 🟦 Controllo del 3 novembre 2026, 20:27 · 11 nuovi
 
 ### 🟧 Venerdì 6 novembre
