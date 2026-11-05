@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 5 novembre 2026, 06:07 · 3 nuovi
+
+### 🟧 Venerdì 6 novembre
+
+#### 18:00 · [Frontier Model: The Race to Go Public](https://luma.com/raiun79j)
+
+<a href="https://luma.com/raiun79j"><img src="https://images.lumacdn.com/uploads/g2/3cab0dde-2f2b-4b74-9e97-56f1f592cf16.png" width="560" alt="Frontier Model: The Race to Go Public"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.6 mi · AI
+- 👤 Jessica, Solo Unicorn Club · a pagamento, serve approvazione, 27 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 18:30 · [A Matter of Luck l Founder Dinner](https://luma.com/7kmoh32b)
+
+<a href="https://luma.com/7kmoh32b"><img src="https://images.lumacdn.com/uploads/yl/61194016-8aad-410c-ad45-3e4a12127cf0.png" width="560" alt="A Matter of Luck l Founder Dinner"></a>
+
+- 📍 Raines Law Room at The William, New York, NY · 2.9 mi · TECH
+- 👤 Yoshi Teklu, Madalyn Woronoff, Vlad Cazacu · gratis, serve approvazione
+
+### 🟧 Sabato 21 novembre
+
+#### 14:00 · [Intro to Soldering & Electronics: Make a Mini Piano](https://luma.com/n0m3kwmi)
+
+<a href="https://luma.com/n0m3kwmi"><img src="https://images.lumacdn.com/uploads/uj/bf4a07c2-755e-4ecd-a736-4e5b2363ba6c.png" width="560" alt="Intro to Soldering &amp; Electronics: Make a Mini Piano"></a>
+
+- 📍 67 35th St, Brooklyn, NY · 3.9 mi · TECH
+- 👤 Desk Job · a pagamento, 5 posti rimasti
+
+---
+
 ## 🟦 Controllo del 4 novembre 2026, 20:30 · 14 nuovi
 
 ### 🟧 Mercoledì 4 novembre
