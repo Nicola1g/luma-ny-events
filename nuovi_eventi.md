@@ -1,5 +1,125 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 4 novembre 2026, 20:30 · 14 nuovi
+
+### 🟧 Mercoledì 4 novembre
+
+#### 19:30 · [Tech Leader Premium Series - New York City (Chicago Bulls @ New York Knicks)](https://luma.com/revelo-premium-new-york-city-110426)
+
+<a href="https://luma.com/revelo-premium-new-york-city-110426"><img src="https://images.lumacdn.com/api-uploads/k6/71307d34-3739-4d67-b468-63829c91f02b.png" width="560" alt="Tech Leader Premium Series - New York City (Chicago Bulls @ New York Knicks)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 George Okafor · gratis, serve approvazione, esaurito
+
+### 🟧 Giovedì 5 novembre
+
+#### 19:00 · [poker night (pt. 5)](https://luma.com/e3whkai3)
+
+<a href="https://luma.com/e3whkai3"><img src="https://images.lumacdn.com/uploads/41/d15507de-339b-4dc9-8d03-5da19d254ed8.png" width="560" alt="poker night (pt. 5)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · TECH
+- 👤 Maggie Gao, Jonas W, Sampei Omichi · gratis, serve approvazione
+
+#### 19:15 · [21st x Park Group](https://luma.com/xtps9tsm)
+
+<a href="https://luma.com/xtps9tsm"><img src="https://images.lumacdn.com/uploads/oy/e16eeb5a-ce44-4744-8e9b-803053e65137.png" width="560" alt="21st x Park Group"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.1 mi · TECH
+- 👤 Ryan Cheah, Tim Park, Dana Zhang · gratis, serve approvazione
+
+### 🟧 Domenica 8 novembre
+
+#### 15:00 · [FSN Workshops: DIY Synthesizers w/ Pratagy](https://luma.com/takgytkv)
+
+<a href="https://luma.com/takgytkv"><img src="https://images.lumacdn.com/uploads/y1/b3fa7965-df1b-4e6c-bdb4-057d69e87659.png" width="560" alt="FSN Workshops: DIY Synthesizers w/ Pratagy"></a>
+
+- 📍 Threes Brewing, Brooklyn, NY · 2.6 mi · TECH
+- 👤 Jess Tsang · a pagamento, 11 posti rimasti
+
+### 🟧 Martedì 10 novembre
+
+#### 18:30 · [Diwali: South Asian Founders & VCs Mixer](https://luma.com/k6w2m8ar)
+
+<a href="https://luma.com/k6w2m8ar"><img src="https://images.lumacdn.com/gallery-images/0i/1c1e8ae6-d813-4921-a7ca-dcb63acad714" width="560" alt="Diwali: South Asian Founders &amp; VCs Mixer"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · TECH
+- 👤 Bria, Inception Capital, Sonia · gratis, serve approvazione, 145 posti rimasti
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:30 · [raid 10: talks on research, ai, and design](https://luma.com/bef0bpxm)
+
+<a href="https://luma.com/bef0bpxm"><img src="https://images.lumacdn.com/uploads/22/0a5a1eb7-75e5-46c1-bf7f-7e59eadec587.png" width="560" alt="raid 10: talks on research, ai, and design"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · AI
+- 👤 Zach Krall, Jessica Garson · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Giovedì 12 novembre
+
+#### 09:00 · [Founder Breakfast Offce Hours](https://luma.com/a9ef82fz)
+
+<a href="https://luma.com/a9ef82fz"><img src="https://images.lumacdn.com/uploads/8d/84b108f6-68b1-46c6-8040-38250e4c1700.png" width="560" alt="Founder Breakfast Offce Hours"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · TECH
+- 👤 General Legal, Maddie, Tyler Robbio · gratis, serve approvazione, 40 posti rimasti
+
+#### 18:00 · [Chai Stakes](https://luma.com/whd4vokn)
+
+<a href="https://luma.com/whd4vokn"><img src="https://images.lumacdn.com/uploads/0j/627562df-dfbb-41aa-b908-83fb36b83248.png" width="560" alt="Chai Stakes"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · TECH
+- 👤 Crystal Luo, Simer Singh, Perry · gratis, serve approvazione
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [NYC B2B: FinTech Founders & Investors Meetup](https://luma.com/4dk36jal)
+
+<a href="https://luma.com/4dk36jal"><img src="https://images.lumacdn.com/uploads/k0/8238bdf9-9376-4381-a198-ead5547cec22.png" width="560" alt="NYC B2B: FinTech Founders &amp; Investors Meetup"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 NYC B2B, Chandana, Estelle Zhang · gratis, serve approvazione
+
+#### 18:00 · [Women.NYC × She AI: Build Night](https://luma.com/baquu5iv)
+
+<a href="https://luma.com/baquu5iv"><img src="https://images.lumacdn.com/uploads/en/7f247e5c-df33-44f5-967a-416669d96875.png" width="560" alt="Women.NYC × She AI: Build Night"></a>
+
+- 📍 One Liberty Plaza, New York, NY · 0.3 mi · AI
+- 👤 Dhwani Dalal · gratis, 47 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Talent on Tap](https://luma.com/fonzinyc-86ay)
+
+<a href="https://luma.com/fonzinyc-86ay"><img src="https://images.lumacdn.com/uploads/f8/fff1bdb1-b1ce-400e-bae5-803d85c634c5.png" width="560" alt="Talent on Tap"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Gwendolyn Canada, Lauren Cotta · gratis, serve approvazione, 686 posti rimasti
+
+#### 18:30 · [Female Investors x Founders Spa Night](https://luma.com/5t265xhy)
+
+<a href="https://luma.com/5t265xhy"><img src="https://images.lumacdn.com/uploads/io/29bdf9c4-24bb-4e89-b1b4-28b638e783bb.png" width="560" alt="Female Investors x Founders Spa Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 Theophila Lee, Lou Abrams, Elizabeth Davis · gratis, serve approvazione
+
+#### 18:30 · [Fire Yourself from Busywork: Build AI Agents That Deliver Real Results](https://luma.com/3u8gtdwn)
+
+<a href="https://luma.com/3u8gtdwn"><img src="https://images.lumacdn.com/uploads/ad/bb83b5f4-2161-4ed9-b58d-834498c9be79.png" width="560" alt="Fire Yourself from Busywork: Build AI Agents That Deliver Real Results"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 Elaine, Alisha Outridge · a pagamento, 26 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 17:00 · [NachoTuesday NYC Founder + VC Annual Holiday Happy Hour](https://luma.com/nemdlbvq)
+
+<a href="https://luma.com/nemdlbvq"><img src="https://images.lumacdn.com/uploads/mt/b22e1ae4-059e-4efd-bc64-323e41e9dc4b.png" width="560" alt="NachoTuesday NYC Founder + VC Annual Holiday Happy Hour"></a>
+
+- 📍 Mr. Purple, New York, NY · 1.1 mi · AI
+- 👤 Andy Karuza, Andres Muñoz · gratis, serve approvazione, 227 posti rimasti
+
+---
+
 ## 🟦 Controllo del 4 novembre 2026, 14:51 · 24 nuovi
 
 ### 🟧 Domenica 8 novembre
