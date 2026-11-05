@@ -1,5 +1,179 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 5 novembre 2026, 15:03 · 20 nuovi
+
+### 🟧 Giovedì 5 novembre
+
+#### 19:30 · [Flatiron AI Reading Group (FLAIR)](https://luma.com/sapien-rg-1105)
+
+<a href="https://luma.com/sapien-rg-1105"><img src="https://images.lumacdn.com/gallery-images/g7/626f4fb1-f399-46ca-b0a4-e80420d0cc44" width="560" alt="Flatiron AI Reading Group (FLAIR)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · AI
+- 👤 Sapien Team · gratis, serve approvazione
+
+### 🟧 Venerdì 6 novembre
+
+#### 07:00 · [Ship 'n Run: a run club for founders & builders](https://luma.com/shipnrun1106)
+
+<a href="https://luma.com/shipnrun1106"><img src="https://images.lumacdn.com/uploads/c3/3a7c709a-f16d-4b13-802b-cb5c7e3370d3.png" width="560" alt="Ship &#x27;n Run: a run club for founders &amp; builders"></a>
+
+- 📍 Hoboken, NJ (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 MJ Durkin, Jackie Anzaroot · gratis, serve approvazione
+
+### 🟧 Sabato 7 novembre
+
+#### 12:00 · [AISUM Agent Bowl ’26 | NYU Coffee Gathering](https://luma.com/zz3ctakw)
+
+<a href="https://luma.com/zz3ctakw"><img src="https://images.lumacdn.com/uploads/jy/6cde2169-4422-4bc6-b53f-810691fcd9dd.png" width="560" alt="AISUM Agent Bowl ’26 | NYU Coffee Gathering"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · AI
+- 👤 esabel zhang, Sumit Singh · gratis, serve approvazione
+
+### 🟧 Martedì 10 novembre
+
+#### 17:00 · [NYC Startup Happy Hour](https://luma.com/b57dg9px)
+
+<a href="https://luma.com/b57dg9px"><img src="https://images.lumacdn.com/uploads/f0/dc6cdd68-5052-4907-b0f9-af9ae85f00aa.jpg" width="560" alt="NYC Startup Happy Hour"></a>
+
+- 📍 Ace Bar, New York, NY · 1.5 mi · TECH
+- 👤 Tiffany Hendel, Nick Carroll · gratis, serve approvazione, 31 posti rimasti
+
+### 🟧 Mercoledì 11 novembre
+
+#### 08:30 · [MassChallenge in NYC: FinTech Coffee](https://luma.com/fo29jazi)
+
+<a href="https://luma.com/fo29jazi"><img src="https://images.lumacdn.com/uploads/zk/168d374d-5779-4b46-a7e8-6cc95668b09e.png" width="560" alt="MassChallenge in NYC: FinTech Coffee"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 MassChallenge Events, VC Village, Aman Sohail · gratis, serve approvazione
+
+#### 18:00 · [Free Workshop: Vibe Code Your First Game](https://luma.com/yqr4yqd2)
+
+<a href="https://luma.com/yqr4yqd2"><img src="https://images.lumacdn.com/gallery-images/xw/d91c5f73-0169-49f9-8792-a40384eef9c1.png" width="560" alt="Free Workshop: Vibe Code Your First Game"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · AI
+- 👤 Francisco Hui, David Chang · gratis, 26 posti rimasti
+
+#### 19:00 · [Open House at Fat Cat Fab Lab](https://luma.com/ynnr0gpy)
+
+<a href="https://luma.com/ynnr0gpy"><img src="https://images.lumacdn.com/uploads/lb/615767e9-1aa9-43ff-ace1-1557fc6a2e36.gif" width="560" alt="Open House at Fat Cat Fab Lab"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Fat Cat Fab Lab · gratis
+
+### 🟧 Giovedì 12 novembre
+
+#### 18:00 · [Montclair AI Social](https://luma.com/snc7fm1r)
+
+<a href="https://luma.com/snc7fm1r"><img src="https://images.lumacdn.com/uploads/uf/03a82874-2056-48b2-bb29-b99bed701d14.png" width="560" alt="Montclair AI Social"></a>
+
+- 📍 Montclair Brewery, Montclair, NJ · 12.9 mi · AI
+- 👤 Montclair.ai, Keith Timko · gratis
+
+#### 18:00 · [Stacked: Dinner on the Agentic Data Stack](https://luma.com/8mdpbcks)
+
+<a href="https://luma.com/8mdpbcks"><img src="https://images.lumacdn.com/uploads/al/a666ecd4-cd2c-4737-a735-8f6f077b7b3e.png" width="560" alt="Stacked: Dinner on the Agentic Data Stack"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.1 mi · AI
+- 👤 ClickHouse Events · gratis, serve approvazione, 66 posti rimasti
+
+#### 18:30 · [Intelligent Brand Systems: How Creative Teams of the Future Operate](https://luma.com/flora-1112)
+
+<a href="https://luma.com/flora-1112"><img src="https://images.lumacdn.com/uploads/k9/ba67ed44-2a11-4090-b1c0-142d72e0d00a.png" width="560" alt="Intelligent Brand Systems: How Creative Teams of the Future Operate"></a>
+
+- 📍 300 Kent Ave, Brooklyn, NY · 2.0 mi · AI
+- 👤 FLORA, Carson Lee, Megha Narayan · gratis, serve approvazione, 139 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 17:30 · [Tech Shabbat | BK - Tech Tribe x Jewish Latin Center](https://luma.com/2ajk64hg)
+
+<a href="https://luma.com/2ajk64hg"><img src="https://images.lumacdn.com/uploads/67/139e56f1-9b98-4ecb-9b03-a558d307e44f.jpg" width="560" alt="Tech Shabbat | BK - Tech Tribe x Jewish Latin Center"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 4.5 mi · TECH
+- 👤 Mordechai Lightstone, Ezra Cohen, Hilel Raskin · a pagamento, serve approvazione, 35 posti rimasti
+
+### 🟧 Domenica 15 novembre
+
+#### 17:30 · [Coding & Cocktails](https://luma.com/xjngj09t)
+
+<a href="https://luma.com/xjngj09t"><img src="https://images.lumacdn.com/uploads/cj/742d419f-a89a-4e76-a057-ef4ff6296486.png" width="560" alt="Coding &amp; Cocktails"></a>
+
+- 📍 Bananas, New York, NY · 1.6 mi · AI
+- 👤 Kimberley Bueno · a pagamento, serve approvazione, 17 posti rimasti
+
+### 🟧 Lunedì 16 novembre
+
+#### 18:00 · [The AI Effect on M&A: New Opportunities, New Risks and New Rules for Buyers & Sellers](https://luma.com/yf4beeik)
+
+<a href="https://luma.com/yf4beeik"><img src="https://images.lumacdn.com/uploads/mo/3fc6ba34-e0d7-43cc-9a3d-183dddbfa75b.png" width="560" alt="The AI Effect on M&amp;A: New Opportunities, New Risks and New Rules for Buyers &amp; Sellers"></a>
+
+- 📍 Civic Hall, New York, NY · 1.7 mi · AI
+- 👤 Doug Binette, Camille Gallardo · gratis, 136 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [From Usable to Beloved: Exploring Love as a Behavioral Design Principle](https://luma.com/t62sz2ko)
+
+<a href="https://luma.com/t62sz2ko"><img src="https://images.lumacdn.com/uploads/j7/510b72da-358a-49a8-a032-77aed2f720bd.png" width="560" alt="From Usable to Beloved: Exploring Love as a Behavioral Design Principle"></a>
+
+- 📍 People's Television, New York, NY · 2.6 mi · TECH
+- 👤 Anupriya Kukreja, Day Guobadia · gratis, 30 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 09:30 · [Wednesday Coworking - Founders, Builders, Creatives, Researchers, and Supporters](https://luma.com/wed-1118)
+
+<a href="https://luma.com/wed-1118"><img src="https://images.lumacdn.com/uploads/m2/d4d3e0eb-b1c1-43d5-9dd2-f5e9e1ba3e8b.jpg" width="560" alt="Wednesday Coworking - Founders, Builders, Creatives, Researchers, and Supporters"></a>
+
+- 📍 Moxy NYC Lower East Side, New York, New York · 0.8 mi · TECH
+- 👤 organizzatore n/d · gratis
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Future of Talent Happy Hour](https://luma.com/wnds9bld)
+
+<a href="https://luma.com/wnds9bld"><img src="https://images.lumacdn.com/uploads/5g/3c53e0f1-b149-4450-88f6-ce9ebe071564.png" width="560" alt="Future of Talent Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 Mario Henriquez, Daniel Caicedo · gratis, serve approvazione
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 18:00 · [Ruby Hack Night](https://luma.com/yhy5o32r)
+
+<a href="https://luma.com/yhy5o32r"><img src="https://images.lumacdn.com/event-covers/xg/180e0f35-0748-4383-b63a-e7290b23ccc6.jpg" width="560" alt="Ruby Hack Night"></a>
+
+- 📍 Carmela Coffee - West Village, New York, New York · 1.4 mi · TECH
+- 👤 Daniel Gonzalez · gratis, 17 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 09:00 · [🗽NYC Fintech Breakfast](https://luma.com/s2lvu8gi)
+
+<a href="https://luma.com/s2lvu8gi"><img src="https://images.lumacdn.com/uploads/s4/acf3cf6f-e848-4e6b-bf81-0c397ee474d2.png" width="560" alt="🗽NYC Fintech Breakfast"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Julie Semple, Jiri Manak, Brown Rudnick LLP · gratis, serve approvazione
+
+#### 18:00 · [Before You Sign: 10 Clauses Every Founder Should Understand](https://luma.com/i4eo9fv3)
+
+<a href="https://luma.com/i4eo9fv3"><img src="https://images.lumacdn.com/uploads/8s/cb7994ff-a6f6-4407-9a1b-a19376fd2e39.png" width="560" alt="Before You Sign: 10 Clauses Every Founder Should Understand"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.7 mi · TECH
+- 👤 The Startup Station, Yorkseed Global Venture Network, Victoria Yampolsky · gratis, serve approvazione, 118 posti rimasti
+
+### 🟧 Giovedì 21 gennaio
+
+#### 16:30 · [Japan Innovation Forum 2027: Tokyo SusHi Night – Bringing Innovators Together](https://luma.com/jf410h47)
+
+<a href="https://luma.com/jf410h47"><img src="https://images.lumacdn.com/uploads/gu/c28a80a6-ceeb-48e1-af3d-94807eb68686.png" width="560" alt="Japan Innovation Forum 2027: Tokyo SusHi Night – Bringing Innovators Together"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.4 mi · TECH
+- 👤 Tokyo Metropolitan Government · gratis, serve approvazione, 147 posti rimasti
+
+---
+
 ## 🟦 Controllo del 5 novembre 2026, 06:07 · 3 nuovi
 
 ### 🟧 Venerdì 6 novembre
