@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 6 novembre 2026, 06:04 · 3 nuovi
+
+### 🟧 Martedì 10 novembre
+
+#### 10:00 · [Coffee & Code: Culture Edition](https://luma.com/mdw0zwov)
+
+<a href="https://luma.com/mdw0zwov"><img src="https://images.lumacdn.com/uploads/a2/ab9116e1-1193-4e0a-be46-a98216dec089.png" width="560" alt="Coffee &amp; Code: Culture Edition"></a>
+
+- 📍 Ace Hotel Brooklyn, Brooklyn, NY · 2.1 mi · TECH
+- 👤 Twilio · gratis
+
+### 🟧 Domenica 29 novembre
+
+#### 12:30 · [AI Dev Kids Day](https://luma.com/zc7d350y)
+
+<a href="https://luma.com/zc7d350y"><img src="https://images.lumacdn.com/uploads/kx/25bd4000-6292-4d24-9664-61a296ed74ca.jpg" width="560" alt="AI Dev Kids Day"></a>
+
+- 📍 Jay Suites Chelsea - Flexible Office Rentals & Meeting Spaces NYC, New York, NY · 2.3 mi · AI
+- 👤 Neo4j, Ari Waller, Nyah Macklin · gratis, 48 posti rimasti
+
+### 🟧 Venerdì 4 dicembre
+
+#### 09:00 · [Westchester Tech Coffee - December 4th 2026](https://luma.com/y9m90lmj)
+
+<a href="https://luma.com/y9m90lmj"><img src="https://images.unsplash.com/photo-1453306458620-5bbef13a5bca?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwzfHxXaW50ZXJ8ZW58MHx8fHwxNzg1OTI4ODQ2fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Westchester Tech Coffee - December 4th 2026"></a>
+
+- 📍 Millie's Provisions, Larchmont, NY · 19.9 mi · TECH
+- 👤 Eric Friedman · gratis
+
+---
+
 ## 🟦 Controllo del 5 novembre 2026, 20:36 · 8 nuovi
 
 ### 🟧 Sabato 7 novembre
