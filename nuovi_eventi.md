@@ -1,5 +1,120 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 6 novembre 2026, 14:30 · 13 nuovi
+
+### 🟧 Sabato 7 novembre
+
+#### 15:00 · [NYC Creator Circle: Brands, Content & AI](https://luma.com/iyub73o7)
+
+<a href="https://luma.com/iyub73o7"><img src="https://images.lumacdn.com/uploads/2t/c79080b0-9118-40a6-a29c-4f22617d41e9.png" width="560" alt="NYC Creator Circle: Brands, Content &amp; AI"></a>
+
+- 📍 Softbite | Soufflé Pancakes, Queens, NY · 4.2 mi · AI
+- 👤 Sharon Tsai · gratis, serve approvazione
+
+### 🟧 Mercoledì 11 novembre
+
+#### 16:00 · [BMCC Entrepreneurs @ Public Interest Tech Space](https://luma.com/9b1fr2gq)
+
+<a href="https://luma.com/9b1fr2gq"><img src="https://images.lumacdn.com/uploads/7f/2b146dcc-e7d3-45db-9ea2-73d6c464df85.png" width="560" alt="BMCC Entrepreneurs @ Public Interest Tech Space"></a>
+
+- 📍 Oculus World Trade Center, New York, NY · 0.3 mi · TECH
+- 👤 Shane Snipes · gratis, 17 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 17:30 · [Opening Night for Asian Tech Week](https://luma.com/rlsjpigj)
+
+<a href="https://luma.com/rlsjpigj"><img src="https://images.lumacdn.com/uploads/38/04cd408f-2d8b-495b-a09b-f76278ae187e.png" width="560" alt="Opening Night for Asian Tech Week"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · TECH
+- 👤 The Asian, Lakshay Goyal · gratis, serve approvazione, 75 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [FS Vector & LoanPro Fintech Happy Hour](https://luma.com/i68m9omu)
+
+<a href="https://luma.com/i68m9omu"><img src="https://images.lumacdn.com/uploads/4y/eb2025b4-ca77-4c4a-bc5a-7123cfe0809f.png" width="560" alt="FS Vector &amp; LoanPro Fintech Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Mila Ferraro, Rafaela, Ethan Singleton · gratis, serve approvazione, 49 posti rimasti
+
+#### 18:00 · [NYC Creative AI November Forum](https://luma.com/6hrc7f3o)
+
+<a href="https://luma.com/6hrc7f3o"><img src="https://images.lumacdn.com/uploads/km/1aa5eefb-4b17-457f-8c1b-78529654138f.png" width="560" alt="NYC Creative AI November Forum"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · AI
+- 👤 Eric Tang · gratis, serve approvazione
+
+#### 19:00 · [Open House at Fat Cat Fab Lab](https://luma.com/j6jjl6u6)
+
+<a href="https://luma.com/j6jjl6u6"><img src="https://images.lumacdn.com/uploads/lb/615767e9-1aa9-43ff-ace1-1557fc6a2e36.gif" width="560" alt="Open House at Fat Cat Fab Lab"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Fat Cat Fab Lab · gratis
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Finance & Operations Dinner @ Delmonico's](https://luma.com/y4njfxvc)
+
+<a href="https://luma.com/y4njfxvc"><img src="https://images.lumacdn.com/uploads/zl/3df43334-52fd-4f4c-b90f-fe2fd5f90ecc.png" width="560" alt="Finance &amp; Operations Dinner @ Delmonico&#x27;s"></a>
+
+- 📍 Delmonico's, New York, NY · 0.6 mi · TECH
+- 👤 Daniel Gaide, Julie Kinsella · gratis, serve approvazione
+
+### 🟧 Venerdì 20 novembre
+
+#### 12:00 · [From Idea to Startup: Building a Successful Life Sciences Startup](https://luma.com/jrh9f4a9)
+
+<a href="https://luma.com/jrh9f4a9"><img src="https://images.lumacdn.com/gallery-images/19/90d50d05-cfe8-4e00-bdf8-2f610a51a7e1.png" width="560" alt="From Idea to Startup: Building a Successful Life Sciences Startup"></a>
+
+- 📍 The Rockefeller University, New York, NY · 4.3 mi · TECH
+- 👤 Nicholas Bartelo, Ruisi Wang · gratis
+
+#### 13:00 · [AI·DAO University Tour @ New York](https://luma.com/fmut-ny)
+
+<a href="https://luma.com/fmut-ny"><img src="https://images.lumacdn.com/uploads/e9/d0393c46-0772-467b-a95d-8b3e0a289674.png" width="560" alt="AI·DAO University Tour @ New York"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · AI
+- 👤 Finch ai, ME Group, OnePiece Labs · gratis
+
+### 🟧 Lunedì 7 dicembre
+
+#### 19:00 · [The Sanctum Gala | New York's First Curated Founder Gala](https://luma.com/pbtpe9lm)
+
+<a href="https://luma.com/pbtpe9lm"><img src="https://images.lumacdn.com/uploads/yq/ae467f7d-db7d-4672-bf52-6db9c538c624.png" width="560" alt="The Sanctum Gala | New York&#x27;s First Curated Founder Gala"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · TECH
+- 👤 Amy Quan, Brderless · gratis, serve approvazione, 57 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:00 · [Mo News Live: Behind the Headlines + AI’s Threats and Promises](https://luma.com/monewslive)
+
+<a href="https://luma.com/monewslive"><img src="https://images.lumacdn.com/uploads/o6/d0d3eb14-31e5-4fd2-820c-7b43bd954d51.png" width="560" alt="Mo News Live: Behind the Headlines + AI’s Threats and Promises"></a>
+
+- 📍 Dream Downtown, by Hyatt, New York, NY · 2.0 mi · AI
+- 👤 organizzatore n/d · a pagamento, serve approvazione, 193 posti rimasti
+
+### 🟧 Giovedì 21 gennaio
+
+#### 19:00 · [The Listening Room: New Jersey](https://luma.com/listen-eo6x)
+
+<a href="https://luma.com/listen-eo6x"><img src="https://images.lumacdn.com/uploads/08/95dcc83b-eb3c-4f53-ab9a-225c0d18b8ed.png" width="560" alt="The Listening Room: New Jersey"></a>
+
+- 📍 Weehawken Township, NJ (indirizzo visibile solo agli iscritti) · 3.5 mi · AI
+- 👤 Mikey Bacol, Campbell Brandt · gratis, serve approvazione, 11 posti rimasti
+
+### 🟧 Martedì 6 aprile
+
+#### 09:00 · [Vertex: The Vertical Software Conference](https://luma.com/vertexnyc2027)
+
+<a href="https://luma.com/vertexnyc2027"><img src="https://images.lumacdn.com/uploads/tu/98ce3321-c843-437c-a693-735a6cfa10e1.png" width="560" alt="Vertex: The Vertical Software Conference"></a>
+
+- 📍 City Winery New York City, New York, NY · 2.1 mi · TECH
+- 👤 Rainforest · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 6 novembre 2026, 06:04 · 3 nuovi
 
 ### 🟧 Martedì 10 novembre
