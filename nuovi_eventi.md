@@ -1,5 +1,79 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 5 novembre 2026, 20:36 · 8 nuovi
+
+### 🟧 Sabato 7 novembre
+
+#### 15:00 · [Talk to Living Neurons: A Live AI × Neuroscience Demo with Open Culture](https://luma.com/y3p0xh7p)
+
+<a href="https://luma.com/y3p0xh7p"><img src="https://images.lumacdn.com/uploads/ql/76ee9741-0774-4e03-8abe-e97cbeb989f3.png" width="560" alt="Talk to Living Neurons: A Live AI × Neuroscience Demo with Open Culture"></a>
+
+- 📍 International Affairs Building, New York, NY · 7.0 mi · AI
+- 👤 Silver Yin · gratis, serve approvazione
+
+### 🟧 Domenica 15 novembre
+
+#### 15:00 · [Informationbanker Fintech & AI networking walk](https://luma.com/4lxsnx44)
+
+<a href="https://luma.com/4lxsnx44"><img src="https://images.lumacdn.com/uploads/sq/c67b3d4f-be58-455e-ab4b-f30b6079aa1b.jpg" width="560" alt="Informationbanker Fintech &amp; AI networking walk"></a>
+
+- 📍 15 Broad St, New York, New York · 0.5 mi · AI
+- 👤 Rutger van Faassen · gratis
+
+### 🟧 Giovedì 19 novembre
+
+#### 19:00 · [Meow + Narrativ By AK Present All In: Private Founder Poker & Game Night](https://luma.com/3donl5r4)
+
+<a href="https://luma.com/3donl5r4"><img src="https://images.lumacdn.com/uploads/2r/ea69e41c-3db0-45a1-9433-5ce6de10da97.png" width="560" alt="Meow + Narrativ By AK Present All In: Private Founder Poker &amp; Game Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.9 mi · TECH
+- 👤 Matt Schkolnick, Anna Kaplan · gratis, serve approvazione, 25 posti rimasti
+
+#### 19:30 · [Strix After Hours](https://luma.com/uw7hd289)
+
+<a href="https://luma.com/uw7hd289"><img src="https://images.lumacdn.com/uploads/h7/b582acb1-7392-4d1d-a89c-2966361402e1.png" width="560" alt="Strix After Hours"></a>
+
+- 📍 230 Fifth Rooftop Bar, New York, NY · 2.3 mi · TECH
+- 👤 alex s, Nareg Minassian, Ahmed Allam · gratis, serve approvazione, 37 posti rimasti
+
+### 🟧 Venerdì 20 novembre
+
+#### 12:00 · [INVESTOR FOUNDER LUNCH @ RAMP HQ](https://luma.com/raisi-giox)
+
+<a href="https://luma.com/raisi-giox"><img src="https://images.lumacdn.com/uploads/57/5c2eb3e1-3525-49cf-aacf-acf67e98afd3.png" width="560" alt="INVESTOR FOUNDER LUNCH @ RAMP HQ"></a>
+
+- 📍 19 W 22nd St, New York, NY · 2.1 mi · TECH
+- 👤 Robert Harary · gratis
+
+### 🟧 Giovedì 3 dicembre
+
+#### 17:00 · [Startup & Professional Networking](https://luma.com/vmlbbyym)
+
+<a href="https://luma.com/vmlbbyym"><img src="https://images.lumacdn.com/event-covers/av/5d966276-d09e-4519-ae7f-9e249fbd9504" width="560" alt="Startup &amp; Professional Networking"></a>
+
+- 📍 Sour Mouse, New York, New York · 1.0 mi · TECH
+- 👤 Startup+ · gratis, 246 posti rimasti
+
+### 🟧 Giovedì 17 dicembre
+
+#### 17:30 · [NYC UXR Happy Hour](https://luma.com/cqp0ql46)
+
+<a href="https://luma.com/cqp0ql46"><img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw0fHxoYXBweSUyMGhvdXJ8ZW58MHx8fHwxNzg5NzM3MjE5fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="NYC UXR Happy Hour"></a>
+
+- 📍 TALEA Beer Co. - Cobble Hill, Brooklyn, NY · 1.9 mi · TECH
+- 👤 Kaela Gallo, Angie Avera · gratis
+
+### 🟧 Giovedì 28 gennaio
+
+#### 18:00 · [January 28: How does leadership need to change in the era of AI?](https://luma.com/bgcuzyvy)
+
+<a href="https://luma.com/bgcuzyvy"><img src="https://images.lumacdn.com/event-covers/av/ea52bd2f-13d0-4af5-8583-277b38f6b1a7.png" width="560" alt="January 28: How does leadership need to change in the era of AI?"></a>
+
+- 📍 The Manhattan Mirage, New York, NY · 2.9 mi · AI
+- 👤 Lawrence Krubner · gratis, 495 posti rimasti
+
+---
+
 ## 🟦 Controllo del 5 novembre 2026, 15:03 · 20 nuovi
 
 ### 🟧 Giovedì 5 novembre
