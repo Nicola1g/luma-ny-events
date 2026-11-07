@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 7 novembre 2026, 05:23 · 3 nuovi
+
+### 🟧 Sabato 14 novembre
+
+#### 12:00 · [Opportunities in Chaos: Geopolitics, AI, and Global Markets](https://luma.com/e9k51ysp)
+
+<a href="https://luma.com/e9k51ysp"><img src="https://images.lumacdn.com/uploads/pg/38786d71-e6a9-4bbd-a4c7-ca0e8727ac7b.jpg" width="560" alt="Opportunities in Chaos: Geopolitics, AI, and Global Markets"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 Jacob Brown, Jivahn, Ashoka Finley · gratis, serve approvazione, 47 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:00 · [Building AI Applications at Scale (NYC)](https://luma.com/q421iwgg)
+
+<a href="https://luma.com/q421iwgg"><img src="https://images.lumacdn.com/uploads/j0/a159bb55-4ff6-4305-9a05-4c8d1d5e5aaa.png" width="560" alt="Building AI Applications at Scale (NYC)"></a>
+
+- 📍 159 W 25th St 3rd floor, New York, NY · 2.3 mi · AI
+- 👤 Altinity Inc, Open Source Analytics Community, Grafana Labs · gratis
+
+### 🟧 Sabato 27 febbraio
+
+#### 09:00 · [2nd Annual Agriculture Impact Summit](https://luma.com/mhrw924k)
+
+<a href="https://luma.com/mhrw924k"><img src="https://images.lumacdn.com/gallery-images/s0/61f1dcc6-641e-4070-a32e-21a23ab8aeb6.png" width="560" alt="2nd Annual Agriculture Impact Summit"></a>
+
+- 📍 605 W 125th St, New York, NY · 7.6 mi · TECH
+- 👤 Judith Desire · gratis
+
+---
+
 ## 🟦 Controllo del 6 novembre 2026, 19:58 · 8 nuovi
 
 ### 🟧 Martedì 10 novembre
