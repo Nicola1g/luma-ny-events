@@ -1,5 +1,52 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 7 novembre 2026, 16:57 · 5 nuovi
+
+### 🟧 Lunedì 9 novembre
+
+#### 10:00 · [Micro Monday's Coworking: Micro Launch](https://luma.com/ed1z2wr4)
+
+<a href="https://luma.com/ed1z2wr4"><img src="https://images.lumacdn.com/uploads/6d/df53659d-86d5-424d-97c0-2cbd755799de.png" width="560" alt="Micro Monday&#x27;s Coworking: Micro Launch"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · AI
+- 👤 Jonathan K · gratis, serve approvazione
+
+#### 17:30 · [Cohort After Hours: Game Night](https://luma.com/cohort-w1hf)
+
+<a href="https://luma.com/cohort-w1hf"><img src="https://images.lumacdn.com/uploads/is/11cd44fc-7f8e-454e-ad70-05b19b046f38.png" width="560" alt="Cohort After Hours: Game Night"></a>
+
+- 📍 Moxy NYC Chelsea, New York, NY · 2.5 mi · TECH
+- 👤 Patrick Hwang · gratis
+
+### 🟧 Martedì 10 novembre
+
+#### 11:30 · [The New York Lunch Table: Builders & Backers](https://luma.com/nycnovsalon)
+
+<a href="https://luma.com/nycnovsalon"><img src="https://images.lumacdn.com/gallery-images/kd/12b33577-492a-4ae2-af6f-f7cd814d862c" width="560" alt="The New York Lunch Table: Builders &amp; Backers"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Mala Ramakrishnan · a pagamento, serve approvazione
+
+### 🟧 Sabato 14 novembre
+
+#### 10:00 · [Cohort Fall Foliage Frolic](https://luma.com/cohort-tg74)
+
+<a href="https://luma.com/cohort-tg74"><img src="https://images.lumacdn.com/uploads/ug/d1bffecd-6971-4f35-be77-2f5b27ccf5b5.png" width="560" alt="Cohort Fall Foliage Frolic"></a>
+
+- 📍 General William Tecumseh Sherman Monument, New York, NY · 4.0 mi · TECH
+- 👤 Patrick Hwang · gratis
+
+### 🟧 Venerdì 20 novembre
+
+#### 20:45 · [Connections Cafe: topo • 21st](https://luma.com/sp0aqs2g)
+
+<a href="https://luma.com/sp0aqs2g"><img src="https://images.lumacdn.com/uploads/yz/e002aa9f-1386-44f9-a9d8-19a2ca925ebd.jpg" width="560" alt="Connections Cafe: topo • 21st"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 Dana Zhang, Parth Vora, Ryan Cheah · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 7 novembre 2026, 12:46 · 6 nuovi
 
 ### 🟧 Sabato 7 novembre
