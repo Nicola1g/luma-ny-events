@@ -1,5 +1,63 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 7 novembre 2026, 12:46 · 6 nuovi
+
+### 🟧 Sabato 7 novembre
+
+#### 10:00 · [AI Walks - NYC - Outliers Summit Edition](https://luma.com/sccj9dqr)
+
+<a href="https://luma.com/sccj9dqr"><img src="https://images.unsplash.com/photo-1718288436733-d86653e3a0e4?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxNHx8Y2VudHJhbCUyMHBhcmt8ZW58MHx8fHwxNzkzNTQzMDE3fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="AI Walks - NYC - Outliers Summit Edition"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.9 mi · AI
+- 👤 Amir Feizpour · gratis
+
+### 🟧 Venerdì 13 novembre
+
+#### 16:00 · [C10 x MongoDB - AI After Work - Past the Demo: Building AI That Holds Up in the Real World](https://luma.com/9bsnxh0m)
+
+<a href="https://luma.com/9bsnxh0m"><img src="https://images.lumacdn.com/uploads/lq/34982ec5-b56f-407d-9bc5-268e90f33f3d.png" width="560" alt="C10 x MongoDB - AI After Work - Past the Demo: Building AI That Holds Up in the Real World"></a>
+
+- 📍 712 Fifth Avenue, New York, NY · 3.8 mi · AI
+- 👤 C10 Labs, Anne Blum, Javad Mushtaq · gratis, serve approvazione, 64 posti rimasti
+
+### 🟧 Lunedì 16 novembre
+
+#### 16:00 · [Shelf Life: Addie Wagenknecht](https://luma.com/xohi0wo7)
+
+<a href="https://luma.com/xohi0wo7"><img src="https://images.lumacdn.com/uploads/mr/5e8aa497-314a-4a56-afb0-a6872589b550.jpg" width="560" alt="Shelf Life: Addie Wagenknecht"></a>
+
+- 📍 Nguyen Wahed, New York, NY · 1.7 mi · AI
+- 👤 Nguyen Wahed · gratis
+
+### 🟧 Lunedì 23 novembre
+
+#### 18:30 · [Tech@NYU x Petal Speaker Event](https://luma.com/gxhnhc9y)
+
+<a href="https://luma.com/gxhnhc9y"><img src="https://images.lumacdn.com/uploads/ek/6aa52feb-af49-400b-95bc-ba46fee48942.png" width="560" alt="Tech@NYU x Petal Speaker Event"></a>
+
+- 📍 NYU Global Center for Academic and Spiritual Life, New York, NY · 1.3 mi · TECH
+- 👤 Charice Huang, Tech@NYU, Pope Cruz · gratis, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 18:00 · [The Builder Series: Founder, Investor & Operator Nights - December 10th](https://luma.com/thebuilderseries21)
+
+<a href="https://luma.com/thebuilderseries21"><img src="https://images.lumacdn.com/uploads/02/286f991e-f526-4e76-b88a-e085a97dbbd0.jpg" width="560" alt="The Builder Series: Founder, Investor &amp; Operator Nights - December 10th"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · TECH
+- 👤 Dylan Oriundo · a pagamento, serve approvazione
+
+### 🟧 Giovedì 7 gennaio
+
+#### 18:00 · [The Builder Series: Founder, Investor & Operator Nights - Jan. 7th](https://luma.com/3rvxvaue)
+
+<a href="https://luma.com/3rvxvaue"><img src="https://images.lumacdn.com/uploads/dl/b75a0165-7a9c-4f7c-99a0-de0465fe4aa0.jpg" width="560" alt="The Builder Series: Founder, Investor &amp; Operator Nights - Jan. 7th"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 Dylan Oriundo · a pagamento, serve approvazione
+
+---
+
 ## 🟦 Controllo del 7 novembre 2026, 05:23 · 3 nuovi
 
 ### 🟧 Sabato 14 novembre
