@@ -1,5 +1,79 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 6 novembre 2026, 19:58 · 8 nuovi
+
+### 🟧 Martedì 10 novembre
+
+#### 16:00 · [TATEL HAPPY HOUR](https://luma.com/tavern-1zmz)
+
+<a href="https://luma.com/tavern-1zmz"><img src="https://images.lumacdn.com/api-uploads/v6/29afe7da-4022-4860-9f39-696ec40968b3" width="560" alt="TATEL HAPPY HOUR"></a>
+
+- 📍 Virgin Hotels New York City, New York, NY · 2.5 mi · TECH
+- 👤 Benji Schwartz · gratis
+
+### 🟧 Giovedì 12 novembre
+
+#### 17:30 · [jones street salon: hibernation mode](https://luma.com/f040tdj6)
+
+<a href="https://luma.com/f040tdj6"><img src="https://images.lumacdn.com/uploads/9p/6a09c5eb-6050-49db-835f-fc35bd7f6ef2.png" width="560" alt="jones street salon: hibernation mode"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.0 mi · TECH
+- 👤 Mike Silverman · gratis, serve approvazione, 4 posti rimasti
+
+#### 18:30 · [Intro to Laser Cutting & Engraving: Basic Use & Safety](https://luma.com/5kq75md5)
+
+<a href="https://luma.com/5kq75md5"><img src="https://images.lumacdn.com/uploads/77/333c75ff-bae2-4113-a829-5eeaee3b4813.jpg" width="560" alt="Intro to Laser Cutting &amp; Engraving: Basic Use &amp; Safety"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Omar B · a pagamento, esaurito
+
+### 🟧 Venerdì 13 novembre
+
+#### 13:00 · [Launch a Brand and Marketing Campaign](https://luma.com/w932ywh4)
+
+<a href="https://luma.com/w932ywh4"><img src="https://images.lumacdn.com/uploads/mm/0e7aaf56-5062-4805-91b3-343875579d7a.png" width="560" alt="Launch a Brand and Marketing Campaign"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · AI
+- 👤 Sophia Xu, Julie Chung, Tom Wang · gratis
+
+### 🟧 Domenica 15 novembre
+
+#### 12:00 · [For the Dub: Gumbo NYC meets NY Soundwaves](https://luma.com/vcp8lq76)
+
+<a href="https://luma.com/vcp8lq76"><img src="https://images.lumacdn.com/uploads/ay/c232c8cb-f87e-4f14-bd7e-6eec346ee302.png" width="560" alt="For the Dub: Gumbo NYC meets NY Soundwaves"></a>
+
+- 📍 GUMBO, Brooklyn, NY · 1.3 mi · TECH
+- 👤 Vinit Shah · gratis, 24 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [Women Who Write The Checks: Wealth Meets Venture](https://luma.com/109xjyrn)
+
+<a href="https://luma.com/109xjyrn"><img src="https://images.lumacdn.com/uploads/xg/d0d291da-e507-417f-93f8-50907b6730b7.jpg" width="560" alt="Women Who Write The Checks: Wealth Meets Venture"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · TECH
+- 👤 Ryan Levychin, Aurelian Ventures, Shilpi Nayak · gratis, serve approvazione, 32 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 17:30 · [The Startup Pitch: Demo Showcase by Startup Grind](https://luma.com/qb4tfe4d)
+
+<a href="https://luma.com/qb4tfe4d"><img src="https://images.lumacdn.com/uploads/fy/3b0c12b8-be7b-480f-851f-20b8d61e9de3.png" width="560" alt="The Startup Pitch: Demo Showcase by Startup Grind"></a>
+
+- 📍 The Yard: Herald Square Coworking Office Space Manhattan, New York, New York · 2.6 mi · TECH
+- 👤 Joshua Ness · a pagamento
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 18:00 · [Dec. Ultra Happy Hour](https://luma.com/2og41pdv)
+
+<a href="https://luma.com/2og41pdv"><img src="https://images.lumacdn.com/uploads/8e/1469ab53-b24d-45aa-9525-3bab9025827a.jpg" width="560" alt="Dec. Ultra Happy Hour"></a>
+
+- 📍 584 Broadway, New York, NY · 0.9 mi · TECH
+- 👤 Ultra, For All Mankind Admin · gratis
+
+---
+
 ## 🟦 Controllo del 6 novembre 2026, 14:30 · 13 nuovi
 
 ### 🟧 Sabato 7 novembre
