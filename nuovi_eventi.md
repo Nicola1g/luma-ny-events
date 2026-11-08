@@ -1,5 +1,54 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 8 novembre 2026, 14:44 · 5 nuovi
+
+### 🟧 Martedì 10 novembre
+
+#### 16:00 · [TATEL - The Virgin Islands Summit & Tech Conference Across Waters](https://luma.com/90662tnk)
+
+<a href="https://luma.com/90662tnk"><img src="https://images.lumacdn.com/uploads/5j/002afb14-c1d2-4124-beaf-e6bf7ffeab35.gif" width="560" alt="TATEL - The Virgin Islands Summit &amp; Tech Conference Across Waters"></a>
+
+- 📍 Everdene Bar, New York, NY · 2.5 mi · TECH
+- 👤 Sansara Cannon · gratis, 35 posti rimasti
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:30 · [Founder Dinner](https://luma.com/twuwqh4i)
+
+<a href="https://luma.com/twuwqh4i"><img src="https://images.lumacdn.com/uploads/m6/ef7f023b-34d7-4d22-bbbe-4758a378ad38.png" width="560" alt="Founder Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · TECH
+- 👤 Amy Quan, Brderless · gratis, serve approvazione, 2 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 10:00 · [The Warehouse: Social Coworking](https://luma.com/2k3splsg)
+
+<a href="https://luma.com/2k3splsg"><img src="https://images.lumacdn.com/uploads/ry/f6809858-f746-4c42-b16e-316e0adbfdf8.png" width="560" alt="The Warehouse: Social Coworking"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Celia Davis, Somya Gupta, Dominic Smith · gratis
+
+### 🟧 Martedì 8 dicembre
+
+#### 08:30 · [AI Salon New York](https://luma.com/AI-Salon-NewYork-December-2026)
+
+<a href="https://luma.com/AI-Salon-NewYork-December-2026"><img src="https://images.lumacdn.com/uploads/5a/9b89ae4b-aef1-44c5-a48a-a98241161250.png" width="560" alt="AI Salon New York"></a>
+
+- 📍 Midtown Manhattan, New York, NY · 3.1 mi · AI
+- 👤 Anton Reshetov, Jeffrey D Abbott, Nicky Schaub · gratis, serve approvazione
+
+### 🟧 Domenica 13 dicembre
+
+#### 12:00 · [1984 NYC Founders Holiday Brunch 🎄](https://luma.com/67xjctsz)
+
+<a href="https://luma.com/67xjctsz"><img src="https://images.lumacdn.com/uploads/el/8eb3c74e-ef18-4e9c-98c9-7754a9b71110.png" width="560" alt="1984 NYC Founders Holiday Brunch 🎄"></a>
+
+- 📍 132 E 19th St, New York, NY · 1.9 mi · TECH
+- 👤 Ramy Adeeb, Farzad Soleimani, Mark Percival · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 8 novembre 2026, 08:38 · 1 nuovi
 
 ### 🟧 Sabato 21 novembre
