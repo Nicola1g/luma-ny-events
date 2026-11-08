@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 8 novembre 2026, 08:38 · 1 nuovi
+
+### 🟧 Sabato 21 novembre
+
+#### 10:00 · [AI 업무 자동화 × AI 영상 제작 실습 워크샵](https://luma.com/sbvqvubf)
+
+<a href="https://luma.com/sbvqvubf"><img src="https://images.lumacdn.com/uploads/dq/0fc187af-2024-438c-b48a-a0c94fc88aa1.png" width="560" alt="AI 업무 자동화 × AI 영상 제작 실습 워크샵"></a>
+
+- 📍 Gallery AP Space, New York, NY · 2.6 mi · AI
+- 👤 Jean Park , hamlog, Ryan Choi · a pagamento
+
+---
+
 ## 🟦 Controllo del 8 novembre 2026, 01:14 · 3 nuovi
 
 ### 🟧 Martedì 17 novembre
