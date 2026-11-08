@@ -1,5 +1,34 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 8 novembre 2026, 01:14 · 3 nuovi
+
+### 🟧 Martedì 17 novembre
+
+#### 02:00 · [AFTER THE U.S. MIDTERM ELECTIONS:AI REVOLUTION & TOKENIZED U.S. EQUITIES REGULATORY FORUM · NEW YORK](https://luma.com/emepysdd)
+
+<a href="https://luma.com/emepysdd"><img src="https://images.lumacdn.com/uploads/vp/d2ea99d3-93aa-4988-ab32-cb2113e585d9.jpg" width="560" alt="AFTER THE U.S. MIDTERM ELECTIONS:AI REVOLUTION &amp; TOKENIZED U.S. EQUITIES REGULATORY FORUM · NEW YORK"></a>
+
+- 📍 Four Points by Sheraton Flushing, Queens, NY · 9.8 mi · AI
+- 👤 李蒙 · gratis, 295 posti rimasti
+
+#### 20:00 · [Citizen AI - AI Cafe](https://luma.com/usqlmfg7)
+
+<a href="https://luma.com/usqlmfg7"><img src="https://images.lumacdn.com/uploads/my/f740a8b0-8b0f-4121-8a63-70d627ee75e4.png" width="560" alt="Citizen AI - AI Cafe"></a>
+
+- 📍 Qahwah House - Broadway, New York, NY · 6.7 mi · AI
+- 👤 Cristian Capotescu · gratis
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 20:00 · [Supper in Tribeca: Founders, Investors & AI](https://luma.com/ishaans-itx6)
+
+<a href="https://luma.com/ishaans-itx6"><img src="https://images.lumacdn.com/uploads/3a/bbd8ad84-6356-4ef2-b74b-95a7fa985d1e.png" width="560" alt="Supper in Tribeca: Founders, Investors &amp; AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.4 mi · AI
+- 👤 Ishaan Das · gratis, serve approvazione, 9 posti rimasti
+
+---
+
 ## 🟦 Controllo del 7 novembre 2026, 16:57 · 5 nuovi
 
 ### 🟧 Lunedì 9 novembre
