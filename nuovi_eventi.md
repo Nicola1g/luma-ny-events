@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 9 novembre 2026, 06:45 · 3 nuovi
+
+### 🟧 Giovedì 12 novembre
+
+#### 19:00 · [Bootstrapped to a $60M Exit: Fireside Chat with Shaan Arora and Zander Arnold](https://luma.com/380za055)
+
+<a href="https://luma.com/380za055"><img src="https://images.lumacdn.com/uploads/6m/4bd1f28e-6619-4280-b81a-654af313cc75.png" width="560" alt="Bootstrapped to a $60M Exit: Fireside Chat with Shaan Arora and Zander Arnold"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.1 mi · TECH
+- 👤 Neto Nwogbo, Ayomide Oribamise · gratis, 27 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 18:00 · [COFOUND NYC Vol.03 🚀AI 的下一站：真实世界](https://luma.com/gela-sdpo)
+
+<a href="https://luma.com/gela-sdpo"><img src="https://images.lumacdn.com/uploads/eq/cdb3a467-49e8-4f17-ad30-7a934e895412.png" width="560" alt="COFOUND NYC Vol.03 🚀AI 的下一站：真实世界"></a>
+
+- 📍 894 6th Ave, New York, NY · 2.6 mi · AI
+- 👤 GELA Global, Cris, Esther · a pagamento, serve approvazione, 75 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 18:30 · [Machine Learning in Computational Biology x Amplify Bio Happy Hour](https://luma.com/MLCB)
+
+<a href="https://luma.com/MLCB"><img src="https://images.lumacdn.com/uploads/pn/bc54fef1-56f5-425c-859c-79ad6ae803ea.png" width="560" alt="Machine Learning in Computational Biology x Amplify Bio Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · AI
+- 👤 Madelyn Heart, Luke Riggan, Peter Koo · gratis
+
+---
+
 ## 🟦 Controllo del 8 novembre 2026, 19:59 · 7 nuovi
 
 ### 🟧 Lunedì 9 novembre
