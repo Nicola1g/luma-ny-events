@@ -1,5 +1,72 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 8 novembre 2026, 19:59 · 7 nuovi
+
+### 🟧 Lunedì 9 novembre
+
+#### 19:00 · [NYC Founder Dinner by futurepresent and Pristine](https://luma.com/jykl0891)
+
+<a href="https://luma.com/jykl0891"><img src="https://images.unsplash.com/photo-1786209676822-b0224e8f3b7f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw4OHx8YnVzaW5lc3MlMjBkaW5uZXJ8ZW58MHx8fHwxNzkwMDQ4OTc0fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="NYC Founder Dinner by futurepresent and Pristine"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · TECH
+- 👤 Mike Mahlkow, David Meiborg · gratis, serve approvazione, esaurito
+
+### 🟧 Mercoledì 11 novembre
+
+#### 07:30 · [Williamsburg Run: Founders, Creatives & Coffee](https://luma.com/founders-03s7)
+
+<a href="https://luma.com/founders-03s7"><img src="https://images.lumacdn.com/uploads/a8/0aed7615-7b76-46f6-96b3-8959bc138113.png" width="560" alt="Williamsburg Run: Founders, Creatives &amp; Coffee"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · TECH
+- 👤 Damian Tenuta, Jonathan Bensimon · gratis, serve approvazione
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Why Is Everyone Betting on Quantum?](https://luma.com/k3eiry4b)
+
+<a href="https://luma.com/k3eiry4b"><img src="https://images.lumacdn.com/api-uploads/0s/a8260017-91df-4298-8c20-b35d64ececa3.png" width="560" alt="Why Is Everyone Betting on Quantum?"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 7.0 mi · TECH
+- 👤 Epameinondas Douros, Carl-Vincent von Glenck, Harriet Julia de Courcy Ling · gratis, serve approvazione
+
+### 🟧 Giovedì 19 novembre
+
+#### 08:00 · [Stealth Mode Mornings: Founders Breakfast with Cooley and Starcycle](https://luma.com/fjqbsuiw)
+
+<a href="https://luma.com/fjqbsuiw"><img src="https://images.lumacdn.com/event-covers/pd/05f030f7-a076-4653-93b3-3ad002550aa4.png" width="560" alt="Stealth Mode Mornings: Founders Breakfast with Cooley and Starcycle"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.4 mi · TECH
+- 👤 Jaclyn Siu, Charlotte Japp Crater · gratis, serve approvazione, 3 posti rimasti
+
+### 🟧 Domenica 22 novembre
+
+#### 12:30 · [Startup Friends - Coffee & Chill by Satori x Corgi](https://luma.com/c90wurvv)
+
+<a href="https://luma.com/c90wurvv"><img src="https://images.lumacdn.com/event-covers/2n/3fccd122-18e6-48c8-8623-d3547713411c" width="560" alt="Startup Friends - Coffee &amp; Chill by Satori x Corgi"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · TECH
+- 👤 Kyle Ferguson · gratis, 192 posti rimasti
+
+### 🟧 Martedì 24 novembre
+
+#### 18:00 · [Tech Social Tuesdays](https://luma.com/u5izm0id)
+
+<a href="https://luma.com/u5izm0id"><img src="https://images.lumacdn.com/uploads/fr/353718ec-3461-445d-b36f-1296dc2b27f4.png" width="560" alt="Tech Social Tuesdays"></a>
+
+- 📍 326 W 37th St, New York, NY · 3.0 mi · TECH
+- 👤 Tech Social Mixer · gratis, 97 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 17:30 · [Health AI Show-and-Tell](https://luma.com/vj8c81dw)
+
+<a href="https://luma.com/vj8c81dw"><img src="https://images.lumacdn.com/uploads/uo/96c50e9e-49ab-45ec-996a-3fe16095d21a.png" width="560" alt="Health AI Show-and-Tell"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · AI
+- 👤 Brittany Sigler, Pepper NYC, David Ongchoco · gratis, serve approvazione, 46 posti rimasti
+
+---
+
 ## 🟦 Controllo del 8 novembre 2026, 14:44 · 5 nuovi
 
 ### 🟧 Martedì 10 novembre
