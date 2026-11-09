@@ -1,5 +1,265 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 9 novembre 2026, 17:28 · 32 nuovi
+
+### 🟧 Martedì 10 novembre
+
+#### 17:00 · [Jev Jam Sesh #2](https://luma.com/0fl88zhx)
+
+<a href="https://luma.com/0fl88zhx"><img src="https://images.lumacdn.com/uploads/lu/d97283bc-5cbb-43d3-9632-9f8cbb152ab1.png" width="560" alt="Jev Jam Sesh #2"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · AI
+- 👤 Slobo, Maddie · gratis, serve approvazione, esaurito
+
+#### 17:30 · [App Founders Competitive Board Games](https://luma.com/it6df741)
+
+<a href="https://luma.com/it6df741"><img src="https://images.lumacdn.com/uploads/ap/f18eb115-fcec-4bcf-9de0-8d0bb3b74b6a.jpg" width="560" alt="App Founders Competitive Board Games"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.3 mi · TECH
+- 👤 Connor, Jaimin Desai · gratis, serve approvazione
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:00 · [Polish Afterparty with SMOK.vc & Catch The Tornado](https://luma.com/vedx5iik)
+
+<a href="https://luma.com/vedx5iik"><img src="https://images.lumacdn.com/uploads/39/b67d5177-67c2-488e-87a1-ff8e83448d26.png" width="560" alt="Polish Afterparty with SMOK.vc &amp; Catch The Tornado"></a>
+
+- 📍 The Owl's Tail, New York, NY · 4.9 mi · TECH
+- 👤 Borys Musielak, Tomasz · gratis
+
+#### 18:00 · [NYC Investing AI Mixer](https://luma.com/tmpgmm2j)
+
+<a href="https://luma.com/tmpgmm2j"><img src="https://images.lumacdn.com/uploads/r6/b5281e53-9edd-4b12-9ace-ec6f1130dbfc.jpg" width="560" alt="NYC Investing AI Mixer"></a>
+
+- 📍 Playwright Celtic Pub, New York, NY · 3.4 mi · AI
+- 👤 Brett Caughran · gratis, serve approvazione, 47 posti rimasti
+
+#### 18:30 · [(N)YC Alumni + Founder Friends Monthly #23 by NYC Founders Club and T0.ai](https://luma.com/w198qzlg)
+
+<a href="https://luma.com/w198qzlg"><img src="https://images.lumacdn.com/uploads/iy/c4509335-6caf-4990-ab10-277970083f15.jpg" width="560" alt="(N)YC Alumni + Founder Friends Monthly #23 by NYC Founders Club and T0.ai"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · TECH
+- 👤 Aakash Shah (NYC Founders Club), Lance Co Ting Keh, Rohit Thota · gratis, serve approvazione
+
+### 🟧 Giovedì 12 novembre
+
+#### 10:00 · [The Warehouse: Deep Focus Coworking](https://luma.com/gq41jtb9)
+
+<a href="https://luma.com/gq41jtb9"><img src="https://images.lumacdn.com/uploads/d0/2b9f3a74-d7ed-474c-8ce3-8bdbfcc0fe91.png" width="560" alt="The Warehouse: Deep Focus Coworking"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 Celia Davis, Somya Gupta, Dominic Smith · gratis
+
+#### 12:30 · [EEG X Jackson Dahl, Dialectic](https://luma.com/ph7k3ew0)
+
+<a href="https://luma.com/ph7k3ew0"><img src="https://images.lumacdn.com/uploads/u0/185f5fe9-fa02-445f-b065-46df58b6b29b.png" width="560" alt="EEG X Jackson Dahl, Dialectic"></a>
+
+- 📍 NYU Stern School of Business, New York, NY · 1.2 mi · TECH
+- 👤 Dustin He, EEG · gratis, serve approvazione
+
+#### 17:00 · [NYC B2B: SMB Founders & Investors Meetup](https://luma.com/m7jrwea7)
+
+<a href="https://luma.com/m7jrwea7"><img src="https://images.lumacdn.com/uploads/q2/f9d8d59c-9f07-4f3f-9650-0f5046014d7e.png" width="560" alt="NYC B2B: SMB Founders &amp; Investors Meetup"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.5 mi · AI
+- 👤 NYC B2B, Matthew Finkle · gratis, serve approvazione
+
+#### 18:30 · [Fireside Chat with Michael Baum](https://luma.com/founders-mj1m)
+
+<a href="https://luma.com/founders-mj1m"><img src="https://images.lumacdn.com/api-uploads/y5/2b62b8c1-8f02-46d0-bc74-c01bef543a3c.jpg" width="560" alt="Fireside Chat with Michael Baum"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Damian Tenuta, Louisa Li, Maya Agnihotri · gratis, serve approvazione
+
+#### 18:30 · [NXGN November Happy Hour](https://luma.com/r0fwa11w)
+
+<a href="https://luma.com/r0fwa11w"><img src="https://images.lumacdn.com/uploads/x4/03c3bced-1ad2-4f65-aef2-bc83a5eb707c.png" width="560" alt="NXGN November Happy Hour"></a>
+
+- 📍 The Landing, New York, NY · 2.8 mi · TECH
+- 👤 Nikitaa Kewalramani, Athena Yao, Whitney · gratis, serve approvazione, 3 posti rimasti
+
+### 🟧 Venerdì 13 novembre
+
+#### 09:00 · [Friday Coworking @ the Corgi Cafe](https://luma.com/1gql1hxb)
+
+<a href="https://luma.com/1gql1hxb"><img src="https://images.lumacdn.com/uploads/op/f540248b-faf1-4832-8d5a-9b60c8345f33.png" width="560" alt="Friday Coworking @ the Corgi Cafe"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · TECH
+- 👤 Maddie · gratis, serve approvazione, 88 posti rimasti
+
+### 🟧 Sabato 14 novembre
+
+#### 09:00 · [Corgi Run Club NYC](https://luma.com/a835zh9q)
+
+<a href="https://luma.com/a835zh9q"><img src="https://images.lumacdn.com/uploads/qd/21e57ab1-9657-45be-9c66-ae6f30a59556.png" width="560" alt="Corgi Run Club NYC"></a>
+
+- 📍 Pier 34 at Hudson River Park, New York, NY · 1.0 mi · TECH
+- 👤 Maddie · gratis
+
+#### 13:00 · [Base44 × SideQuest Yale Jackpot Hackathon 🎰](https://luma.com/nydi4d0l)
+
+<a href="https://luma.com/nydi4d0l"><img src="https://images.lumacdn.com/uploads/su/9f5008c6-6008-405f-8242-8e299ec73128.png" width="560" alt="Base44 × SideQuest Yale Jackpot Hackathon 🎰"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · AI
+- 👤 Aimee, Nishtha Bahal, Maddie · gratis, serve approvazione, 37 posti rimasti
+
+### 🟧 Domenica 15 novembre
+
+#### 12:00 · [3D Printing 101 at Fat Cat Fab Lab](https://luma.com/4kmb9aah)
+
+<a href="https://luma.com/4kmb9aah"><img src="https://images.lumacdn.com/uploads/v2/c5f40b4a-8cf3-4699-9c3e-e2bfabe4f285.jpg" width="560" alt="3D Printing 101 at Fat Cat Fab Lab"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Anevay, Fat Cat Fab Lab · a pagamento, 1 posti rimasti
+
+### 🟧 Lunedì 16 novembre
+
+#### 18:00 · [NYC B2B x Asian Tech Week: Founders & Investors Meetup](https://luma.com/uptm8q9d)
+
+<a href="https://luma.com/uptm8q9d"><img src="https://images.lumacdn.com/uploads/za/3d121e1a-7a00-44b9-9fd5-18520538c3a3.png" width="560" alt="NYC B2B x Asian Tech Week: Founders &amp; Investors Meetup"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.2 mi · TECH
+- 👤 NYC B2B, Manikandan Ponperumal, Fordham Venture Capital Club · gratis, serve approvazione
+
+#### 18:00 · [The Inner Circle: A Private Dinner with Reed Ryman And Mark Levine](https://luma.com/vf6d15pn)
+
+<a href="https://luma.com/vf6d15pn"><img src="https://images.lumacdn.com/uploads/we/f10a466b-9dbb-4a7f-b78c-8fee19c72785.png" width="560" alt="The Inner Circle: A Private Dinner with Reed Ryman And Mark Levine"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 3.0 mi · AI
+- 👤 Asaf Wolff, Hadas Mishli Netzer · gratis, serve approvazione, 10 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 14:00 · [四海同源 中美名家艺术联展](https://luma.com/823wb3es)
+
+<a href="https://luma.com/823wb3es"><img src="https://images.lumacdn.com/uploads/k6/2aa1d5f6-c59a-4d09-9325-bd82786c2df1.jpg" width="560" alt="四海同源 中美名家艺术联展"></a>
+
+- 📍 Four Points by Sheraton Flushing, Queens, NY · 9.8 mi · AI
+- 👤 Judy Jin · gratis
+
+#### 17:30 · [Executive Dinner: Why Isn’t AI Helping SaaS Teams Ship Faster?](https://luma.com/kg8ymi8z)
+
+<a href="https://luma.com/kg8ymi8z"><img src="https://images.lumacdn.com/uploads/l4/15042d51-5fcc-4404-9b50-caf0fbad0f8a.png" width="560" alt="Executive Dinner: Why Isn’t AI Helping SaaS Teams Ship Faster?"></a>
+
+- 📍 Copinette, New York, NY · 3.5 mi · AI
+- 👤 Celestial Systems · gratis, serve approvazione
+
+#### 18:30 · [Cogent x Rillet | Tech Talk & Candle Making](https://luma.com/0likr529)
+
+<a href="https://luma.com/0likr529"><img src="https://images.lumacdn.com/uploads/o1/b28fb500-ef66-4061-a597-1c32255c2591.png" width="560" alt="Cogent x Rillet | Tech Talk &amp; Candle Making"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.7 mi · AI
+- 👤 Cogent Security, Rillet Events, BCV · gratis, serve approvazione
+
+### 🟧 Mercoledì 18 novembre
+
+#### 12:00 · [ILTA Lunch & Learn l Beyond Adoption: Measuring AI's Impact on Law Firm Productivity and Profitability](https://luma.com/f2n5z34t)
+
+<a href="https://luma.com/f2n5z34t"><img src="https://images.lumacdn.com/uploads/xv/4ef5ac90-0fae-4ad7-a89c-be6db4fdb1f5.png" width="560" alt="ILTA Lunch &amp; Learn l Beyond Adoption: Measuring AI&#x27;s Impact on Law Firm Productivity and Profitability"></a>
+
+- 📍 33 E 33rd St, New York, NY · 2.7 mi · AI
+- 👤 Kenza Adeïda · gratis, serve approvazione
+
+#### 18:00 · [Big Apple Agentic Builders Dinner | An Invite-Only Evening with Coinflow & Cyclops](https://luma.com/34i6u795)
+
+<a href="https://luma.com/34i6u795"><img src="https://images.lumacdn.com/uploads/hl/861ab826-5957-49c6-af31-66f69d5a2ede.png" width="560" alt="Big Apple Agentic Builders Dinner | An Invite-Only Evening with Coinflow &amp; Cyclops"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.7 mi · AI
+- 👤 Cyclops, Colin DeLarso, Elle Chen · gratis, serve approvazione
+
+#### 18:30 · [Runway Nights: New York City](https://luma.com/runway-nights-nyc)
+
+<a href="https://luma.com/runway-nights-nyc"><img src="https://images.lumacdn.com/uploads/m3/19eaca73-4faf-43b3-b1e1-b9b4762ad8e2.png" width="560" alt="Runway Nights: New York City"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 organizzatore n/d · gratis, serve approvazione, 64 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [GTA 6 Gameplay at Hanover Park](https://luma.com/brspt5sl)
+
+<a href="https://luma.com/brspt5sl"><img src="https://images.lumacdn.com/uploads/o9/a747b5ca-e1a2-49ee-954a-dfb19a0cbbdb.png" width="560" alt="GTA 6 Gameplay at Hanover Park"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 Stan Rymkiewicz, Chris Hladczuk, Nick Puljic · gratis, serve approvazione
+
+#### 19:00 · [NYC Data Brokers Dinner](https://luma.com/cj6lhvem)
+
+<a href="https://luma.com/cj6lhvem"><img src="https://images.lumacdn.com/uploads/d9/91831569-7626-4327-8a35-443b0040b5e6.png" width="560" alt="NYC Data Brokers Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · TECH
+- 👤 Zorayr Khalapyan · gratis, serve approvazione, 3 posti rimasti
+
+#### 19:00 · [Third Thursday Tech Schmooze I November](https://luma.com/zofd6rlp)
+
+<a href="https://luma.com/zofd6rlp"><img src="https://images.lumacdn.com/uploads/zv/0c0ffce6-6be5-4784-96c2-9a43a8a3f5c0.png" width="560" alt="Third Thursday Tech Schmooze I November"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 Mordechai Lightstone · a pagamento, serve approvazione
+
+### 🟧 Sabato 21 novembre
+
+#### 14:00 · [Who Owns the Future? AI, Money & the New Rules with Reggie Middleton aka The Father of DeFi](https://luma.com/nbnsla68)
+
+<a href="https://luma.com/nbnsla68"><img src="https://images.lumacdn.com/uploads/eb/086112dc-4615-4b27-b431-11a527748a53.jpg" width="560" alt="Who Owns the Future? AI, Money &amp; the New Rules with Reggie Middleton aka The Father of DeFi"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.9 mi · AI
+- 👤 Kimberly Maultsby, Dillan Darcheville, Ansel Floy · gratis, serve approvazione
+
+### 🟧 Martedì 1 dicembre
+
+#### 11:30 · [The New York AI Table](https://luma.com/ma5hnlkz)
+
+<a href="https://luma.com/ma5hnlkz"><img src="https://images.lumacdn.com/uploads/q1/66d450f0-4b48-4d36-a712-489902cc98b6.png" width="560" alt="The New York AI Table"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · AI
+- 👤 Jack Singer · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 17:00 · [The Studio Investor Fireside Chat: Gilgamesh Ventures | Andrew Endicott](https://luma.com/2ruxrg7h)
+
+<a href="https://luma.com/2ruxrg7h"><img src="https://images.lumacdn.com/uploads/lo/a926c9a8-d667-4fe4-b097-58204b14a558.jpg" width="560" alt="The Studio Investor Fireside Chat: Gilgamesh Ventures | Andrew Endicott"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Manuel Rinaldi, Monad Foundation · gratis, serve approvazione, 113 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 16:30 · [New York Metro Open Data User Group](https://luma.com/yds4otnt)
+
+<a href="https://luma.com/yds4otnt"><img src="https://images.lumacdn.com/gallery-images/xj/8a3011ed-d869-47c2-998d-4977115d7d6c" width="560" alt="New York Metro Open Data User Group"></a>
+
+- 📍 1 Madison Ave, New York, NY · 2.2 mi · AI
+- 👤 Gil Isaacs · gratis
+
+#### 18:00 · [NYC Data + AI Happy Hour Meetup](https://luma.com/nyai)
+
+<a href="https://luma.com/nyai"><img src="https://images.lumacdn.com/uploads/si/7a52d950-5f4a-4681-a4fa-007aa2011811.png" width="560" alt="NYC Data + AI Happy Hour Meetup"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · AI
+- 👤 David Yakobovitch · gratis, serve approvazione, 164 posti rimasti
+
+### 🟧 Giovedì 17 dicembre
+
+#### 19:00 · [Lace the Halls: A Holiday Party w/ Brex and VHS Ventures](https://luma.com/lacethehalls)
+
+<a href="https://luma.com/lacethehalls"><img src="https://images.lumacdn.com/uploads/ug/17121ef5-eaa9-4b61-b660-fb9b287a1dec.png" width="560" alt="Lace the Halls: A Holiday Party w/ Brex and VHS Ventures"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · TECH
+- 👤 Ilias Benabdallah, Sumeet Shah, Laurent Span · gratis, serve approvazione, 78 posti rimasti
+
+### 🟧 Mercoledì 1 dicembre
+
+#### 16:00 · [psh hackathon](https://luma.com/nkimumq7)
+
+<a href="https://luma.com/nkimumq7"><img src="https://images.lumacdn.com/gallery-images/j5/e0d9e03b-63b3-452b-8899-3fc8f848a4bb" width="560" alt="psh hackathon"></a>
+
+- 📍 118 W 3rd St, New York, NY · 1.2 mi · TECH
+- 👤 Hung Tang · gratis
+
+---
+
 ## 🟦 Controllo del 9 novembre 2026, 06:45 · 3 nuovi
 
 ### 🟧 Giovedì 12 novembre
