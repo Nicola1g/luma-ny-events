@@ -1,5 +1,88 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 10 novembre 2026, 12:07 · 9 nuovi
+
+### 🟧 Martedì 10 novembre
+
+#### 13:00 · [PERCHWELL TRAINING & OFFICE HOURS](https://luma.com/gq73wn2b)
+
+<a href="https://luma.com/gq73wn2b"><img src="https://images.lumacdn.com/uploads/qx/4920c7fa-252e-42d0-bd67-952c1bf89c9c.png" width="560" alt="PERCHWELL TRAINING &amp; OFFICE HOURS"></a>
+
+- 📍 360 Madison Ave 9th floor, New York, NY · 3.3 mi · TECH
+- 👤 Keller Williams NYC · gratis
+
+### 🟧 Lunedì 16 novembre
+
+#### 10:00 · [Monday Founders Coworking Pod](https://luma.com/mon-1116)
+
+<a href="https://luma.com/mon-1116"><img src="https://images.lumacdn.com/uploads/j0/4ed89884-e180-4f2f-8762-a6ea9f953f0c.jpg" width="560" alt="Monday Founders Coworking Pod"></a>
+
+- 📍 Moxy NYC Chelsea, New York, NY · 2.5 mi · TECH
+- 👤 organizzatore n/d · gratis
+
+### 🟧 Martedì 17 novembre
+
+#### 18:30 · [Executive Roundtable Dinner - Governing AI at Scale: Turning Innovation into Business Outcomes](https://luma.com/lmy49aqh)
+
+<a href="https://luma.com/lmy49aqh"><img src="https://images.lumacdn.com/uploads/5u/07b2eb27-85d7-4686-bb46-3859579f30d6.jpg" width="560" alt="Executive Roundtable Dinner - Governing AI at Scale: Turning Innovation into Business Outcomes"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · AI
+- 👤 Petra · gratis, serve approvazione, 25 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 17:00 · [Founders Meetup - New York](https://luma.com/g3eugwnj)
+
+<a href="https://luma.com/g3eugwnj"><img src="https://images.lumacdn.com/uploads/f8/f8194040-2eec-463b-a73e-7f7353acfb68.png" width="560" alt="Founders Meetup - New York"></a>
+
+- 📍 WeWork Office Space & Coworking, New York, NY · 3.1 mi · TECH
+- 👤 organizzatore n/d · gratis, 45 posti rimasti
+
+#### 17:00 · [Deceiving AI: A Tracebit Gathering](https://luma.com/fj5lpauo)
+
+<a href="https://luma.com/fj5lpauo"><img src="https://images.lumacdn.com/uploads/ho/896e3f60-fe5f-43bb-83db-0b0de88fcf86.png" width="560" alt="Deceiving AI: A Tracebit Gathering"></a>
+
+- 📍 Upstairs, New York, NY · 3.5 mi · AI
+- 👤 Tracebit Team, Robert Thurtell, Andy Smith · gratis, serve approvazione, 41 posti rimasti
+
+### 🟧 Lunedì 23 novembre
+
+#### 16:00 · [Claude For Financial Leaders](https://luma.com/djnzxpmd)
+
+<a href="https://luma.com/djnzxpmd"><img src="https://images.lumacdn.com/uploads/hy/99431487-739b-4f9f-baa7-62ff81abb788.png" width="560" alt="Claude For Financial Leaders"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 Asaf Wolff, Aviv D Canaani, Hadas Mishli Netzer · gratis, serve approvazione, 9 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 08:30 · [Claude for Security Leaders: Cyber Executive Workshop with Tenex | New York City](https://luma.com/tenex-cyber-exec-workshop-nyc-dec)
+
+<a href="https://luma.com/tenex-cyber-exec-workshop-nyc-dec"><img src="https://images.lumacdn.com/uploads/dv/29073328-6cfd-4455-8c68-cd57dcafd7f2.jpg" width="560" alt="Claude for Security Leaders: Cyber Executive Workshop with Tenex | New York City"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.4 mi · AI
+- 👤 Sarah Henkel, Tenex Training · gratis, serve approvazione, 128 posti rimasti
+
+### 🟧 Martedì 15 dicembre
+
+#### 17:30 · [NYC AI Builder Nights: Pizza & Prompts](https://luma.com/lww8gmtp)
+
+<a href="https://luma.com/lww8gmtp"><img src="https://images.lumacdn.com/uploads/qy/fdf4e7ac-3377-438c-a1f8-5d4ca22a882c.png" width="560" alt="NYC AI Builder Nights: Pizza &amp; Prompts"></a>
+
+- 📍 Fabrik NYC, New York, NY · 0.7 mi · AI
+- 👤 Benjamin Aronov, Fabrik NYC, Vonage Developer · gratis, serve approvazione
+
+### 🟧 Mercoledì 10 febbraio
+
+#### 16:00 · [CISO NextGen: The CISO Who Thrives: What Changes in the AI Era](https://luma.com/j472aneu)
+
+<a href="https://luma.com/j472aneu"><img src="https://images.lumacdn.com/uploads/xw/439d011b-ed10-48f0-9d04-14dfc054806d.png" width="560" alt="CISO NextGen: The CISO Who Thrives: What Changes in the AI Era"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · AI
+- 👤 Moriah Hara · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 10 novembre 2026, 02:28 · 9 nuovi
 
 ### 🟧 Martedì 17 novembre
