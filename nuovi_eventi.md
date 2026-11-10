@@ -1,5 +1,84 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 10 novembre 2026, 02:28 · 9 nuovi
+
+### 🟧 Martedì 17 novembre
+
+#### 17:30 · [Durable Memory for AI Agents: Build Lab with MongoDB](https://luma.com/build-lab-mongoDB)
+
+<a href="https://luma.com/build-lab-mongoDB"><img src="https://images.lumacdn.com/uploads/4p/e118188e-e8da-4c61-8c49-6c01f5a68573.png" width="560" alt="Durable Memory for AI Agents: Build Lab with MongoDB"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.5 mi · AI
+- 👤 Mina Abdulla, Max Kuivenhoven, Samadnya Kalaskar · gratis, serve approvazione
+
+### 🟧 Mercoledì 18 novembre
+
+#### 17:30 · [CX Happy Hour with Plain](https://luma.com/plainNYCHH)
+
+<a href="https://luma.com/plainNYCHH"><img src="https://images.lumacdn.com/uploads/9z/af991f8f-c07a-42d1-872a-211242c94040.png" width="560" alt="CX Happy Hour with Plain"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · AI
+- 👤 Plain, Susana de Sousa · gratis, serve approvazione, 61 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:30 · [Clip Content #3: Lighting the Way](https://luma.com/7q5szn6l)
+
+<a href="https://luma.com/7q5szn6l"><img src="https://images.lumacdn.com/uploads/ja/e51aebe9-84c1-4eea-9c27-845e8f9af8d9.png" width="560" alt="Clip Content #3: Lighting the Way"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · TECH
+- 👤 Brian Hui, Collin Hadley, José Arias · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Venerdì 20 novembre
+
+#### 10:00 · [NYC Coffee Club | Early-Stage B2B Founders & Funders](https://luma.com/zkhoewi7)
+
+<a href="https://luma.com/zkhoewi7"><img src="https://images.lumacdn.com/uploads/zd/8f8d29cb-b9d4-4667-85d3-4038c456c939.png" width="560" alt="NYC Coffee Club | Early-Stage B2B Founders &amp; Funders"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · TECH
+- 👤 Carly Silberstein, Alexis Clarfield-Henry, Olivia O'Sullivan · gratis, serve approvazione, 95 posti rimasti
+
+#### 10:00 · [PMs, Unfiltered: where AI builders talk shop](https://luma.com/tvlh0v1o)
+
+<a href="https://luma.com/tvlh0v1o"><img src="https://images.lumacdn.com/uploads/yy/3c531b8d-c325-4541-b3da-1c1d2649e6ce.png" width="560" alt="PMs, Unfiltered: where AI builders talk shop"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 5.3 mi · AI
+- 👤 Aashi Jain, The Asian · gratis, serve approvazione
+
+#### 18:00 · [Avatar Hour: NYC](https://luma.com/imj37mac)
+
+<a href="https://luma.com/imj37mac"><img src="https://images.lumacdn.com/uploads/pf/dec96d88-91ab-49bb-a2e9-85f3d5dc9221.jpg" width="560" alt="Avatar Hour: NYC"></a>
+
+- 📍 Porchlight, New York, NY · 2.7 mi · AI
+- 👤 Events at Leap Trace Consulting LLC · gratis, serve approvazione, 46 posti rimasti
+
+### 🟧 Sabato 21 novembre
+
+#### 13:00 · [AI Kickback](https://luma.com/2j5epek2)
+
+<a href="https://luma.com/2j5epek2"><img src="https://images.lumacdn.com/uploads/by/12ba0a7a-e4bc-4008-829c-b81926e2b0d1.jpg" width="560" alt="AI Kickback"></a>
+
+- 📍 Moxy NYC Times Square, New York, NY · 2.9 mi · AI
+- 👤 Leonzo Vargas, Brian "Berg" Carson · gratis, 22 posti rimasti
+
+#### 15:00 · [E0 Labs x the residency - Founder Matchmaking Mixer](https://luma.com/xu3wabe6)
+
+<a href="https://luma.com/xu3wabe6"><img src="https://images.lumacdn.com/uploads/qj/1b5b841f-0bc7-42a6-81d9-c92160bb0b59.png" width="560" alt="E0 Labs x the residency - Founder Matchmaking Mixer"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.0 mi · TECH
+- 👤 Sophie Zhang, Erzso Abram · gratis, serve approvazione, 26 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 12:30 · [(CUNY City Tech x Notion) Build Your Student OS](https://luma.com/r68xmprb)
+
+<a href="https://luma.com/r68xmprb"><img src="https://images.lumacdn.com/uploads/8i/02a4171f-1929-462a-8359-a9f793edab8c.png" width="560" alt="(CUNY City Tech x Notion) Build Your Student OS"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 1.5 mi · TECH
+- 👤 Yuzhen Chen, Ousmane Diallo · gratis, 56 posti rimasti
+
+---
+
 ## 🟦 Controllo del 9 novembre 2026, 17:28 · 32 nuovi
 
 ### 🟧 Martedì 10 novembre
