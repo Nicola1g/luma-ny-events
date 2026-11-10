@@ -1,5 +1,113 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 10 novembre 2026, 18:28 · 12 nuovi
+
+### 🟧 Sabato 14 novembre
+
+#### 11:00 · [Where is AI in 2026 and Where is it Going?](https://luma.com/aisap-9en0)
+
+<a href="https://luma.com/aisap-9en0"><img src="https://images.lumacdn.com/gallery-images/kt/c5a63a6a-bcb5-4817-955c-533e197d4689.png" width="560" alt="Where is AI in 2026 and Where is it Going?"></a>
+
+- 📍 North Edison Public Library, Edison, NJ · 20.8 mi · AI
+- 👤 Saffron Rivett · gratis
+
+### 🟧 Domenica 15 novembre
+
+#### 12:00 · [build a mini DIY eurorack modular synthesizer system](https://luma.com/nmr6h245)
+
+<a href="https://luma.com/nmr6h245"><img src="https://images.lumacdn.com/uploads/p2/d51bf2f1-6bfc-401d-825f-56de8c205c93.png" width="560" alt="build a mini DIY eurorack modular synthesizer system"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.8 mi · TECH
+- 👤 jonah , Daniel Shinbaum, Synthresident · a pagamento
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [Baruch College FoundersFair](https://luma.com/4qynekfj)
+
+<a href="https://luma.com/4qynekfj"><img src="https://images.lumacdn.com/gallery-images/87/0b766ae1-14a6-4eae-925f-75e0515c671f.png" width="560" alt="Baruch College FoundersFair"></a>
+
+- 📍 Baruch College, New York, NY · 2.3 mi · TECH
+- 👤 Yazdaan Sarwar, Abraham Rajput · gratis, serve approvazione
+
+#### 18:00 · [NYU WinC Builder Sprint](https://luma.com/el4qd0t0)
+
+<a href="https://luma.com/el4qd0t0"><img src="https://images.lumacdn.com/uploads/a9/3c490035-c189-4a36-9d84-e784fd1588a5.png" width="560" alt="NYU WinC Builder Sprint"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · TECH
+- 👤 Candy Xie · gratis, serve approvazione, 43 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [NYC Healthcare Startup Meetup #2](https://luma.com/qgx5wvfn)
+
+<a href="https://luma.com/qgx5wvfn"><img src="https://images.lumacdn.com/uploads/gj/5044a6ab-5ae4-4528-8838-34af17bdc6ac.png" width="560" alt="NYC Healthcare Startup Meetup #2"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · TECH
+- 👤 David Ongchoco, Tylee Milan, Maitreyee Joshi · gratis, serve approvazione, 34 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Data at the Hudson by Qubika](https://luma.com/data-at-the-hudson)
+
+<a href="https://luma.com/data-at-the-hudson"><img src="https://images.lumacdn.com/uploads/ad/7c01a3d5-2f21-4247-9617-fe78f3e094e1.png" width="560" alt="Data at the Hudson by Qubika"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.6 mi · AI
+- 👤 Marcelo Cordini · gratis, serve approvazione, 46 posti rimasti
+
+### 🟧 Domenica 22 novembre
+
+#### 12:00 · [build a mini DIY eurorack modular synthesizer system](https://luma.com/icd5f6ca)
+
+<a href="https://luma.com/icd5f6ca"><img src="https://images.lumacdn.com/uploads/p2/d51bf2f1-6bfc-401d-825f-56de8c205c93.png" width="560" alt="build a mini DIY eurorack modular synthesizer system"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.8 mi · TECH
+- 👤 jonah , Daniel Shinbaum, Synthresident · a pagamento, serve approvazione
+
+### 🟧 Martedì 8 dicembre
+
+#### 17:30 · [From Pilot to Patient: Deploying AI Agents in Healthcare](https://luma.com/5v1cdywh)
+
+<a href="https://luma.com/5v1cdywh"><img src="https://images.lumacdn.com/uploads/p3/ab6dcf15-6677-492d-9744-244849d5c062.png" width="560" alt="From Pilot to Patient: Deploying AI Agents in Healthcare"></a>
+
+- 📍 Civic Hall, New York, NY · 1.7 mi · AI
+- 👤 Christopher Martinez, Arun Prasad, Civic Hall · gratis, serve approvazione
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 08:30 · [Fintech Coffee NYC](https://luma.com/rwew51iq)
+
+<a href="https://luma.com/rwew51iq"><img src="https://images.lumacdn.com/uploads/dn/afd1a5d6-c9eb-4c37-b9e4-f77e87602b84.png" width="560" alt="Fintech Coffee NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · TECH
+- 👤 FNN · gratis, serve approvazione
+
+#### 18:00 · [Junto Founder Dinner (Hosted by Andrew & Friends)](https://luma.com/juntodinnerdec9)
+
+<a href="https://luma.com/juntodinnerdec9"><img src="https://images.lumacdn.com/uploads/un/9f78a5e6-d45e-4d32-b41a-c827dc061feb.png" width="560" alt="Junto Founder Dinner (Hosted by Andrew &amp; Friends)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 Andrew Yeung · gratis, serve approvazione, 16 posti rimasti
+
+### 🟧 Domenica 13 dicembre
+
+#### 12:00 · [build a mini DIY eurorack modular synthesizer system](https://luma.com/5knfe5kb)
+
+<a href="https://luma.com/5knfe5kb"><img src="https://images.lumacdn.com/uploads/p2/d51bf2f1-6bfc-401d-825f-56de8c205c93.png" width="560" alt="build a mini DIY eurorack modular synthesizer system"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.7 mi · TECH
+- 👤 jonah , Daniel Shinbaum, Synthresident · a pagamento, serve approvazione
+
+### 🟧 Giovedì 17 dicembre
+
+#### 19:00 · [NY Hardware Meetup Holiday Party](https://luma.com/6fwvkuej)
+
+<a href="https://luma.com/6fwvkuej"><img src="https://images.lumacdn.com/uploads/qb/8da6096f-1dc2-4eca-91f8-b5903f4d11c8.png" width="560" alt="NY Hardware Meetup Holiday Party"></a>
+
+- 📍 Newlab, Brooklyn, NY · 1.9 mi · TECH
+- 👤 Paul Vizzio, Mercer Borris, Anthony Dzaba · gratis
+
+---
+
 ## 🟦 Controllo del 10 novembre 2026, 12:07 · 9 nuovi
 
 ### 🟧 Martedì 10 novembre
