@@ -1,5 +1,72 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 11 novembre 2026, 12:14 · 7 nuovi
+
+### 🟧 Giovedì 12 novembre
+
+#### 17:30 · [Sales Off the Record- Panel, Networking, + Sales Tournament](https://luma.com/uj6iemul)
+
+<a href="https://luma.com/uj6iemul"><img src="https://images.lumacdn.com/uploads/pl/cc3e8ffb-a7fc-4c63-97eb-0382b8297b3c.png" width="560" alt="Sales Off the Record- Panel, Networking, + Sales Tournament"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · AI
+- 👤 Carme S.M., Preet Raj · gratis, serve approvazione, esaurito
+
+### 🟧 Martedì 17 novembre
+
+#### 19:00 · [Agentic Ads — NYC Founders Dinner](https://luma.com/qo0d4is7)
+
+<a href="https://luma.com/qo0d4is7"><img src="https://images.lumacdn.com/uploads/py/d69e7c0d-8b45-4d11-acfc-41dfe40bdd23.png" width="560" alt="Agentic Ads — NYC Founders Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.7 mi · AI
+- 👤 Zorayr Khalapyan · gratis, serve approvazione, 4 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 16:00 · [Product Building & Management](https://luma.com/hi5ghz49)
+
+<a href="https://luma.com/hi5ghz49"><img src="https://images.lumacdn.com/uploads/nd/36d39275-a519-4e64-8421-3c3b21c4019f.png" width="560" alt="Product Building &amp; Management"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · TECH
+- 👤 Marcelo Noriega · gratis, 32 posti rimasti
+
+### 🟧 Venerdì 20 novembre
+
+#### 17:00 · [Tech Happy Hour by Startup Grind](https://luma.com/3l3kpbpd)
+
+<a href="https://luma.com/3l3kpbpd"><img src="https://images.lumacdn.com/uploads/0a/d110be30-0efa-4680-9b6d-db2c8f2d308d.png" width="560" alt="Tech Happy Hour by Startup Grind"></a>
+
+- 📍 Time Out Market Union Square, New York, New York · 1.7 mi · TECH
+- 👤 Joshua Ness · gratis
+
+### 🟧 Martedì 1 dicembre
+
+#### 19:00 · [Agentic Trading — NYC Founders Dinner](https://luma.com/srzd8yjt)
+
+<a href="https://luma.com/srzd8yjt"><img src="https://images.lumacdn.com/uploads/a6/42d84538-74fe-4b34-ae6f-0c64c5de5c28.png" width="560" alt="Agentic Trading — NYC Founders Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 Zorayr Khalapyan · gratis, serve approvazione, 5 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 12:00 · [Lunch & Learn: OpenRouter x Antler](https://luma.com/openro-0n8z)
+
+<a href="https://luma.com/openro-0n8z"><img src="https://images.lumacdn.com/uploads/mj/dfcc5f34-0d01-4f0b-bd32-8c86a023a241.png" width="560" alt="Lunch &amp; Learn: OpenRouter x Antler"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · AI
+- 👤 Dasha Shunina, OpenRouter, Kaila J. Lim · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 11:00 · [2026 MatchPlay Startup Summit](https://luma.com/pupw6opj)
+
+<a href="https://luma.com/pupw6opj"><img src="https://images.lumacdn.com/uploads/vy/58eae65b-58ae-4fb9-8dd0-ba3ff7e1dee4.jpg" width="560" alt="2026 MatchPlay Startup Summit"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.6 mi · TECH
+- 👤 Shawheen Attar, Mahesh Narayanan, Aakarsh Malhotra · gratis, serve approvazione, 65 posti rimasti
+
+---
+
 ## 🟦 Controllo del 11 novembre 2026, 01:39 · 8 nuovi
 
 ### 🟧 Mercoledì 11 novembre
