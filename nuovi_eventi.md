@@ -1,5 +1,81 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 11 novembre 2026, 01:39 · 8 nuovi
+
+### 🟧 Mercoledì 11 novembre
+
+#### 18:30 · [MHTS 2026 - OFFICIAL AFTERPARTY - PepperNYC](https://luma.com/8geyvwlo)
+
+<a href="https://luma.com/8geyvwlo"><img src="https://images.lumacdn.com/uploads/pc/ad83a541-39c6-40f5-a43f-531b9fd8c9ec.png" width="560" alt="MHTS 2026 - OFFICIAL AFTERPARTY - PepperNYC"></a>
+
+- 📍 La Caverna, New York, NY · 1.1 mi · TECH
+- 👤 Michael Spano, Abby Tse · gratis
+
+### 🟧 Venerdì 13 novembre
+
+#### 16:30 · [Women in CS at Modal](https://luma.com/modal-42gv)
+
+<a href="https://luma.com/modal-42gv"><img src="https://images.lumacdn.com/uploads/22/d6b311d7-67d2-40cf-ab89-1773e5c66692.png" width="560" alt="Women in CS at Modal"></a>
+
+- 📍 233 Spring St, New York, NY · 0.9 mi · TECH
+- 👤 Monishee at Modal, Modal Events · gratis, serve approvazione, 47 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 09:00 · [Founder & Investor Breakfast | Raisi × Reitler](https://luma.com/raisi-e6y9)
+
+<a href="https://luma.com/raisi-e6y9"><img src="https://images.lumacdn.com/gallery-images/x3/1e8ce6ab-9f6a-4a24-b70c-2a59604f9d3b.png" width="560" alt="Founder &amp; Investor Breakfast | Raisi × Reitler"></a>
+
+- 📍 Reitler Kailas & Rosenblatt, New York, NY · 3.7 mi · TECH
+- 👤 Robert Harary · gratis, serve approvazione, 33 posti rimasti
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [K-Tech Pioneers Showcase@NY](https://luma.com/qy26gg7k)
+
+<a href="https://luma.com/qy26gg7k"><img src="https://images.lumacdn.com/uploads/ld/1abb60f4-0349-4bd5-beab-9b46294e57c9.png" width="560" alt="K-Tech Pioneers Showcase@NY"></a>
+
+- 📍 Jay Suites Fifth Avenue - NYC Office Space & Meeting Room Rentals, New York, NY · 2.9 mi · TECH
+- 👤 LIKELION US, JangJosh · gratis, serve approvazione
+
+### 🟧 Venerdì 20 novembre
+
+#### 09:00 · [WTX Brunch & Build: Eat, Learn, Ship w/ AI Tools](https://luma.com/wtxbrunch1120)
+
+<a href="https://luma.com/wtxbrunch1120"><img src="https://images.lumacdn.com/uploads/hn/c321f992-e334-4ae1-8671-bb05a72288d8.png" width="560" alt="WTX Brunch &amp; Build: Eat, Learn, Ship w/ AI Tools"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.2 mi · AI
+- 👤 Peta-Gay Clarke, Bethany Crystal · gratis, serve approvazione, 126 posti rimasti
+
+### 🟧 Lunedì 30 novembre
+
+#### 12:00 · [Scan, Capture, Create: Reality Capture Demo Day](https://luma.com/6nyycnyk)
+
+<a href="https://luma.com/6nyycnyk"><img src="https://images.lumacdn.com/uploads/2d/b665b6a8-5d44-4e4a-924a-7d936b9942ae.jpg" width="560" alt="Scan, Capture, Create: Reality Capture Demo Day"></a>
+
+- 📍 AbelCine, Brooklyn, NY · 3.9 mi · TECH
+- 👤 AbelCine · gratis, 66 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 18:00 · [Your AI Agents, Organized with Notion](https://luma.com/aiafter5-notion)
+
+<a href="https://luma.com/aiafter5-notion"><img src="https://images.lumacdn.com/uploads/66/bc38c932-b230-45b7-b2c8-6533f7d63b6f.png" width="560" alt="Your AI Agents, Organized with Notion"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Mina Abdulla, Nancy Chen · gratis, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 17:00 · [Founder/VC Dinner at Oppenheimer & Co. Inc](https://luma.com/9k2m9rk2)
+
+<a href="https://luma.com/9k2m9rk2"><img src="https://images.lumacdn.com/uploads/b3/25864d24-baf0-45ae-ae4c-005f96372b74.png" width="560" alt="Founder/VC Dinner at Oppenheimer &amp; Co. Inc"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · TECH
+- 👤 Founders Bay, Mariane Bekker, Salen Nhean · a pagamento, serve approvazione
+
+---
+
 ## 🟦 Controllo del 10 novembre 2026, 18:28 · 12 nuovi
 
 ### 🟧 Sabato 14 novembre
