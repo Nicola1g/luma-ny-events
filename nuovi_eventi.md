@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 12 novembre 2026, 06:27 · 3 nuovi
+
+### 🟧 Giovedì 12 novembre
+
+#### 18:30 · [eChai New York Startup Mixer](https://luma.com/jcdby1f8)
+
+<a href="https://luma.com/jcdby1f8"><img src="https://images.lumacdn.com/uploads/pr/08fce5f9-8873-46a9-bdc7-4ecee8d39456.jpg" width="560" alt="eChai New York Startup Mixer"></a>
+
+- 📍 Mr. Purple, New York, NY · 1.1 mi · TECH
+- 👤 eChai Ventures, Aditya Mistry  · gratis
+
+### 🟧 Martedì 17 novembre
+
+#### 18:30 · [La French Tech New York - Afterwork](https://luma.com/z7gjmgyt)
+
+<a href="https://luma.com/z7gjmgyt"><img src="https://images.lumacdn.com/event-covers/68/f170f77d-93d7-42e3-ace6-fb92d335b8d5.jpg" width="560" alt="La French Tech New York - Afterwork"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 La French Tech New York · gratis, serve approvazione, 75 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 19:00 · [AI Agents & Security: Tapas Night Before the AI Summit](https://luma.com/vs9qpd0l)
+
+<a href="https://luma.com/vs9qpd0l"><img src="https://images.lumacdn.com/uploads/n8/d56280e0-fe5b-4545-8362-248e1596c3fb.png" width="560" alt="AI Agents &amp; Security: Tapas Night Before the AI Summit"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · AI
+- 👤 Florian Nitschmann · gratis, serve approvazione, 12 posti rimasti
+
+---
+
 ## 🟦 Controllo del 11 novembre 2026, 19:49 · 18 nuovi
 
 ### 🟧 Venerdì 13 novembre
