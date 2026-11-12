@@ -1,5 +1,161 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 11 novembre 2026, 19:49 · 18 nuovi
+
+### 🟧 Venerdì 13 novembre
+
+#### 18:00 · [Innodata Hackathon: Welcome Party & Happy Hour](https://luma.com/8drltj4e)
+
+<a href="https://luma.com/8drltj4e"><img src="https://images.lumacdn.com/uploads/cv/424f2c07-551f-4cd0-83a4-8ead47c3fc1e.jpg" width="560" alt="Innodata Hackathon: Welcome Party &amp; Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 Rishab Mohan, sandy kirk, Kolton Bittner · gratis, serve approvazione
+
+### 🟧 Sabato 14 novembre
+
+#### 15:00 · [AdventureX × LightHouse × RVC × Zenith Capital Boston Startup Social](https://luma.com/drh0kjbb)
+
+<a href="https://luma.com/drh0kjbb"><img src="https://images.lumacdn.com/uploads/2i/2408f9d8-5eed-494f-a2ad-fde45703f29e.jpg" width="560" alt="AdventureX × LightHouse × RVC × Zenith Capital Boston Startup Social"></a>
+
+- 📍 Hudson Yards, New York, NY · 2.8 mi · TECH
+- 👤 Rosetta Yu, Light House, Joyce Li · gratis, serve approvazione
+
+### 🟧 Martedì 17 novembre
+
+#### 10:00 · [Claude on Cacao: Clear Intention, Better AI](https://luma.com/4waow4k3)
+
+<a href="https://luma.com/4waow4k3"><img src="https://images.lumacdn.com/uploads/6i/2151609b-7b2c-45cd-bea1-c959035cc41f.png" width="560" alt="Claude on Cacao: Clear Intention, Better AI"></a>
+
+- 📍 Fabrik NYC, New York, NY · 0.7 mi · AI
+- 👤 SUGARHAUS, Fabrik NYC, Geoff Scott · a pagamento, serve approvazione, 27 posti rimasti
+
+#### 17:30 · [Take Flight With Reducto](https://luma.com/reductoai-fiw4)
+
+<a href="https://luma.com/reductoai-fiw4"><img src="https://images.lumacdn.com/uploads/so/a8c192d0-c0ee-4509-8a68-2ec5a2daa5fb.png" width="560" alt="Take Flight With Reducto"></a>
+
+- 📍 The Squadron NYC, New York, NY · 0.3 mi · TECH
+- 👤 Livia Han · gratis, serve approvazione, 21 posti rimasti
+
+#### 18:00 · [Tech Social Tuesdays](https://luma.com/kcvks9h3)
+
+<a href="https://luma.com/kcvks9h3"><img src="https://images.lumacdn.com/uploads/fr/353718ec-3461-445d-b36f-1296dc2b27f4.png" width="560" alt="Tech Social Tuesdays"></a>
+
+- 📍 326 W 37th St, New York, NY · 3.0 mi · TECH
+- 👤 Tech Social Mixer · gratis, 96 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 13:00 · [NYC Women in Tech Coworking Meetup](https://luma.com/6r2hacwb)
+
+<a href="https://luma.com/6r2hacwb"><img src="https://images.lumacdn.com/uploads/v9/6644efc4-e760-43c5-b609-811dafcd06a5.png" width="560" alt="NYC Women in Tech Coworking Meetup"></a>
+
+- 📍 Café-Flor / Bar 21, New York, NY · 2.2 mi · TECH
+- 👤 Datalily Team · gratis
+
+#### 13:30 · [You can just build things \[with hardware\]](https://luma.com/openai-ycjbt-hardware)
+
+<a href="https://luma.com/openai-ycjbt-hardware"><img src="https://images.lumacdn.com/uploads/jl/392bcb68-41aa-4f97-8cc2-0d9185d424a7.png" width="560" alt="You can just build things [with hardware]"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.0 mi · AI
+- 👤 organizzatore n/d · gratis, serve approvazione
+
+### 🟧 Venerdì 20 novembre
+
+#### 09:30 · [AI Compliance MasterClass](https://luma.com/nml86glg)
+
+<a href="https://luma.com/nml86glg"><img src="https://images.lumacdn.com/uploads/l6/f50d27f0-0fe8-4595-a950-60cc9fcc5cf0.png" width="560" alt="AI Compliance MasterClass"></a>
+
+- 📍 IE New York College (IENYC), New York, NY · 0.8 mi · AI
+- 👤 Getty · gratis, serve approvazione, 43 posti rimasti
+
+### 🟧 Sabato 21 novembre
+
+#### 10:00 · [All City AI Training Tour](https://luma.com/q8tpvjgc)
+
+<a href="https://luma.com/q8tpvjgc"><img src="https://images.lumacdn.com/uploads/1t/993c05e4-e4af-4d82-82ac-0b865c9eb7e2.png" width="560" alt="All City AI Training Tour"></a>
+
+- 📍 Bronx, NY (indirizzo visibile solo agli iscritti) · 9.3 mi · AI
+- 👤 Maria Ashby, Create Labs · a pagamento, serve approvazione
+
+### 🟧 Martedì 24 novembre
+
+#### 18:00 · [CHiP IN: MPR NYC's Fintech Poker Night](https://luma.com/8fc12g67)
+
+<a href="https://luma.com/8fc12g67"><img src="https://images.lumacdn.com/uploads/s3/95d5c2ae-abe6-45e6-9a2c-044c5af17b0c.jpg" width="560" alt="CHiP IN: MPR NYC&#x27;s Fintech Poker Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · TECH
+- 👤 Itay Efrati, Nico Lee, Brian Yurachek · gratis, serve approvazione, 55 posti rimasti
+
+### 🟧 Domenica 29 novembre
+
+#### 15:00 · [🏵️ Folk Computer November Open House](https://luma.com/l9smgdzl)
+
+<a href="https://luma.com/l9smgdzl"><img src="https://images.lumacdn.com/uploads/mm/b7c93c9c-7662-4cdb-8b90-28a33a0a122d.png" width="560" alt="🏵️ Folk Computer November Open House"></a>
+
+- 📍 Kings County, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · TECH
+- 👤 Andrés Cuervo, Brian, Omar R · a pagamento
+
+### 🟧 Martedì 1 dicembre
+
+#### 17:00 · [C10 Labs x monday.com: Building & Backing Climate Tech Startups and Hardware Startups](https://luma.com/9v7tvk16)
+
+<a href="https://luma.com/9v7tvk16"><img src="https://images.lumacdn.com/uploads/7n/b78ab1f9-189a-47d7-aff1-763360f3dd32.png" width="560" alt="C10 Labs x monday.com: Building &amp; Backing Climate Tech Startups and Hardware Startups"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · TECH
+- 👤 Anne Blum, C10 Labs, Javad Mushtaq · gratis, serve approvazione, 354 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 17:00 · [Sterling Trading Tech x Trillium Surveyor Festive Happy Hour](https://luma.com/92fosurd)
+
+<a href="https://luma.com/92fosurd"><img src="https://images.lumacdn.com/uploads/sa/f5acf13e-95c6-4a74-a075-1f87262b6b34.png" width="560" alt="Sterling Trading Tech x Trillium Surveyor Festive Happy Hour"></a>
+
+- 📍 Stout NYC, New York, NY · 3.0 mi · TECH
+- 👤 Sterling Trading Tech, Melissa Watras, Vanessa Cuervo · gratis, serve approvazione, 42 posti rimasti
+
+#### 17:00 · [The Great GPU and Tonic: Happy Hour for IT & Strategy Leaders](https://luma.com/the-p27c)
+
+<a href="https://luma.com/the-p27c"><img src="https://images.lumacdn.com/uploads/r2/58fc1a91-5f31-40ae-8e03-3e799954e4fd.png" width="560" alt="The Great GPU and Tonic: Happy Hour for IT &amp; Strategy Leaders"></a>
+
+- 📍 The Globe Bar, New York, NY · 2.1 mi · TECH
+- 👤 Drew Moffitt, Masha Cherep, Chris Hollmer · gratis, serve approvazione
+
+#### 19:00 · [The Year Is 2037. What Did We Get Right About AI?](https://luma.com/k8tzppn2)
+
+<a href="https://luma.com/k8tzppn2"><img src="https://images.lumacdn.com/uploads/fv/e91dd538-086a-4669-b8dc-a6d9d0fac786.png" width="560" alt="The Year Is 2037. What Did We Get Right About AI?"></a>
+
+- 📍 Balaboosta, New York, NY · 1.7 mi · AI
+- 👤 Dylan Burritt, Sophia Kalanovska, Charles Higgins · gratis, serve approvazione, 10 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:00 · [From Prototype to Production: Scaling Voice AI](https://luma.com/agora-ai-summit-nyc)
+
+<a href="https://luma.com/agora-ai-summit-nyc"><img src="https://images.lumacdn.com/uploads/jl/5d72bb49-1ce7-44ff-a4bb-f8dad9ca1c57.jpg" width="560" alt="From Prototype to Production: Scaling Voice AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Agora, Andrew Thompson, Hermes · gratis, serve approvazione
+
+### 🟧 Lunedì 14 dicembre
+
+#### 10:00 · [Micro Monday's Coworking: Micro Launch](https://luma.com/cxg66ds0)
+
+<a href="https://luma.com/cxg66ds0"><img src="https://images.lumacdn.com/uploads/6d/df53659d-86d5-424d-97c0-2cbd755799de.png" width="560" alt="Micro Monday&#x27;s Coworking: Micro Launch"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · AI
+- 👤 Jonathan K · gratis, serve approvazione
+
+### 🟧 Giovedì 17 dicembre
+
+#### 17:00 · [Powered By You: Lightning AI's Customer Appreciation Night & Avengers: Doomsday Early Screening](https://luma.com/6mkecix9)
+
+<a href="https://luma.com/6mkecix9"><img src="https://images.lumacdn.com/uploads/l8/46a99d40-c8dd-43dd-998e-7332aa29aa4a.gif" width="560" alt="Powered By You: Lightning AI&#x27;s Customer Appreciation Night &amp; Avengers: Doomsday Early Screening"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.3 mi · TECH
+- 👤 Lightning AI, Abbie Hamilton · gratis, 247 posti rimasti
+
+---
+
 ## 🟦 Controllo del 11 novembre 2026, 12:14 · 7 nuovi
 
 ### 🟧 Giovedì 12 novembre
