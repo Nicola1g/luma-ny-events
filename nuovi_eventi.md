@@ -1,5 +1,113 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 12 novembre 2026, 15:03 · 12 nuovi
+
+### 🟧 Venerdì 13 novembre
+
+#### 07:00 · [Ship 'n Run: a run club for founders & builders](https://luma.com/shipnrun1113)
+
+<a href="https://luma.com/shipnrun1113"><img src="https://images.lumacdn.com/uploads/c3/3a7c709a-f16d-4b13-802b-cb5c7e3370d3.png" width="560" alt="Ship &#x27;n Run: a run club for founders &amp; builders"></a>
+
+- 📍 Hoboken, NJ (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 MJ Durkin, Jackie Anzaroot · gratis, serve approvazione
+
+### 🟧 Sabato 14 novembre
+
+#### 14:00 · [AI Safety & Governance Social](https://luma.com/m6bnsobn)
+
+<a href="https://luma.com/m6bnsobn"><img src="https://images.lumacdn.com/uploads/8p/d564bda4-1409-481c-a756-0881196cf108.png" width="560" alt="AI Safety &amp; Governance Social"></a>
+
+- 📍 Harvard Club of New York City, New York, NY · 3.2 mi · AI
+- 👤 Jacob Gordon · gratis
+
+### 🟧 Lunedì 16 novembre
+
+#### 17:00 · [NYUPMC x Base44 x Peri Buildathon](https://luma.com/wxq540ue)
+
+<a href="https://luma.com/wxq540ue"><img src="https://images.lumacdn.com/uploads/oi/70fa1b95-84e4-4b44-b6a2-a7aed947a2b7.jpg" width="560" alt="NYUPMC x Base44 x Peri Buildathon"></a>
+
+- 📍 6 MetroTech Center, Brooklyn, NY · 1.6 mi · TECH
+- 👤 Aimee, Tansin Taj, Lochlain Healy · gratis, serve approvazione, 26 posti rimasti
+
+#### 18:00 · [Sandboxing in NYC](https://luma.com/merge-00i1)
+
+<a href="https://luma.com/merge-00i1"><img src="https://images.lumacdn.com/uploads/kh/c0df4c89-c046-410d-8514-402ab989c0a7.jpg" width="560" alt="Sandboxing in NYC"></a>
+
+- 📍 902 Broadway floor 19, New York, NY · 2.0 mi · AI
+- 👤 Merge, Modal Events, Monishee at Modal · gratis, serve approvazione, 186 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 09:00 · [BookaBooth Product Demo Meetup](https://luma.com/wq4i80l9)
+
+<a href="https://luma.com/wq4i80l9"><img src="https://images.lumacdn.com/uploads/za/735730e1-8286-4982-bc63-2e782ff3bb30.png" width="560" alt="BookaBooth Product Demo Meetup"></a>
+
+- 📍 The Bean, New York, NY · 1.2 mi · TECH
+- 👤 BookaBooth Inc. · gratis
+
+#### 20:00 · [The Talent Mixer: New York Edition](https://luma.com/8lbejuc4)
+
+<a href="https://luma.com/8lbejuc4"><img src="https://images.lumacdn.com/uploads/uh/f0a0d0b2-a14f-4098-bb66-38564a1524a0.png" width="560" alt="The Talent Mixer: New York Edition"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.0 mi · AI
+- 👤 Ernesto Ng Chen, Priscilla Wang, Yunfei Zhao · gratis, serve approvazione
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:30 · [Peri: FDE Night](https://luma.com/z7uj8rje)
+
+<a href="https://luma.com/z7uj8rje"><img src="https://images.lumacdn.com/uploads/wf/3303ab51-d21b-4602-a8bb-4a978f480b26.png" width="560" alt="Peri: FDE Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · AI
+- 👤 Ishaan Tuli, Faith Carty · gratis, serve approvazione, 96 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [How to pitch really damn well](https://luma.com/hx8jwzs3)
+
+<a href="https://luma.com/hx8jwzs3"><img src="https://images.lumacdn.com/gallery-images/rj/4a5b7e3b-54c4-400c-aa2e-06ff613aa6ed.png" width="560" alt="How to pitch really damn well"></a>
+
+- 📍 Industrious, New York, NY · 3.1 mi · TECH
+- 👤 Aaron Harris · gratis, serve approvazione
+
+### 🟧 Lunedì 30 novembre
+
+#### 09:00 · [Higgsfield Holidays](https://luma.com/0onnvc1d)
+
+<a href="https://luma.com/0onnvc1d"><img src="https://images.lumacdn.com/uploads/px/c62f552f-6493-4e05-a667-7ee41c45da1d.png" width="560" alt="Higgsfield Holidays"></a>
+
+- 📍 45 Grand St, New York, NY · 0.7 mi · AI
+- 👤 Mariam Asmar · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 15:00 · [Consumer tech day: pitch show & growth talk](https://luma.com/evtazskf)
+
+<a href="https://luma.com/evtazskf"><img src="https://images.lumacdn.com/uploads/le/be2cc230-4ac2-4db9-b58c-4042b16afede.png" width="560" alt="Consumer tech day: pitch show &amp; growth talk"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.3 mi · AI
+- 👤 TRMNL4, Tania Ladanova, Flyer One Ventures · gratis, serve approvazione, 244 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:00 · [Marketing Engineer Meetup NYC (Holiday Edition)](https://luma.com/rt58bcqc)
+
+<a href="https://luma.com/rt58bcqc"><img src="https://images.lumacdn.com/uploads/rp/c8c54a8c-4e18-4651-bda0-3d14295e22c1.png" width="560" alt="Marketing Engineer Meetup NYC (Holiday Edition)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · AI
+- 👤 Scott Strand, Nick Lafferty · gratis, serve approvazione, 137 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 17:45 · [State Capacity Demo Night](https://luma.com/d018188p)
+
+<a href="https://luma.com/d018188p"><img src="https://images.lumacdn.com/uploads/bz/9dabce3d-b9f5-4aa6-946e-66ef98c73025.png" width="560" alt="State Capacity Demo Night"></a>
+
+- 📍 CUNY Graduate Center, New York, NY · 2.7 mi · AI
+- 👤 Sourabh Chakraborty, Henry Grunzweig, Tal Roded · gratis, serve approvazione, 75 posti rimasti
+
+---
+
 ## 🟦 Controllo del 12 novembre 2026, 06:27 · 3 nuovi
 
 ### 🟧 Giovedì 12 novembre
