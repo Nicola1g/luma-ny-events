@@ -1,5 +1,86 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 13 novembre 2026, 14:49 · 9 nuovi
+
+### 🟧 Lunedì 16 novembre
+
+#### 19:00 · [MuSE::Source separation and embedding inversion](https://luma.com/nokffkop)
+
+<a href="https://luma.com/nokffkop"><img src="https://images.lumacdn.com/uploads/m9/e0b5fc13-b333-4947-b849-f5464ab604ca.webp" width="560" alt="MuSE::Source separation and embedding inversion"></a>
+
+- 📍 35 W 4th St, New York, NY · 1.3 mi · AI
+- 👤 Kristyn Cho · gratis
+
+### 🟧 Martedì 17 novembre
+
+#### 15:00 · [Plug and Play Batch 2 Expo](https://luma.com/2rwq4gcw)
+
+<a href="https://luma.com/2rwq4gcw"><img src="https://images.lumacdn.com/uploads/61/c6ef1630-4056-4fc5-82e6-299b73713740.png" width="560" alt="Plug and Play Batch 2 Expo"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.7 mi · AI
+- 👤 Alison Arnold, Jeffrey Kim, david kim · gratis, serve approvazione
+
+#### 18:30 · [Tech Table Talk: Career, Family & Life on Your Terms](https://luma.com/leuiekji)
+
+<a href="https://luma.com/leuiekji"><img src="https://images.lumacdn.com/uploads/da/a3f05ac3-2f98-4080-8392-1a2fb59579dc.png" width="560" alt="Tech Table Talk: Career, Family &amp; Life on Your Terms"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · TECH
+- 👤 Baddies in Tech · gratis, serve approvazione, esaurito
+
+#### 19:00 · [Notion 101 Workshop](https://luma.com/xnhr21sw)
+
+<a href="https://luma.com/xnhr21sw"><img src="https://images.lumacdn.com/gallery-images/xy/13fae58d-87bd-455a-8c6d-c1ba52df7767" width="560" alt="Notion 101 Workshop"></a>
+
+- 📍 Stevens Institute of Technology, Hoboken, NJ · 2.4 mi · TECH
+- 👤 Lauren Cullari · gratis
+
+### 🟧 Venerdì 20 novembre
+
+#### 10:00 · [Brand: The Last Moat](https://luma.com/uvykd4wf)
+
+<a href="https://luma.com/uvykd4wf"><img src="https://images.lumacdn.com/event-covers/ws/1b2a5e23-0cc5-4623-8b53-f7997ba02d55" width="560" alt="Brand: The Last Moat"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 Asaf Wolff, Sara Amado, Idan Gol · a pagamento, serve approvazione, 34 posti rimasti
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:00 · [Not Taught in School Ep.1: Art of Angel Investing with Fabrice Grinda](https://luma.com/f7wmzajz)
+
+<a href="https://luma.com/f7wmzajz"><img src="https://images.lumacdn.com/uploads/oz/ad07f239-8cbd-43ae-8337-3439ebc8b208.png" width="560" alt="Not Taught in School Ep.1: Art of Angel Investing with Fabrice Grinda"></a>
+
+- 📍 210 E Houston St, New York, NY · 1.2 mi · TECH
+- 👤 Claire barthelemy · gratis, serve approvazione
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 17:30 · [Show Your Work: NYC finance leaders on AI](https://luma.com/dec2-happyhour)
+
+<a href="https://luma.com/dec2-happyhour"><img src="https://images.lumacdn.com/uploads/8e/cadd82db-dab2-43a9-ab69-30592978cbaf.png" width="560" alt="Show Your Work: NYC finance leaders on AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · AI
+- 👤 Irina Silva, Rutger van Engelenhoven, Maddie · gratis, serve approvazione, 92 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [NYC Data Leaders Dinner](https://luma.com/2azm63uu)
+
+<a href="https://luma.com/2azm63uu"><img src="https://images.lumacdn.com/uploads/rk/d26a3690-751e-4ad6-a7f5-3240a5f7fa5f.png" width="560" alt="NYC Data Leaders Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · TECH
+- 👤 Sunitha Mani, Alaina Lamberson, Ricky · gratis, serve approvazione
+
+### 🟧 Venerdì 4 dicembre
+
+#### 09:30 · [NYC Tech Ladies Meetup](https://luma.com/1wznejzc)
+
+<a href="https://luma.com/1wznejzc"><img src="https://images.lumacdn.com/uploads/br/6fd4f5d7-9183-48fb-9cab-965712ded8bc.jpg" width="560" alt="NYC Tech Ladies Meetup"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 1.1 mi · TECH
+- 👤 Tech Ladies · gratis, serve approvazione, 87 posti rimasti
+
+---
+
 ## 🟦 Controllo del 13 novembre 2026, 06:10 · 1 nuovi
 
 ### 🟧 Giovedì 19 novembre
