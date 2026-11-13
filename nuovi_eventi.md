@@ -1,5 +1,59 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 12 novembre 2026, 20:54 · 6 nuovi
+
+### 🟧 Martedì 17 novembre
+
+#### 19:00 · [MuSE x Juilliard::Building for Artists](https://luma.com/4yybcg2k)
+
+<a href="https://luma.com/4yybcg2k"><img src="https://images.lumacdn.com/uploads/1f/a3c50392-fd5d-45dd-b31a-ff08f3ee42e3.webp" width="560" alt="MuSE x Juilliard::Building for Artists"></a>
+
+- 📍 NYU 370 Jay Street, Brooklyn, NY · 1.7 mi · TECH
+- 👤 Kristyn Cho, Silas Wang, MuSE @ NYU · gratis, 69 posti rimasti
+
+#### 19:00 · [NYCFC Founders Dinner with Rho](https://luma.com/o1ao6hfl)
+
+<a href="https://luma.com/o1ao6hfl"><img src="https://images.lumacdn.com/uploads/1o/6176c18d-99b9-431a-9fa4-3853cba20c0a.png" width="560" alt="NYCFC Founders Dinner with Rho"></a>
+
+- 📍 SAINT RESTAURANT BAR & SPEAKEASY, New York, NY · 1.5 mi · TECH
+- 👤 Aakash Shah (NYC Founders Club), Pilar Pheffer, Drew Parten · gratis, serve approvazione, 3 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 17:00 · [ElevenCreative After Hours: New York](https://luma.com/nycafterhours)
+
+<a href="https://luma.com/nycafterhours"><img src="https://images.lumacdn.com/uploads/g5/627ada9d-fbdf-4677-a228-2f1136992a6b.png" width="560" alt="ElevenCreative After Hours: New York"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Eleven Creative · gratis, serve approvazione, 97 posti rimasti
+
+#### 18:00 · [GLG x AI Circle | Building and Deploying AI You Can Trust in High-Stakes Domains](https://luma.com/tml9zdk1)
+
+<a href="https://luma.com/tml9zdk1"><img src="https://images.lumacdn.com/uploads/pq/db2ea4fa-38a7-49ed-99cd-ab066b1aa904.png" width="560" alt="GLG x AI Circle | Building and Deploying AI You Can Trust in High-Stakes Domains"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · AI
+- 👤 Rebecca Wardell, Grady Gardner, Pat Bulger · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [GTM Show & Tell @ World Trade Center + $1k Prize](https://luma.com/gtm-show-and-tell)
+
+<a href="https://luma.com/gtm-show-and-tell"><img src="https://images.lumacdn.com/uploads/5k/d977206f-c596-4236-8735-68cd7bd7fca6.webp" width="560" alt="GTM Show &amp; Tell @ World Trade Center + $1k Prize"></a>
+
+- 📍 250 Greenwich St, New York, NY · 0.3 mi · TECH
+- 👤 Christian Haskins, Chirag Toprani, Lauren Thompson · gratis, serve approvazione, 65 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 08:30 · [AI Circle Friends - PowerWalk](https://luma.com/ubfh08pu)
+
+<a href="https://luma.com/ubfh08pu"><img src="https://images.lumacdn.com/uploads/av/5c246684-35c0-4e97-b058-a9dae049e41f.png" width="560" alt="AI Circle Friends - PowerWalk"></a>
+
+- 📍 Madison Square Park, New York, NY · 2.3 mi · AI
+- 👤 Alejandra Huaman · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 12 novembre 2026, 15:03 · 12 nuovi
 
 ### 🟧 Venerdì 13 novembre
