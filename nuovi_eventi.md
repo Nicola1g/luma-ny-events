@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 13 novembre 2026, 06:10 · 1 nuovi
+
+### 🟧 Giovedì 19 novembre
+
+#### 17:00 · [Revenue on the Rise in Room 207](https://luma.com/ivoai-r2n5)
+
+<a href="https://luma.com/ivoai-r2n5"><img src="https://images.lumacdn.com/uploads/09/3a97f330-becf-491b-98b9-62df5b402056.png" width="560" alt="Revenue on the Rise in Room 207"></a>
+
+- 📍 Room 207, New York, NY · 1.7 mi · AI
+- 👤 organizzatore n/d · gratis, serve approvazione, 22 posti rimasti
+
+---
+
 ## 🟦 Controllo del 12 novembre 2026, 20:54 · 6 nuovi
 
 ### 🟧 Martedì 17 novembre
