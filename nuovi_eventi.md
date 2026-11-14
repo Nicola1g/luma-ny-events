@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 14 novembre 2026, 13:14 · 3 nuovi
+
+### 🟧 Lunedì 16 novembre
+
+#### 17:00 · [Building & Scaling Agentic Commerce | XDC Tech](https://luma.com/rgs80x8s)
+
+<a href="https://luma.com/rgs80x8s"><img src="https://images.lumacdn.com/uploads/n1/c6434b2e-c056-435f-ace3-1e5d1c918c71.jpg" width="560" alt="Building &amp; Scaling Agentic Commerce | XDC Tech"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 XDC Tech, XDC Network · gratis, serve approvazione
+
+### 🟧 Martedì 24 novembre
+
+#### 10:00 · [Coffee & Code](https://luma.com/9655c31c)
+
+<a href="https://luma.com/9655c31c"><img src="https://images.lumacdn.com/uploads/wz/d22a533b-58ee-4b74-9604-e204caa569ab.png" width="560" alt="Coffee &amp; Code"></a>
+
+- 📍 Ace Hotel Brooklyn, Brooklyn, NY · 2.1 mi · TECH
+- 👤 Twilio · gratis
+
+### 🟧 Giovedì 10 dicembre
+
+#### 18:00 · [New York Holiday Giving Soirée](https://luma.com/8k1a5gwn)
+
+<a href="https://luma.com/8k1a5gwn"><img src="https://images.lumacdn.com/uploads/37/6d4714a8-bc4d-477c-9a47-71153b89bad9.png" width="560" alt="New York Holiday Giving Soirée"></a>
+
+- 📍 Fluent, Inc., New York, NY · 0.6 mi · TECH
+- 👤 RWIT, Tanvi, Beccah Rybalsky · a pagamento, 145 posti rimasti
+
+---
+
 ## 🟦 Controllo del 14 novembre 2026, 05:37 · 3 nuovi
 
 ### 🟧 Mercoledì 2 dicembre
