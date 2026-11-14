@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 14 novembre 2026, 17:34 · 2 nuovi
+
+### 🟧 Lunedì 16 novembre
+
+#### 18:30 · [How The Internet Changed Us: In The Swarm - Byung-Chul Han Reading Group](https://luma.com/4en6iope)
+
+<a href="https://luma.com/4en6iope"><img src="https://images.lumacdn.com/uploads/3o/0faac351-e884-4b48-9fed-4d41e206d5b8.png" width="560" alt="How The Internet Changed Us: In The Swarm - Byung-Chul Han Reading Group"></a>
+
+- 📍 29 Nassau Ave, Brooklyn, NY · 2.8 mi · TECH
+- 👤 Lauren Harrington, Ellis · gratis
+
+### 🟧 Sabato 21 novembre
+
+#### 19:00 · [An Evening with Acrylic](https://luma.com/j3tnlpyl)
+
+<a href="https://luma.com/j3tnlpyl"><img src="https://images.lumacdn.com/uploads/29/7f87f01a-ca93-40bb-80f3-cf4c166958f3.png" width="560" alt="An Evening with Acrylic"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Jonas W, Maggie Gao, Michelle Liu · gratis, serve approvazione, 80 posti rimasti
+
+---
+
 ## 🟦 Controllo del 14 novembre 2026, 13:14 · 3 nuovi
 
 ### 🟧 Lunedì 16 novembre
