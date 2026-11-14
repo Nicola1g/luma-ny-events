@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 14 novembre 2026, 05:37 · 3 nuovi
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 18:00 · [One Strategy, Three Answers: Test Planning for Hybrid AI Programs | 11th New York Meetup](https://luma.com/ttt-11th-newyork)
+
+<a href="https://luma.com/ttt-11th-newyork"><img src="https://images.lumacdn.com/uploads/u2/2ada046f-5c89-40bf-a9b5-69c205b465d4.png" width="560" alt="One Strategy, Three Answers: Test Planning for Hybrid AI Programs | 11th New York Meetup"></a>
+
+- 📍 307 W 38th St, New York, NY · 3.0 mi · AI
+- 👤 The Test Tribe · gratis, serve approvazione, 47 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 19:00 · [Greeking Out in NY by Endeavor, co-hosted with THI](https://luma.com/endeavor-bo94)
+
+<a href="https://luma.com/endeavor-bo94"><img src="https://images.lumacdn.com/uploads/ja/9864f68e-3d77-4c90-9f17-3e31b8fbca76.jpg" width="560" alt="Greeking Out in NY by Endeavor, co-hosted with THI"></a>
+
+- 📍 The Times Center, New York, NY · 3.1 mi · AI
+- 👤 Endeavor Greece, Panagiotis Karampinis, Anastasia Maroudia · gratis, serve approvazione
+
+### 🟧 Venerdì 4 dicembre
+
+#### 15:00 · [Health Frontier NYC Hackathon 🗽](https://luma.com/6bwgvqrc)
+
+<a href="https://luma.com/6bwgvqrc"><img src="https://images.lumacdn.com/uploads/gw/c0b157f6-53bd-4a26-b06d-138c945d718d.jpg" width="560" alt="Health Frontier NYC Hackathon 🗽"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Healthcare AI Guy Media, Raj, Tyler Olkowski · gratis, serve approvazione, 97 posti rimasti
+
+---
+
 ## 🟦 Controllo del 13 novembre 2026, 20:28 · 3 nuovi
 
 ### 🟧 Sabato 14 novembre
