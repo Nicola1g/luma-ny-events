@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 13 novembre 2026, 20:28 · 3 nuovi
+
+### 🟧 Sabato 14 novembre
+
+#### 13:00 · [Generative AI Masterclass](https://luma.com/generative-ai-masterclass-nyc-nov-14)
+
+<a href="https://luma.com/generative-ai-masterclass-nyc-nov-14"><img src="https://images.lumacdn.com/uploads/t7/a86c14dd-badf-437d-b72a-85a26edb7f64.png" width="560" alt="Generative AI Masterclass"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · AI
+- 👤 Arman MKH · a pagamento, 17 posti rimasti
+
+### 🟧 Martedì 17 novembre
+
+#### 13:00 · [Winning With AI w/ Matthew Schnepf of KW Legendary](https://luma.com/nb2uok21)
+
+<a href="https://luma.com/nb2uok21"><img src="https://images.lumacdn.com/uploads/9v/08387cf3-4023-4eba-b19d-4ee20e5913e9.png" width="560" alt="Winning With AI w/ Matthew Schnepf of KW Legendary"></a>
+
+- 📍 Keller Williams Realty Gold Coast, Manhasset, NY · 16.7 mi · AI
+- 👤 Keller Williams Gold Coast · gratis
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [Decagon Fall Happy Hour](https://luma.com/vshyqucl)
+
+<a href="https://luma.com/vshyqucl"><img src="https://images.lumacdn.com/uploads/mp/da485e20-4da8-41b3-be20-1c8275c0aeef.png" width="560" alt="Decagon Fall Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · AI
+- 👤 Asif Rahman, Spencer Taylor, Zach Dicker · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 13 novembre 2026, 14:49 · 9 nuovi
 
 ### 🟧 Lunedì 16 novembre
