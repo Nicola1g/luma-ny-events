@@ -1,5 +1,72 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 15 novembre 2026, 17:56 · 7 nuovi
+
+### 🟧 Lunedì 16 novembre
+
+#### 19:00 · [west side evening](https://luma.com/7k3194rv)
+
+<a href="https://luma.com/7k3194rv"><img src="https://images.lumacdn.com/uploads/ol/cf1396d0-bd13-43f4-aa06-da9de8be4845.png" width="560" alt="west side evening"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · TECH
+- 👤 Ryan Cheah, Dana Zhang, Sabrina Wu · gratis, serve approvazione
+
+### 🟧 Martedì 17 novembre
+
+#### 20:00 · [pickleball but make it a party](https://luma.com/irtmikdo)
+
+<a href="https://luma.com/irtmikdo"><img src="https://images.lumacdn.com/uploads/z4/f4475fdf-630b-47dc-929e-51dd6c63bb3a.png" width="560" alt="pickleball but make it a party"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.3 mi · TECH
+- 👤 Ryan Cheah, Dana Zhang, Sabrina Wu · gratis, serve approvazione
+
+### 🟧 Giovedì 19 novembre
+
+#### 08:30 · [nextNYC VC/Founder Coffee Meetups](https://luma.com/coffee-meetups-november-2026)
+
+<a href="https://luma.com/coffee-meetups-november-2026"><img src="https://images.lumacdn.com/event-covers/z4/893f9238-91c0-40d8-ba7c-7aadeef5b5b7.png" width="560" alt="nextNYC VC/Founder Coffee Meetups"></a>
+
+- 📍 New York, New York, NY · 0.0 mi · TECH
+- 👤 nextNYC · gratis, serve approvazione
+
+### 🟧 Sabato 21 novembre
+
+#### 19:30 · [21st](https://luma.com/h4rjxhlv)
+
+<a href="https://luma.com/h4rjxhlv"><img src="https://images.lumacdn.com/uploads/4d/a20b4062-a54e-4b91-b266-945fadfb3d92.png" width="560" alt="21st"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · TECH
+- 👤 Ryan Cheah, Dana Zhang, Sabrina Wu · gratis, serve approvazione
+
+### 🟧 Lunedì 23 novembre
+
+#### 16:00 · [Beyond Vibe Coding: Become a Product Builder](https://luma.com/z4vk1p9r)
+
+<a href="https://luma.com/z4vk1p9r"><img src="https://images.lumacdn.com/uploads/iw/2b7a92a6-e6e3-42e5-bc3a-161081be0e5e.png" width="560" alt="Beyond Vibe Coding: Become a Product Builder"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · AI
+- 👤 Jeff Buzulencia, Fabrik NYC · a pagamento, 17 posti rimasti
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:30 · [Fuse 59 NYC - WTF Just Happened in 2026?](https://luma.com/m2af9f1l)
+
+<a href="https://luma.com/m2af9f1l"><img src="https://images.lumacdn.com/uploads/xh/59776057-7f9d-41cc-b297-c7ee5f36c159.jpg" width="560" alt="Fuse 59 NYC - WTF Just Happened in 2026?"></a>
+
+- 📍 Arlo SoHo, New York, NY · 0.8 mi · AI
+- 👤 Joel Pilger · a pagamento
+
+### 🟧 Mercoledì 3 febbraio
+
+#### 18:00 · [Startup Pitch & Networking in NYC Manhattan](https://luma.com/sydyhmus)
+
+<a href="https://luma.com/sydyhmus"><img src="https://images.lumacdn.com/api-uploads/cf/6f06635f-9b6b-4784-87f2-49de5c85e111" width="560" alt="Startup Pitch &amp; Networking in NYC Manhattan"></a>
+
+- 📍 Whiskey Cellar NYC, New York, NY · 1.4 mi · TECH
+- 👤 Startup Valley · gratis, serve approvazione, 116 posti rimasti
+
+---
+
 ## 🟦 Controllo del 15 novembre 2026, 11:26 · 6 nuovi
 
 ### 🟧 Mercoledì 18 novembre
