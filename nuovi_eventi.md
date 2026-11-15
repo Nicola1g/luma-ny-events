@@ -1,5 +1,61 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 15 novembre 2026, 11:26 · 6 nuovi
+
+### 🟧 Mercoledì 18 novembre
+
+#### 08:30 · [NYC 1 Million Cups](https://luma.com/dzl7kalk)
+
+<a href="https://luma.com/dzl7kalk"><img src="https://images.lumacdn.com/event-covers/8y/b063e149-9e26-4629-9f9d-a14b66cecc5c.png" width="560" alt="NYC 1 Million Cups"></a>
+
+- 📍 Edge Studio Voice Over, New York, New York · 3.3 mi · TECH
+- 👤 Tech Incubator at Queens College · gratis
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [IRL Dating & Friends Mixer: Dabba Dash Game Night (Free!)](https://luma.com/qnkwphir)
+
+<a href="https://luma.com/qnkwphir"><img src="https://images.lumacdn.com/uploads/ym/eef2b4a2-f5bd-4447-82be-0559163cda08.png" width="560" alt="IRL Dating &amp; Friends Mixer: Dabba Dash Game Night (Free!)"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 5.4 mi · TECH
+- 👤 Viha Gupta, The Asian · gratis, serve approvazione, 13 posti rimasti
+
+#### 18:00 · [Scented Evening](https://luma.com/tfvw5m04)
+
+<a href="https://luma.com/tfvw5m04"><img src="https://images.lumacdn.com/uploads/vp/f8589bbd-a02f-4ea5-a00a-afc79f3d223f.png" width="560" alt="Scented Evening"></a>
+
+- 📍 FUGUE GALLERY, New York, NY · 0.6 mi · AI
+- 👤 Fugue Gallery, Andreas Keller · gratis
+
+### 🟧 Venerdì 27 novembre
+
+#### 09:30 · [Coworking Day Black Friday Edition](https://luma.com/yajpqh8q)
+
+<a href="https://luma.com/yajpqh8q"><img src="https://images.lumacdn.com/uploads/9b/893eeb02-5992-4b58-b857-975f3629a05b.png" width="560" alt="Coworking Day Black Friday Edition"></a>
+
+- 📍 Transatlantic Innovation Hub powered by ATLAS, New York, NY · 2.9 mi · TECH
+- 👤 Transatlantic Innovation Hub NY, Amina Instinct · gratis
+
+### 🟧 Martedì 1 dicembre
+
+#### 20:00 · [Citizen AI - AI Cafe](https://luma.com/zeoo9oib)
+
+<a href="https://luma.com/zeoo9oib"><img src="https://images.lumacdn.com/uploads/my/f740a8b0-8b0f-4121-8a63-70d627ee75e4.png" width="560" alt="Citizen AI - AI Cafe"></a>
+
+- 📍 Qahwah House - Broadway, New York, NY · 6.7 mi · AI
+- 👤 Cristian Capotescu · gratis
+
+### 🟧 Martedì 15 dicembre
+
+#### 18:00 · [NYC CIO Dinner at Patroon](https://luma.com/coz5wcu1)
+
+<a href="https://luma.com/coz5wcu1"><img src="https://images.lumacdn.com/uploads/qo/61dcb9e4-3874-4a98-bcdb-86271c6b9932.webp" width="560" alt="NYC CIO Dinner at Patroon"></a>
+
+- 📍 Aretsky's Patroon, New York, NY · 3.3 mi · AI
+- 👤 Bill Pursell · gratis, 10 posti rimasti
+
+---
+
 ## 🟦 Controllo del 15 novembre 2026, 01:44 · 3 nuovi
 
 ### 🟧 Domenica 15 novembre
