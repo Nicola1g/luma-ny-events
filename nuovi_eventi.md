@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 15 novembre 2026, 01:44 · 3 nuovi
+
+### 🟧 Domenica 15 novembre
+
+#### 15:00 · [AI Careers & Smart Home Innovation](https://luma.com/sgffayem)
+
+<a href="https://luma.com/sgffayem"><img src="https://images.lumacdn.com/uploads/t0/57e99862-f617-4f36-b07f-02bcc4d9a7c7.jpg" width="560" alt="AI Careers &amp; Smart Home Innovation"></a>
+
+- 📍 138 E 50th St 2nd floor, New York, NY · 3.5 mi · AI
+- 👤 Azure Partners, Rosetta Yu, Ran Lyu · gratis, serve approvazione
+
+### 🟧 Martedì 17 novembre
+
+#### 18:00 · [NYC AI Safety Primer: Hugging Face and Existential Risk.](https://luma.com/8f8ac3yk)
+
+<a href="https://luma.com/8f8ac3yk"><img src="https://images.lumacdn.com/uploads/f1/951c8cf1-24b7-42f5-aa03-91b22c99c044.png" width="560" alt="NYC AI Safety Primer: Hugging Face and Existential Risk."></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Sam Donahue, Kevin Yang, Collider · gratis, 22 posti rimasti
+
+### 🟧 Mercoledì 25 novembre
+
+#### 19:00 · [Open House at Fat Cat Fab Lab](https://luma.com/sgypmifg)
+
+<a href="https://luma.com/sgypmifg"><img src="https://images.lumacdn.com/uploads/lb/615767e9-1aa9-43ff-ace1-1557fc6a2e36.gif" width="560" alt="Open House at Fat Cat Fab Lab"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Fat Cat Fab Lab · gratis
+
+---
+
 ## 🟦 Controllo del 14 novembre 2026, 17:34 · 2 nuovi
 
 ### 🟧 Lunedì 16 novembre
