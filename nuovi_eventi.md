@@ -1,5 +1,50 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 16 novembre 2026, 01:43 · 5 nuovi
+
+### 🟧 Giovedì 19 novembre
+
+#### 10:00 · [The Warehouse: Thanksgiving Edition](https://luma.com/3dople7b)
+
+<a href="https://luma.com/3dople7b"><img src="https://images.lumacdn.com/uploads/ht/11a307e8-3893-40b3-85b1-03dd66483126.png" width="560" alt="The Warehouse: Thanksgiving Edition"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Celia Davis, Somya Gupta, Dominic Smith · a pagamento, serve approvazione
+
+#### 17:30 · [\[NYC\] Enterprise AI Meetup with CircleCI, Faros and groundcover](https://luma.com/ls7mzxww)
+
+<a href="https://luma.com/ls7mzxww"><img src="https://images.lumacdn.com/uploads/5s/4d17b8cc-c5c5-49ea-b628-41495bd85a70.png" width="560" alt="[NYC] Enterprise AI Meetup with CircleCI, Faros and groundcover"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · AI
+- 👤 AICamp admin · gratis, serve approvazione
+
+### 🟧 Sabato 21 novembre
+
+#### 09:00 · [NYC | Claude Impact Lab - Digital Health](https://luma.com/claude-gz81)
+
+<a href="https://luma.com/claude-gz81"><img src="https://images.lumacdn.com/uploads/dn/180ac357-8b37-4050-9444-7ac826138fe3.png" width="560" alt="NYC | Claude Impact Lab - Digital Health"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · AI
+- 👤 Prasanna Gopalakrishnan, Abhay Garg, Sharon Rao · gratis, serve approvazione, esaurito
+
+#### 10:00 · [Support the Lower East Side Cultural Center Proposal: A Hackathon For Perserving Cultural Heritage](https://luma.com/fhv0vg95)
+
+<a href="https://luma.com/fhv0vg95"><img src="https://images.lumacdn.com/gallery-images/x1/11a76033-3f05-479f-97e3-7a140bf272ff" width="560" alt="Support the Lower East Side Cultural Center Proposal: A Hackathon For Perserving Cultural Heritage"></a>
+
+- 📍 Quimby's Bookstore NYC, Brooklyn, NY · 2.9 mi · TECH
+- 👤 DSSG NYC | Data Diplomats for Nonprofits · a pagamento
+
+### 🟧 Domenica 22 novembre
+
+#### 17:30 · [C2FM Sunday Family Dinner](https://luma.com/c2fm-e9fp)
+
+<a href="https://luma.com/c2fm-e9fp"><img src="https://images.lumacdn.com/uploads/v5/e4f2e41d-b172-49ef-a459-1f0528fbfa6b.png" width="560" alt="C2FM Sunday Family Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.5 mi · TECH
+- 👤 Sammie Hasen · a pagamento, serve approvazione, 26 posti rimasti
+
+---
+
 ## 🟦 Controllo del 15 novembre 2026, 17:56 · 7 nuovi
 
 ### 🟧 Lunedì 16 novembre
