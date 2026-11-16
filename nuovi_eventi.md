@@ -1,5 +1,145 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 16 novembre 2026, 14:41 · 16 nuovi
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:30 · [Founders Club NY: Poker Night](https://luma.com/founders-umhl)
+
+<a href="https://luma.com/founders-umhl"><img src="https://images.lumacdn.com/uploads/g2/421596ac-0cc5-4ea6-80e2-47bc4ca0d996.png" width="560" alt="Founders Club NY: Poker Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · TECH
+- 👤 Nick Freund, Sanjay Goel, Anna Kaplan · a pagamento, serve approvazione, esaurito
+
+#### 19:00 · [NYC CISO Dinner | TGVG Capital × Horai Security](https://luma.com/8njzxn3n)
+
+<a href="https://luma.com/8njzxn3n"><img src="https://images.lumacdn.com/uploads/yj/19002efa-2b85-432f-bd2d-9bf68a6cf02b.png" width="560" alt="NYC CISO Dinner | TGVG Capital × Horai Security"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · TECH
+- 👤 Ephraim Yarmak · gratis, serve approvazione
+
+#### 19:30 · [Who Is Your Child Really Playing With?](https://luma.com/3dytcw3c)
+
+<a href="https://luma.com/3dytcw3c"><img src="https://images.lumacdn.com/event-covers/2d/858d42a2-78c5-483e-ba83-2c5bd1164c6d.jpg" width="560" alt="Who Is Your Child Really Playing With?"></a>
+
+- 📍 Hoboken, NJ (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 Asaf Wolff, Aviad Sporer · a pagamento, serve approvazione, 35 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Tech Startup Mixer](https://luma.com/tze5kjq7)
+
+<a href="https://luma.com/tze5kjq7"><img src="https://images.lumacdn.com/uploads/38/4159c278-75d0-4a9a-90b8-29f3f5eda1bd.jpg" width="560" alt="Tech Startup Mixer"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 unofficials.club, Marcelo Casiraghi, Braulio Martinez · gratis, serve approvazione
+
+### 🟧 Venerdì 20 novembre
+
+#### 10:00 · [Open Lab Fridays at Viam](https://luma.com/cyc06i2m)
+
+<a href="https://luma.com/cyc06i2m"><img src="https://images.lumacdn.com/uploads/vp/4302fba8-52d5-465d-8ed1-803d5e0e101a.png" width="560" alt="Open Lab Fridays at Viam"></a>
+
+- 📍 Viam, New York, NY · 4.3 mi · TECH
+- 👤 Camila Lamoratta, Alyssa Demirjian, Shannon Bradshaw · gratis, serve approvazione
+
+### 🟧 Domenica 22 novembre
+
+#### 11:30 · [JFounders Lunch](https://luma.com/74d30raj)
+
+<a href="https://luma.com/74d30raj"><img src="https://images.lumacdn.com/uploads/r6/22816933-db3b-4665-959f-5c669babe328.jpg" width="560" alt="JFounders Lunch"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.4 mi · TECH
+- 👤 nicolino berlingeri, Rabbi Avi Winner · a pagamento, serve approvazione, 20 posti rimasti
+
+### 🟧 Lunedì 23 novembre
+
+#### 18:30 · [Raisi × Finix | Private Dinner](https://luma.com/raisi-9tog)
+
+<a href="https://luma.com/raisi-9tog"><img src="https://images.lumacdn.com/uploads/x2/2a472a83-6ac5-4ea6-aaad-ef500652b2e3.png" width="560" alt="Raisi × Finix | Private Dinner"></a>
+
+- 📍 Catch, New York, NY · 1.9 mi · TECH
+- 👤 Dan Krieger, Robert Harary · gratis, serve approvazione, 36 posti rimasti
+
+#### 19:00 · [Godot NYC Meetup](https://luma.com/vowbwgif)
+
+<a href="https://luma.com/vowbwgif"><img src="https://images.lumacdn.com/uploads/8t/0a99a6aa-1e6d-4d09-9acb-30088c78f0d9.png" width="560" alt="Godot NYC Meetup"></a>
+
+- 📍 536 Myrtle Ave, Brooklyn, NY · 2.6 mi · TECH
+- 👤 Reid Hannaford, Nicholas O'Brien · gratis
+
+### 🟧 Martedì 24 novembre
+
+#### 17:30 · [NYC B2B x Micro: Founder Friendsgiving](https://luma.com/20022xzk)
+
+<a href="https://luma.com/20022xzk"><img src="https://images.lumacdn.com/uploads/zi/7fbdd4fa-04ff-4e26-b82e-86c704c021e2.png" width="560" alt="NYC B2B x Micro: Founder Friendsgiving"></a>
+
+- 📍 The Folly, New York, NY · 1.0 mi · TECH
+- 👤 Jonathan K, NYC B2B · gratis
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:00 · [PMAI: PM 2.0 - Product Management in the Age of AI](https://luma.com/m5d1rka8)
+
+<a href="https://luma.com/m5d1rka8"><img src="https://images.lumacdn.com/uploads/ai/b7c241e8-fbb3-461b-afc5-a2ec2d80ead3.png" width="560" alt="PMAI: PM 2.0 - Product Management in the Age of AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.1 mi · AI
+- 👤 Nick Gu, Jeffrey Hang, Andy Dabinett · a pagamento, serve approvazione, 66 posti rimasti
+
+#### 19:00 · [Looking for a Job in the AI era](https://luma.com/oh5rba2g)
+
+<a href="https://luma.com/oh5rba2g"><img src="https://images.lumacdn.com/event-covers/ws/1b2a5e23-0cc5-4623-8b53-f7997ba02d55" width="560" alt="Looking for a Job in the AI era"></a>
+
+- 📍 Closter, NJ (indirizzo visibile solo agli iscritti) · 18.7 mi · AI
+- 👤 Asaf Wolff, Orna Yochai · gratis, serve approvazione, 26 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [Vibe Coding for Designers](https://luma.com/sjissh7n)
+
+<a href="https://luma.com/sjissh7n"><img src="https://images.lumacdn.com/uploads/zg/6b8e4d05-f625-4067-8ce7-58486a36bfbc.png" width="560" alt="Vibe Coding for Designers"></a>
+
+- 📍 Pier 57, New York, NY · 2.1 mi · AI
+- 👤 Itzy Ramirez, Sree Sevithaa, Madeline · gratis
+
+### 🟧 Lunedì 7 dicembre
+
+#### 17:30 · [VC Late Night](https://luma.com/dg233i92)
+
+<a href="https://luma.com/dg233i92"><img src="https://images.lumacdn.com/uploads/7c/f862272c-7bf1-46d9-bb3b-6b9d977de801.jpg" width="560" alt="VC Late Night"></a>
+
+- 📍 EisnerAmper, New York, NY · 3.3 mi · TECH
+- 👤 Matthew Hooper, Alex Trotta, Cheryl Campos · gratis, serve approvazione, 72 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:00 · [NYC AI-Native Services](https://luma.com/wyyyo0bd)
+
+<a href="https://luma.com/wyyyo0bd"><img src="https://images.lumacdn.com/uploads/wi/40e03497-6bc7-4bef-bbc1-29fafd506372.png" width="560" alt="NYC AI-Native Services"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.0 mi · AI
+- 👤 Rick Bhardwaj, Rahul Bhardwaj, Jag Singh · gratis, serve approvazione
+
+### 🟧 Venerdì 11 dicembre
+
+#### 18:00 · [Pre-Seed Pitch Night — NYC](https://luma.com/eecwkinh)
+
+<a href="https://luma.com/eecwkinh"><img src="https://images.lumacdn.com/gallery-images/fz/565f53c6-1b0e-47ec-b0d6-d1af7f17b328.png" width="560" alt="Pre-Seed Pitch Night — NYC"></a>
+
+- 📍 The Ned NoMad, New York, NY · 2.4 mi · TECH
+- 👤 Bhavani Demo Account · gratis
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 18:30 · [FoundersBoost NYC Demo Day, Fall 2026](https://luma.com/nyc-demoday)
+
+<a href="https://luma.com/nyc-demoday"><img src="https://images.lumacdn.com/uploads/af/9b724f5d-763e-418a-8c07-7803b90aae3c.png" width="560" alt="FoundersBoost NYC Demo Day, Fall 2026"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · TECH
+- 👤 Diane Bailey, Alex Meredith, Michelle C · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 16 novembre 2026, 01:43 · 5 nuovi
 
 ### 🟧 Giovedì 19 novembre
