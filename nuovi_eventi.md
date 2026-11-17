@@ -1,5 +1,129 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 17 novembre 2026, 11:11 · 14 nuovi
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [47 Open Tabs: An ADHD Workshop with Brianne Saturdays](https://luma.com/drrg0gqa)
+
+<a href="https://luma.com/drrg0gqa"><img src="https://images.lumacdn.com/uploads/dd/1236f196-e3a9-4147-b49f-63e4640948e3.png" width="560" alt="47 Open Tabs: An ADHD Workshop with Brianne Saturdays"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · AI
+- 👤 Shahzad Ahsan, An Le, Brianne Saturdays · gratis, serve approvazione, 8 posti rimasti
+
+#### 18:30 · [Navigating U.S. Visas for Skilled & Creative Talent](https://luma.com/gt743kwk)
+
+<a href="https://luma.com/gt743kwk"><img src="https://images.lumacdn.com/uploads/2k/534a304d-369d-47a5-8966-5b488f57d4b5.png" width="560" alt="Navigating U.S. Visas for Skilled &amp; Creative Talent"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · TECH
+- 👤 The Asian, Daniel, Products by Women · gratis, serve approvazione, 6 posti rimasti
+
+### 🟧 Venerdì 20 novembre
+
+#### 07:00 · [Ship 'n Run: a run club for founders & builders](https://luma.com/shipnrun1120)
+
+<a href="https://luma.com/shipnrun1120"><img src="https://images.lumacdn.com/uploads/c3/3a7c709a-f16d-4b13-802b-cb5c7e3370d3.png" width="560" alt="Ship &#x27;n Run: a run club for founders &amp; builders"></a>
+
+- 📍 Hoboken, NJ (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 MJ Durkin, Jackie Anzaroot · gratis, serve approvazione
+
+### 🟧 Martedì 24 novembre
+
+#### 17:00 · [Building the New Energy Frontier at SPC NYC](https://luma.com/energy-spc-nyc)
+
+<a href="https://luma.com/energy-spc-nyc"><img src="https://images.lumacdn.com/uploads/7h/063c9e23-0ef4-4c86-9246-9039c4e8d2fa.jpg" width="560" alt="Building the New Energy Frontier at SPC NYC"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 1.5 mi · TECH
+- 👤 South Park Commons, Dylan Itzikowitz · gratis, serve approvazione
+
+### 🟧 Martedì 1 dicembre
+
+#### 17:30 · [Penn Engineering Alumni Meetup - NYC](https://luma.com/4kpnh639)
+
+<a href="https://luma.com/4kpnh639"><img src="https://images.lumacdn.com/event-covers/kd/20a43cfb-56fd-4d4d-afc1-bf7871fff166.webp" width="560" alt="Penn Engineering Alumni Meetup - NYC"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 2.8 mi · TECH
+- 👤 Penn Engineering Alumni · gratis, 50 posti rimasti
+
+#### 18:30 · [Counterfictional Futures: Speculations On Biological Intelligence](https://luma.com/index-9b2d)
+
+<a href="https://luma.com/index-9b2d"><img src="https://images.lumacdn.com/uploads/6k/96a93cf7-88e1-409f-9055-e41b4457f292.png" width="560" alt="Counterfictional Futures: Speculations On Biological Intelligence"></a>
+
+- 📍 Index Chinatown, New York, NY · 0.5 mi · TECH
+- 👤 Tony Wang · a pagamento, 94 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 17:30 · [AI for Real-World Impact: Founders Building Businesses Changing The World](https://luma.com/bnk5j2m7)
+
+<a href="https://luma.com/bnk5j2m7"><img src="https://images.lumacdn.com/uploads/lh/ba8e3d77-e040-49ba-a3a7-a71caa7a255b.jpg" width="560" alt="AI for Real-World Impact: Founders Building Businesses Changing The World"></a>
+
+- 📍 Heyground Harlem by Communitas, New York, NY · 7.5 mi · AI
+- 👤 C10 Labs, Javad Mushtaq, Edward Greenwood · gratis, serve approvazione, 112 posti rimasti
+
+### 🟧 Sabato 5 dicembre
+
+#### 12:00 · [Women in Healthcare Innovation Brunch](https://luma.com/0kof2gni)
+
+<a href="https://luma.com/0kof2gni"><img src="https://images.lumacdn.com/uploads/hh/369b0b1b-33a0-4fe8-a4db-f913d732ae39.png" width="560" alt="Women in Healthcare Innovation Brunch"></a>
+
+- 📍 48 W 86th St, New York, NY · 5.4 mi · TECH
+- 👤 Kosha Rakholia, Caroline (Callie) Grunwald · gratis, serve approvazione
+
+### 🟧 Lunedì 7 dicembre
+
+#### 18:00 · [Founders & Funders: NYC VC Reverse Pitch™](https://luma.com/fnfxnyc1226)
+
+<a href="https://luma.com/fnfxnyc1226"><img src="https://images.lumacdn.com/uploads/ba/26296055-fc42-45fc-8ef1-dde5ec1ea250.png" width="560" alt="Founders &amp; Funders: NYC VC Reverse Pitch™"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · TECH
+- 👤 Founders & Funders, Adam Shaw, Jeff Erickson · gratis, serve approvazione, 497 posti rimasti
+
+#### 18:30 · [Counterfictional Futures: Speculations On Machine Intelligence](https://luma.com/512vxpj8)
+
+<a href="https://luma.com/512vxpj8"><img src="https://images.lumacdn.com/uploads/yx/657ed7da-6a38-4995-b13a-8dbf6b47b6fb.png" width="560" alt="Counterfictional Futures: Speculations On Machine Intelligence"></a>
+
+- 📍 Index Greenpoint, Brooklyn, NY · 3.0 mi · AI
+- 👤 Tony Wang · a pagamento, 97 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 09:00 · [Cities in Motion: Student Showcase](https://luma.com/nyu-syjs)
+
+<a href="https://luma.com/nyu-syjs"><img src="https://images.lumacdn.com/uploads/23/e83999a4-00aa-4740-9b02-d0cfce51a094.png" width="560" alt="Cities in Motion: Student Showcase"></a>
+
+- 📍 370 Jay St, Brooklyn, NY · 1.7 mi · TECH
+- 👤 CUSP at NYU Tandon · gratis
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:00 · [THE AI SUMMIT - After hours.](https://luma.com/ai-summit-ny-after-hours)
+
+<a href="https://luma.com/ai-summit-ny-after-hours"><img src="https://images.lumacdn.com/uploads/xp/5fe7c957-7314-4a42-99c5-10e6043d954c.png" width="560" alt="THE AI SUMMIT - After hours."></a>
+
+- 📍 Nittis Italian Restaurant in Hell's Kitchen, New York, NY · 3.1 mi · AI
+- 👤 Vapi Events, LangChain Events · gratis, serve approvazione, 135 posti rimasti
+
+### 🟧 Venerdì 11 dicembre
+
+#### 16:00 · [Howdy Happy Hour](https://luma.com/0jxxwzmm)
+
+<a href="https://luma.com/0jxxwzmm"><img src="https://images.lumacdn.com/uploads/ha/dff29c9d-f9ed-4931-bea7-c989c6314581.png" width="560" alt="Howdy Happy Hour"></a>
+
+- 📍 Stone Street Tavern, New York, NY · 0.6 mi · TECH
+- 👤 Sydney Hay · gratis, serve approvazione
+
+### 🟧 Lunedì 11 gennaio
+
+#### 16:30 · [NRF Happy Hour](https://luma.com/vouvryfx)
+
+<a href="https://luma.com/vouvryfx"><img src="https://images.lumacdn.com/uploads/4z/3ecd7aed-4f3f-4eb2-a534-403af4fe3eae.png" width="560" alt="NRF Happy Hour"></a>
+
+- 📍 queensyard, New York, NY · 2.8 mi · AI
+- 👤 Retail AI Council, Doug Weich · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 16 novembre 2026, 22:58 · 10 nuovi
 
 ### 🟧 Mercoledì 18 novembre
