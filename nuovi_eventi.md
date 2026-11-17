@@ -1,5 +1,95 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 16 novembre 2026, 22:58 · 10 nuovi
+
+### 🟧 Mercoledì 18 novembre
+
+#### 17:00 · [Women Founders After-Work](https://luma.com/rghyijz0)
+
+<a href="https://luma.com/rghyijz0"><img src="https://images.lumacdn.com/uploads/3j/446c49dd-4ab0-4e46-8179-e096d976962d.png" width="560" alt="Women Founders After-Work"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.6 mi · TECH
+- 👤 Abdalah Alam, Yorkseed Global Capital Network, Kimberly Neer · gratis
+
+#### 18:30 · [November Networking Event (Finance/Investments/Tech)](https://luma.com/haqufiip)
+
+<a href="https://luma.com/haqufiip"><img src="https://images.lumacdn.com/uploads/xb/f75a8c97-e72c-44a6-ac86-3d2be282d413.jpg" width="560" alt="November Networking Event (Finance/Investments/Tech)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.4 mi · TECH
+- 👤 Olia Kalinina, Vlad Khaustovich · a pagamento, serve approvazione, 26 posti rimasti
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:30 · [Growing a Startup / GTM](https://luma.com/6e2elf0h)
+
+<a href="https://luma.com/6e2elf0h"><img src="https://images.lumacdn.com/uploads/fj/fd31d5f5-ea19-4a47-9144-82863c6156a4.png" width="560" alt="Growing a Startup / GTM"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · TECH
+- 👤 Pope Cruz, Charice Huang, Tech@NYU · gratis, serve approvazione
+
+#### 18:30 · [A New Age of Discovery: AI + Archaeology](https://luma.com/reign-jjog)
+
+<a href="https://luma.com/reign-jjog"><img src="https://images.lumacdn.com/uploads/s8/7ba1b552-9f37-49f1-9512-8590e9347cba.png" width="560" alt="A New Age of Discovery: AI + Archaeology"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · AI
+- 👤 Nick Allen · gratis, serve approvazione
+
+### 🟧 Venerdì 20 novembre
+
+#### 18:30 · [Foundersgiving!](https://luma.com/dpcmpvun)
+
+<a href="https://luma.com/dpcmpvun"><img src="https://images.lumacdn.com/uploads/ra/33485ebc-d082-48a0-8d5a-0b6e563e40b5.png" width="560" alt="Foundersgiving!"></a>
+
+- 📍 Shaver Hall, New York, NY · 2.9 mi · TECH
+- 👤 Patrick Hwang, Emi · gratis
+
+### 🟧 Martedì 24 novembre
+
+#### 19:00 · [Agentic Design — NYC Founders Dinner](https://luma.com/5nrivk9w)
+
+<a href="https://luma.com/5nrivk9w"><img src="https://images.lumacdn.com/uploads/7b/e3baf3fa-87a2-4a73-8dc7-7086a8840014.png" width="560" alt="Agentic Design — NYC Founders Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.7 mi · AI
+- 👤 Zorayr Khalapyan · gratis, serve approvazione, 5 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 19:00 · [Cogent NYC Office Warming](https://luma.com/38yn8ylv)
+
+<a href="https://luma.com/38yn8ylv"><img src="https://images.lumacdn.com/uploads/sh/846c7e05-6573-4a68-861c-5b55c1bb24a0.png" width="560" alt="Cogent NYC Office Warming"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · TECH
+- 👤 Cogent Security · gratis, serve approvazione
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:00 · [WCS NYC Holiday Happy Hour](https://luma.com/1g2dlzxs)
+
+<a href="https://luma.com/1g2dlzxs"><img src="https://images.lumacdn.com/uploads/7n/0f0aa4f3-31c0-4cc9-b522-41f0b2d6cbb8.png" width="560" alt="WCS NYC Holiday Happy Hour"></a>
+
+- 📍 Vig Bar, New York, NY · 0.8 mi · TECH
+- 👤 Women in Cleantech and Sustainability, Evin Baysal, Mikaela Ringquist · gratis, 11 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 09:30 · [The AI Playbook - Trangible Business Outcomes](https://luma.com/1bhgtplz)
+
+<a href="https://luma.com/1bhgtplz"><img src="https://images.lumacdn.com/uploads/x1/686ba675-0bd9-4314-983b-9858739c529e.png" width="560" alt="The AI Playbook - Trangible Business Outcomes"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · AI
+- 👤 Marion - La Creme de la STEM ™, Paula McMahon, The AI Collective · gratis, serve approvazione
+
+### 🟧 Domenica 13 dicembre
+
+#### 13:00 · [The Deployment Room: Seed–Series B Founders & Active Funds · Dec 13 · by Niural AI](https://luma.com/lunchseries5)
+
+<a href="https://luma.com/lunchseries5"><img src="https://images.lumacdn.com/uploads/79/d05dcca8-edf9-4b19-ae9f-8cd1a4963328.jpg" width="560" alt="The Deployment Room: Seed–Series B Founders &amp; Active Funds · Dec 13 · by Niural AI"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · TECH
+- 👤 Dylan Oriundo · a pagamento, serve approvazione, 36 posti rimasti
+
+---
+
 ## 🟦 Controllo del 16 novembre 2026, 14:41 · 16 nuovi
 
 ### 🟧 Mercoledì 18 novembre
