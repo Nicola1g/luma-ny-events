@@ -1,5 +1,156 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 17 novembre 2026, 20:00 · 17 nuovi
+
+### 🟧 Mercoledì 18 novembre
+
+#### 16:00 · [Legal Engineers NYC](https://luma.com/rerg3x2u)
+
+<a href="https://luma.com/rerg3x2u"><img src="https://images.lumacdn.com/uploads/79/66c13676-4944-49c9-a40b-754ef0539b23.png" width="560" alt="Legal Engineers NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · AI
+- 👤 Houman Shadab · gratis, serve approvazione, 31 posti rimasti
+
+### 🟧 Venerdì 20 novembre
+
+#### 19:00 · [Who Runs the Room: a VC Career Night](https://luma.com/6lq15vkp)
+
+<a href="https://luma.com/6lq15vkp"><img src="https://images.lumacdn.com/uploads/dj/907da3ef-6597-4522-86be-9702f0fe4ae6.png" width="560" alt="Who Runs the Room: a VC Career Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · TECH
+- 👤 Sophia Zheng, David Gan, Keer Wang · gratis, serve approvazione
+
+### 🟧 Sabato 21 novembre
+
+#### 12:00 · [Pakistanis in Tech and Venture Capital Networking Mixer](https://luma.com/cd4kypyg)
+
+<a href="https://luma.com/cd4kypyg"><img src="https://images.lumacdn.com/uploads/6d/ef9507ce-bbe1-4c8c-975d-b20be39ba53c.jpg" width="560" alt="Pakistanis in Tech and Venture Capital Networking Mixer"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.3 mi · TECH
+- 👤 Tabarak Rehman · a pagamento, serve approvazione, 20 posti rimasti
+
+#### 12:00 · [TechWalk | Brooklyn, 11/21 w/ A11y NYC](https://luma.com/techwalk-jqek)
+
+<a href="https://luma.com/techwalk-jqek"><img src="https://images.lumacdn.com/uploads/s9/aec7fb17-e9e9-477f-a817-b55ccafff0e2.png" width="560" alt="TechWalk | Brooklyn, 11/21 w/ A11y NYC"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.5 mi · TECH
+- 👤 Caroline Gomes, Christine Farrier Rosemin, Lauren McLean · gratis
+
+### 🟧 Martedì 24 novembre
+
+#### 16:00 · [Claude For Financial Leaders - Group 2](https://luma.com/enxnixfm)
+
+<a href="https://luma.com/enxnixfm"><img src="https://images.lumacdn.com/uploads/zy/27e4bea5-c342-4431-9523-385d25688da7.jpg" width="560" alt="Claude For Financial Leaders - Group 2"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 Asaf Wolff, Aviv D Canaani, Hadas Mishli Netzer · gratis, serve approvazione, 12 posti rimasti
+
+### 🟧 Mercoledì 25 novembre
+
+#### 18:00 · [AI Startup Pitch & Investor Networking I Manhattan, New York](https://luma.com/5cauu853)
+
+<a href="https://luma.com/5cauu853"><img src="https://images.lumacdn.com/uploads/o0/34be5a52-0ecf-4302-9a81-9fb776178973.png" width="560" alt="AI Startup Pitch &amp; Investor Networking I Manhattan, New York"></a>
+
+- 📍 Whiskey Cellar NYC, New York, NY · 1.4 mi · AI
+- 👤 Astra Tech Hub, LLC · gratis, 46 posti rimasti
+
+### 🟧 Domenica 29 novembre
+
+#### 15:00 · [Informationbanker Fintech & AI networking walk](https://luma.com/zqnype9k)
+
+<a href="https://luma.com/zqnype9k"><img src="https://images.lumacdn.com/uploads/b8/40eb0778-c555-4afd-975f-57df7d9cab6f.jpg" width="560" alt="Informationbanker Fintech &amp; AI networking walk"></a>
+
+- 📍 15 Broad St, New York, New York · 0.5 mi · AI
+- 👤 Rutger van Faassen, Benji Schwartz · gratis
+
+### 🟧 Lunedì 30 novembre
+
+#### 18:00 · [Greeks in Tech NYC 🇬🇷 | Powered by Happily.](https://luma.com/kyum42z6)
+
+<a href="https://luma.com/kyum42z6"><img src="https://images.lumacdn.com/uploads/ls/46df105a-e04d-4648-9c79-3d4f8b171b74.jpg" width="560" alt="Greeks in Tech NYC 🇬🇷 | Powered by Happily."></a>
+
+- 📍 Casa La Femme, New York, NY · 1.5 mi · TECH
+- 👤 Elias Hairatidis, Dinos Papargyriou, Cris Nicoglu · gratis
+
+### 🟧 Martedì 1 dicembre
+
+#### 14:00 · [NYC Job Hunt Club for Product Managers & Software Engineers (All Tech Workers Welcome)](https://luma.com/6lt4l9nt)
+
+<a href="https://luma.com/6lt4l9nt"><img src="https://images.lumacdn.com/uploads/pf/f43f6e00-cb43-42d9-b4b8-d83adddaebae.png" width="560" alt="NYC Job Hunt Club for Product Managers &amp; Software Engineers (All Tech Workers Welcome)"></a>
+
+- 📍 METTRA, Queens, NY · 4.3 mi · TECH
+- 👤 Richard Chen · gratis
+
+#### 15:00 · [MiniMax × Higgsfield: An Afternoon of AI Video](https://luma.com/cxuiz850)
+
+<a href="https://luma.com/cxuiz850"><img src="https://images.lumacdn.com/uploads/sb/d276242d-767c-4e51-8aea-ef7483ee06c3.png" width="560" alt="MiniMax × Higgsfield: An Afternoon of AI Video"></a>
+
+- 📍 45 Grand St, New York, NY · 0.7 mi · AI
+- 👤 Mariam Asmar, MiniMax, Flora Fan · gratis, 31 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 11:30 · [Founders in NYC; Building with AI](https://luma.com/faccny-yp)
+
+<a href="https://luma.com/faccny-yp"><img src="https://images.lumacdn.com/uploads/98/d6f7e002-6d8b-4e24-81aa-67b3221dd04c.png" width="560" alt="Founders in NYC; Building with AI"></a>
+
+- 📍 250 W 55th St, New York, NY · 3.8 mi · AI
+- 👤 contact@facc-ny.com · gratis, serve approvazione, 14 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 09:00 · [VentureSails & Climate Tech Cities Ugly Sweater Breakfast](https://luma.com/9ryz5ev7)
+
+<a href="https://luma.com/9ryz5ev7"><img src="https://images.lumacdn.com/uploads/dt/a7e9ad09-0a67-419f-90ac-391c4e69d768.png" width="560" alt="VentureSails &amp; Climate Tech Cities Ugly Sweater Breakfast"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · TECH
+- 👤 Drew Moffitt, Jesse Nevarez, Morrison Foerster · gratis, serve approvazione, 241 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 09:30 · [NJ FAST Expo 2026](https://luma.com/mtpl1vvd)
+
+<a href="https://luma.com/mtpl1vvd"><img src="https://images.lumacdn.com/event-covers/2d/124f2f5a-3eb1-4ced-849a-bc2d53219e2b.png" width="560" alt="NJ FAST Expo 2026"></a>
+
+- 📍 Newark, NJ (indirizzo visibile solo agli iscritti) · 8.9 mi · AI
+- 👤 Justin Murray, Alberto Gutierrez, Tyler Lange · gratis, serve approvazione
+
+#### 19:00 · [MRR-y & Bright](https://luma.com/sw-christmas-party)
+
+<a href="https://luma.com/sw-christmas-party"><img src="https://images.lumacdn.com/uploads/zz/8f850bf1-0cbf-446c-b537-142313ff6210.png" width="560" alt="MRR-y &amp; Bright"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · TECH
+- 👤 Jake Mor, Alanna @ Paddle, Diego Iturralde · gratis, serve approvazione, 176 posti rimasti
+
+### 🟧 Sabato 12 dicembre
+
+#### 10:00 · [NYC December Run | Bio-Health Athletic Club](https://luma.com/pwj14sev)
+
+<a href="https://luma.com/pwj14sev"><img src="https://images.lumacdn.com/event-covers/6p/b42c155b-c5ab-49c9-b4d4-3c8cd9e5946d" width="560" alt="NYC December Run | Bio-Health Athletic Club"></a>
+
+- 📍 Maine Monument, New York, NY · 4.0 mi · TECH
+- 👤 Matt Stergiou, Phillip Eckert · gratis
+
+### 🟧 Giovedì 21 gennaio
+
+#### 13:00 · [January 2027 AI-BIOME Launch](https://luma.com/vamop4wd)
+
+<a href="https://luma.com/vamop4wd"><img src="https://images.lumacdn.com/uploads/08/52e04db0-0e1f-4e5f-be5e-700c930b20c5.png" width="560" alt="January 2027 AI-BIOME Launch"></a>
+
+- 📍 CUNY Advanced Science Research Center, New York, NY · 7.7 mi · AI
+- 👤 CUNY ASRC Nanoscience Initiative · gratis, serve approvazione, 197 posti rimasti
+
+### 🟧 Giovedì 4 febbraio
+
+#### 09:00 · [FinTech Innovation Lab's Finalist Product Demo Fair 2027](https://luma.com/p1j6088h)
+
+<a href="https://luma.com/p1j6088h"><img src="https://images.lumacdn.com/event-covers/ti/37a06f7c-e859-4517-afe5-04ff07266dc0" width="560" alt="FinTech Innovation Lab&#x27;s Finalist Product Demo Fair 2027"></a>
+
+- 📍 395 9th Ave, New York, New York · 2.8 mi · TECH
+- 👤 NYC FIL · gratis
+
+---
+
 ## 🟦 Controllo del 17 novembre 2026, 11:11 · 14 nuovi
 
 ### 🟧 Mercoledì 18 novembre
