@@ -1,5 +1,93 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 18 novembre 2026, 15:39 · 10 nuovi
+
+### 🟧 Giovedì 19 novembre
+
+#### 12:30 · [EEG X Packy McCormick, Not Boring](https://luma.com/kchvqpt5)
+
+<a href="https://luma.com/kchvqpt5"><img src="https://images.lumacdn.com/uploads/zn/65be4450-47d7-4e48-84fc-50d91b7e0d3f.png" width="560" alt="EEG X Packy McCormick, Not Boring"></a>
+
+- 📍 NYU Stern School of Business, New York, NY · 1.2 mi · TECH
+- 👤 Dustin He, EEG · gratis, serve approvazione
+
+#### 19:00 · [game night.](https://luma.com/o9o76j18)
+
+<a href="https://luma.com/o9o76j18"><img src="https://images.lumacdn.com/uploads/9g/782a01b3-39df-4409-aa59-2d4cd8ac59a1.png" width="560" alt="game night."></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · TECH
+- 👤 Jonas W, Maggie Gao, Elisa Gonzalez · gratis, serve approvazione, 15 posti rimasti
+
+### 🟧 Martedì 24 novembre
+
+#### 19:00 · [The Business AI Exchange NYC: Practical AI for Business Growth & Operations](https://luma.com/gkv9xupt)
+
+<a href="https://luma.com/gkv9xupt"><img src="https://images.lumacdn.com/uploads/mk/a30b725f-a6f6-4dcb-9569-0e2037663ea5.png" width="560" alt="The Business AI Exchange NYC: Practical AI for Business Growth &amp; Operations"></a>
+
+- 📍 Soft Bar, Brooklyn, NY · 2.8 mi · AI
+- 👤 Dua Zafar, Uzair Masuood, Shayan Modabber · gratis, serve approvazione, 27 posti rimasti
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:00 · [Winning the Customer in the Age of AI](https://luma.com/wx2iy44p)
+
+<a href="https://luma.com/wx2iy44p"><img src="https://images.lumacdn.com/uploads/95/0a315945-f9b8-4788-9cb5-eeb679589b88.png" width="560" alt="Winning the Customer in the Age of AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 Asaf Wolff, Guy Frum, Dan Comyns · gratis, serve approvazione, 45 posti rimasti
+
+### 🟧 Lunedì 7 dicembre
+
+#### 09:30 · [Build Your Human + AI Team](https://luma.com/duibr32y)
+
+<a href="https://luma.com/duibr32y"><img src="https://images.lumacdn.com/uploads/af/52f59b0b-4354-42f4-91fd-4bf6c89963f0.png" width="560" alt="Build Your Human + AI Team"></a>
+
+- 📍 Fabrik NYC, New York, NY · 0.7 mi · AI
+- 👤 Tijana Buric, Alisha Outridge · gratis, 37 posti rimasti
+
+#### 19:00 · [Hanukkah Night: Israeli Entrepreneurs, Investors & Community](https://luma.com/cjpbeuan)
+
+<a href="https://luma.com/cjpbeuan"><img src="https://images.lumacdn.com/uploads/eg/32bc5846-e4ba-4601-8ad8-661229ec65ac.png" width="560" alt="Hanukkah Night: Israeli Entrepreneurs, Investors &amp; Community"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 Theophila Lee, Carina Oriel, Shai Goldman · gratis, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 17:30 · [NYC Digital Health Happy Hour: Nirvana x Joyful Health](https://luma.com/piwky8c3)
+
+<a href="https://luma.com/piwky8c3"><img src="https://images.lumacdn.com/uploads/tp/f49cdc8e-86cb-449f-bc53-93c2f0d93717.png" width="560" alt="NYC Digital Health Happy Hour: Nirvana x Joyful Health"></a>
+
+- 📍 821 Broadway floor 8, New York, NY · 1.6 mi · TECH
+- 👤 Nirvana, Spencer Rivera · gratis, serve approvazione, 143 posti rimasti
+
+#### 18:30 · [Rally Product Leaders Roundtable Dinner](https://luma.com/0maia8xw)
+
+<a href="https://luma.com/0maia8xw"><img src="https://images.lumacdn.com/uploads/9h/2b2d8be9-35bc-4330-a0ea-8bcc13bf6e60.png" width="560" alt="Rally Product Leaders Roundtable Dinner"></a>
+
+- 📍 Hav & Mar by Marcus Samuelsson, New York, NY · 2.6 mi · AI
+- 👤 Rally UXR, Oren Friedman, Chino Wong · gratis, serve approvazione, 16 posti rimasti
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 18:00 · [Matcha Mahjong Cocktail Evening](https://luma.com/ulzfern0)
+
+<a href="https://luma.com/ulzfern0"><img src="https://images.lumacdn.com/uploads/52/97763995-1ef2-4d60-96df-fac085a705c1.png" width="560" alt="Matcha Mahjong Cocktail Evening"></a>
+
+- 📍 Resident Company Club - Flatiron, New York, NY · 2.2 mi · TECH
+- 👤 Lera Leonteva, Theophila Lee, Allen Duan · gratis, serve approvazione, 47 posti rimasti
+
+### 🟧 Mercoledì 17 febbraio
+
+#### 18:00 · [Startup Pitch & Networking in NYC Manhattan](https://luma.com/jyd4bmve)
+
+<a href="https://luma.com/jyd4bmve"><img src="https://images.lumacdn.com/api-uploads/7x/1955c37d-8193-4497-b5b1-214e5b2f1d13" width="560" alt="Startup Pitch &amp; Networking in NYC Manhattan"></a>
+
+- 📍 Whiskey Cellar NYC, New York, NY · 1.4 mi · TECH
+- 👤 Startup Valley · gratis, serve approvazione, 116 posti rimasti
+
+---
+
 ## 🟦 Controllo del 18 novembre 2026, 06:53 · 8 nuovi
 
 ### 🟧 Mercoledì 18 novembre
