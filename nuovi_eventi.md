@@ -1,5 +1,77 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 18 novembre 2026, 06:53 · 8 nuovi
+
+### 🟧 Mercoledì 18 novembre
+
+#### 18:00 · [US Open Weights Models](https://luma.com/ai-november)
+
+<a href="https://luma.com/ai-november"><img src="https://images.lumacdn.com/uploads/k8/cffd3b30-b75f-4e9d-ba03-b87c4da240c4.png" width="560" alt="US Open Weights Models"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · AI
+- 👤 Matt Rabitsky, Federico Ulfo, Ivo Galić · a pagamento, serve approvazione, 20 posti rimasti
+
+### 🟧 Sabato 21 novembre
+
+#### 09:00 · [MONEY TALKS #3 · AI × Finance Hackathon](https://luma.com/183qvokl)
+
+<a href="https://luma.com/183qvokl"><img src="https://images.lumacdn.com/uploads/dv/06f2c258-20ba-403c-9d3a-41d5f9ebca02.png" width="560" alt="MONEY TALKS #3 · AI × Finance Hackathon"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.2 mi · AI
+- 👤 Arun Prasad, Matt Schkolnick, CAST GNY · gratis, serve approvazione
+
+### 🟧 Lunedì 23 novembre
+
+#### 18:30 · [Let's Discuss: How Should College Evolve in the Age of AI?](https://luma.com/81gxhlvz)
+
+<a href="https://luma.com/81gxhlvz"><img src="https://images.lumacdn.com/gallery-images/xj/227cc78a-750d-4529-9b8b-33481a4d61c8.png" width="560" alt="Let&#x27;s Discuss: How Should College Evolve in the Age of AI?"></a>
+
+- 📍 Garment District, New York, NY · 3.0 mi · AI
+- 👤 Tusk & Quill · a pagamento, 22 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [The Founder’s Salon: The Psychology of Building in Health](https://luma.com/63o0rlxl)
+
+<a href="https://luma.com/63o0rlxl"><img src="https://images.lumacdn.com/gallery-images/ve/ab94b70b-d954-410a-b686-1a32c74a4d75.png" width="560" alt="The Founder’s Salon: The Psychology of Building in Health"></a>
+
+- 📍 Columbia Startup Lab (CSL), New York, NY · 1.0 mi · TECH
+- 👤 Kosha Rakholia, Joe Jun · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:30 · [Dear 2050 : Technology, Religion, Future x Columbia University](https://luma.com/3d6lbldg)
+
+<a href="https://luma.com/3d6lbldg"><img src="https://images.lumacdn.com/uploads/yk/3f1ca3ce-2536-4e7b-8a08-65b6d15ceab8.jpg" width="560" alt="Dear 2050 : Technology, Religion, Future x Columbia University"></a>
+
+- 📍 Tibet House US, New York, NY · 1.8 mi · TECH
+- 👤 organizzatore n/d · gratis, 94 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 18:00 · [Artifice: Operating Conditions](https://luma.com/os7vnojb)
+
+<a href="https://luma.com/os7vnojb"><img src="https://images.lumacdn.com/uploads/49/eb50f608-2a99-4cf7-b065-c28a503f986f.gif" width="560" alt="Artifice: Operating Conditions"></a>
+
+- 📍 Onassis ONX, New York, NY · 0.4 mi · TECH
+- 👤 Artifice NYC · a pagamento, 33 posti rimasti
+
+#### 18:30 · [JFE NYC Hanukkah Party](https://luma.com/vkber5wx)
+
+<a href="https://luma.com/vkber5wx"><img src="https://images.lumacdn.com/uploads/mv/41eac94d-1782-4ce7-915e-9993745c79bb.png" width="560" alt="JFE NYC Hanukkah Party"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · TECH
+- 👤 JFE Network, Alex, Jessica Wachtel · a pagamento
+
+#### 20:00 · [Founders & Funders NYC Holiday Party](https://luma.com/oggjcok5)
+
+<a href="https://luma.com/oggjcok5"><img src="https://images.lumacdn.com/uploads/zk/177266f5-029f-4618-b373-6b3e3d5bbf9b.jpg" width="560" alt="Founders &amp; Funders NYC Holiday Party"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 Paola Villanueva, Madeleine Futterman · gratis, serve approvazione, 196 posti rimasti
+
+---
+
 ## 🟦 Controllo del 17 novembre 2026, 20:00 · 17 nuovi
 
 ### 🟧 Mercoledì 18 novembre
