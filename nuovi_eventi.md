@@ -1,5 +1,75 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 18 novembre 2026, 21:38 · 8 nuovi
+
+### 🟧 Martedì 24 novembre
+
+#### 10:00 · [The Builder Series: Run Club](https://luma.com/kert3vls)
+
+<a href="https://luma.com/kert3vls"><img src="https://images.lumacdn.com/uploads/bh/d4620a62-269f-4093-bc74-227d1abba158.jpg" width="560" alt="The Builder Series: Run Club"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.6 mi · TECH
+- 👤 Dylan Oriundo · gratis
+
+#### 17:00 · [Grok Build Night](https://luma.com/cu6dl3ij)
+
+<a href="https://luma.com/cu6dl3ij"><img src="https://images.lumacdn.com/uploads/2n/595b7613-bd42-41fd-9c59-d7a2fd41120f.png" width="560" alt="Grok Build Night"></a>
+
+- 📍 Kimmel Center for University Life, New York, NY · 1.3 mi · AI
+- 👤 Tasnia Rafa, Sean Lai, Fiona Whittington · gratis, 53 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [Tech Lessons: AI in Schools](https://luma.com/NYF-AI-In-Schools)
+
+<a href="https://luma.com/NYF-AI-In-Schools"><img src="https://images.lumacdn.com/uploads/3n/6a31e806-808f-4f97-b0aa-af476ebea957.png" width="560" alt="Tech Lessons: AI in Schools"></a>
+
+- 📍 ShapeShifter Lab, Brooklyn, NY · 3.0 mi · AI
+- 👤 New York Focus · a pagamento
+
+### 🟧 Lunedì 7 dicembre
+
+#### 18:00 · [dinner @ inspired](https://luma.com/yy3wz0mv)
+
+<a href="https://luma.com/yy3wz0mv"><img src="https://images.lumacdn.com/uploads/c1/f51c1239-dbaa-4a62-8a50-8886cc16a636.png" width="560" alt="dinner @ inspired"></a>
+
+- 📍 817 Broadway 8th floor, New York, NY · 1.6 mi · TECH
+- 👤 Annie Dong, Charlotte Ross · gratis, serve approvazione, 12 posti rimasti
+
+#### 18:00 · [Soon Live: NYC - "How to Navigate the Dead Internet"](https://luma.com/up43rou6)
+
+<a href="https://luma.com/up43rou6"><img src="https://images.lumacdn.com/uploads/9o/da938b51-8b21-439a-acf1-e8d7ed69d282.png" width="560" alt="Soon Live: NYC - &quot;How to Navigate the Dead Internet&quot;"></a>
+
+- 📍 Wythe Hotel, Brooklyn, NY · 2.6 mi · AI
+- 👤 Patrick McGuire, Andrew Yeung · gratis, serve approvazione
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 19:00 · [Startup Partnerships Dinner w/ Verci](https://luma.com/te7qwu0g)
+
+<a href="https://luma.com/te7qwu0g"><img src="https://images.lumacdn.com/uploads/4k/eb402cd5-ccba-41c5-a249-4eaa02a946a9.jpg" width="560" alt="Startup Partnerships Dinner w/ Verci"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Verci · gratis, serve approvazione, 23 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 17:30 · [dev/ai/nyc](https://luma.com/xnwkdjz5)
+
+<a href="https://luma.com/xnwkdjz5"><img src="https://images.lumacdn.com/uploads/u8/8d096e80-e41e-40da-bdfa-e8d5e2854a7b.png" width="560" alt="dev/ai/nyc"></a>
+
+- 📍 166 Crosby St 11th floor, New York, NY · 1.1 mi · AI
+- 👤 Automattic Events · gratis, 387 posti rimasti
+
+#### 18:00 · [Claude for Marketers: A Hands-On Workshop](https://luma.com/3xrwlpyb)
+
+<a href="https://luma.com/3xrwlpyb"><img src="https://images.lumacdn.com/uploads/hg/c657658d-b99f-4768-b473-8ae6e631860a.png" width="560" alt="Claude for Marketers: A Hands-On Workshop"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Alex Disler, Matt Shenton, Vladimir Litoshenko · gratis, serve approvazione, 16 posti rimasti
+
+---
+
 ## 🟦 Controllo del 18 novembre 2026, 15:39 · 10 nuovi
 
 ### 🟧 Giovedì 19 novembre
