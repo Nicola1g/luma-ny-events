@@ -1,5 +1,173 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 19 novembre 2026, 15:45 · 20 nuovi
+
+### 🟧 Giovedì 19 novembre
+
+#### 18:00 · [Data at the Skyline NYC, Cocktail Reception](https://luma.com/data-at-the-skyline-nyc)
+
+<a href="https://luma.com/data-at-the-skyline-nyc"><img src="https://images.lumacdn.com/uploads/lg/1ca726ec-ca0a-4d36-82ea-9a18c24e91a8.png" width="560" alt="Data at the Skyline NYC, Cocktail Reception"></a>
+
+- 📍 Electric Lemon, New York, NY · 2.9 mi · AI
+- 👤 SunnyData, Nimble Events · gratis, serve approvazione
+
+### 🟧 Venerdì 20 novembre
+
+#### 09:00 · [Climate Tech Founders Co-Working Day](https://luma.com/c2fm-5kk3)
+
+<a href="https://luma.com/c2fm-5kk3"><img src="https://images.lumacdn.com/uploads/c8/3ba26060-a58e-4937-bf3c-96ff9ceb76c3.png" width="560" alt="Climate Tech Founders Co-Working Day"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · TECH
+- 👤 Sammie Hasen · a pagamento, serve approvazione, 7 posti rimasti
+
+#### 09:00 · [NYU x Microsoft Ethical Tech Summit](https://luma.com/xmopvm49)
+
+<a href="https://luma.com/xmopvm49"><img src="https://images.lumacdn.com/uploads/ab/2370e705-f8b4-41f2-92e4-1a04cc6f4a44.png" width="560" alt="NYU x Microsoft Ethical Tech Summit"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · AI
+- 👤 Ethical Tech CoLab, Yorke Rhodes III, Alex Du · gratis, serve approvazione
+
+### 🟧 Domenica 22 novembre
+
+#### 13:00 · [Building Interactive Apps](https://luma.com/2y6o1nyd)
+
+<a href="https://luma.com/2y6o1nyd"><img src="https://images.lumacdn.com/uploads/sy/c023184e-4b10-4b82-aac5-21334d0f28c1.png" width="560" alt="Building Interactive Apps"></a>
+
+- 📍 138 2nd Ave suite 1, New York, NY · 1.5 mi · AI
+- 👤 Dana Lieber, Jillian Leedy · a pagamento, serve approvazione, 20 posti rimasti
+
+### 🟧 Lunedì 23 novembre
+
+#### 19:00 · [MuSE @ NYU :: Harmonic Filtration w/ Roey Shamir](https://luma.com/siz5jkzi)
+
+<a href="https://luma.com/siz5jkzi"><img src="https://images.lumacdn.com/uploads/02/b7c39821-5fdf-4f38-a327-7b14d1fe7a63.png" width="560" alt="MuSE @ NYU :: Harmonic Filtration w/ Roey Shamir"></a>
+
+- 📍 35 W 4th St, New York, NY · 1.3 mi · TECH
+- 👤 MuSE @ NYU, Kristyn Cho, Silas Wang · gratis
+
+#### 19:00 · [Startup Dinner](https://luma.com/1159lhpb)
+
+<a href="https://luma.com/1159lhpb"><img src="https://images.lumacdn.com/gallery-images/vi/fd9cbf3d-ed20-41dc-af79-1d38989c6c11.png" width="560" alt="Startup Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · TECH
+- 👤 Mordechai Lightstone, Perly D · gratis, serve approvazione
+
+### 🟧 Martedì 1 dicembre
+
+#### 14:15 · [活动邀请，仅限50人 | AI 交易时代已经开始，TQX联合创始人3小时带你搭建你的第一个AI 交易 Agent](https://luma.com/gela-ncr1)
+
+<a href="https://luma.com/gela-ncr1"><img src="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-17.png" width="560" alt="活动邀请，仅限50人 | AI 交易时代已经开始，TQX联合创始人3小时带你搭建你的第一个AI 交易 Agent"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · AI
+- 👤 GELA Global, Joshua Tsou · gratis, 31 posti rimasti
+
+#### 19:00 · [Private Dinner hosted by Meow](https://luma.com/kb2bio50)
+
+<a href="https://luma.com/kb2bio50"><img src="https://images.lumacdn.com/uploads/jz/4320f60a-53e7-4d0e-872f-0b3da46db706.png" width="560" alt="Private Dinner hosted by Meow"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.0 mi · TECH
+- 👤 Carson Cooke, Dustin Kamali · gratis, serve approvazione, 13 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 10:00 · [From Sketch to Screen: AI Video Training for Agencies](https://luma.com/t59tmtry)
+
+<a href="https://luma.com/t59tmtry"><img src="https://images.lumacdn.com/uploads/ny/97984761-a7ac-48cd-9cf8-84a645458f0a.png" width="560" alt="From Sketch to Screen: AI Video Training for Agencies"></a>
+
+- 📍 45 Grand St, New York, NY · 0.7 mi · AI
+- 👤 Mariam Asmar, Daniil Karp, Laina · gratis, serve approvazione, 45 posti rimasti
+
+#### 18:00 · [Critical Minerals Co-Founder Matching](https://luma.com/c2fm-dz40)
+
+<a href="https://luma.com/c2fm-dz40"><img src="https://images.lumacdn.com/uploads/ql/56795f8f-77fc-457a-8bb9-f518d0272039.png" width="560" alt="Critical Minerals Co-Founder Matching"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · TECH
+- 👤 Sammie Hasen · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [An Executive Panel on Leading Products and Teams in an AI-Native World](https://luma.com/enrich-t2eh)
+
+<a href="https://luma.com/enrich-t2eh"><img src="https://images.lumacdn.com/uploads/0l/263bbe91-24a0-4ded-a228-12818601a0b7.png" width="560" alt="An Executive Panel on Leading Products and Teams in an AI-Native World"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · AI
+- 👤 Christine Fraher, Zakir Tyebjee · gratis, serve approvazione
+
+#### 18:30 · [UGLY TALK: HOW TO RAISE YOUR FIRST ROUND IN 2027](https://luma.com/uglytalk-9uv8)
+
+<a href="https://luma.com/uglytalk-9uv8"><img src="https://images.lumacdn.com/api-uploads/yw/73a93964-7076-495d-9e62-0dfffc2316cc.jpg" width="560" alt="UGLY TALK: HOW TO RAISE YOUR FIRST ROUND IN 2027"></a>
+
+- 📍 Resident Company Club - Chelsea, New York, NY · 2.0 mi · TECH
+- 👤 Ugly Talk HQ · gratis, serve approvazione
+
+### 🟧 Lunedì 7 dicembre
+
+#### 11:30 · [2027 Investment Outlook Lunch - Underwriting the AI Economy](https://luma.com/2yyt86ei)
+
+<a href="https://luma.com/2yyt86ei"><img src="https://images.lumacdn.com/uploads/f6/599c08ca-281b-40f0-8acc-2d08ab6e5a86.png" width="560" alt="2027 Investment Outlook Lunch - Underwriting the AI Economy"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · AI
+- 👤 Chloe Zhu, Jessie Harlin · gratis, serve approvazione, 8 posti rimasti
+
+#### 18:30 · [Accessability And Compliance in eCommerce](https://luma.com/ngdhzpz8)
+
+<a href="https://luma.com/ngdhzpz8"><img src="https://images.lumacdn.com/uploads/hq/e901d747-537c-463d-a9e8-13a47b410b94.webp" width="560" alt="Accessability And Compliance in eCommerce"></a>
+
+- 📍 Catch, New York, NY · 1.9 mi · TECH
+- 👤 Daria Rose, Michael bervell · gratis, serve approvazione, 26 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 17:00 · [2027 Critical Technology Happy Hour](https://luma.com/rwn8b5dc)
+
+<a href="https://luma.com/rwn8b5dc"><img src="https://images.lumacdn.com/uploads/1a/6a29211b-5f05-44f7-8706-c6f14f132649.png" width="560" alt="2027 Critical Technology Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · TECH
+- 👤 Newlab · gratis, serve approvazione
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 17:00 · [Show & Tell: Selling with AI (with Profound, Ramp, Pavilion & Mutiny)](https://luma.com/2bhy3nmf)
+
+<a href="https://luma.com/2bhy3nmf"><img src="https://images.lumacdn.com/uploads/bg/7f08bc76-e78d-411a-b5ba-c81f35ec28ef.png" width="560" alt="Show &amp; Tell: Selling with AI (with Profound, Ramp, Pavilion &amp; Mutiny)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · AI
+- 👤 Jaleh Rezaei, Pavilion · gratis, serve approvazione
+
+#### 18:00 · [Common Ground: Conversations on AI and Meaning](https://luma.com/dn1l30s6)
+
+<a href="https://luma.com/dn1l30s6"><img src="https://images.lumacdn.com/uploads/ko/63566628-6d50-45aa-b0f6-a5000140b4e2.png" width="560" alt="Common Ground: Conversations on AI and Meaning"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 Anya Arami · gratis, serve approvazione, 3 posti rimasti
+
+#### 19:00 · [The Last Frame @ Brooklyn Bowl with Aubrie Pagano (Alpaca VC) and Cheraé Robinson (Flybridge)](https://luma.com/f1qfx8jw)
+
+<a href="https://luma.com/f1qfx8jw"><img src="https://images.lumacdn.com/uploads/uv/855caa59-1b36-4fad-ac0e-a0fb66324df9.png" width="560" alt="The Last Frame @ Brooklyn Bowl with Aubrie Pagano (Alpaca VC) and Cheraé Robinson (Flybridge)"></a>
+
+- 📍 Brooklyn Bowl, Brooklyn, NY · 2.6 mi · TECH
+- 👤 Cherae Robinson, Aubrie Pagano · gratis, serve approvazione, 17 posti rimasti
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 18:00 · [Startup Pitch Events NYC: 5 Founders on Stage](https://luma.com/678cyfr1)
+
+<a href="https://luma.com/678cyfr1"><img src="https://images.lumacdn.com/uploads/qj/509ecea7-6705-45d1-9b05-12e70b8cd5b2.png" width="560" alt="Startup Pitch Events NYC: 5 Founders on Stage"></a>
+
+- 📍 American Whiskey - Midtown, New York, NY · 2.6 mi · TECH
+- 👤 Ascent Valley · a pagamento, serve approvazione
+
+### 🟧 Giovedì 28 gennaio
+
+#### 18:00 · [Buildathon: Women in the Built World](https://luma.com/xpokx91z)
+
+<a href="https://luma.com/xpokx91z"><img src="https://images.lumacdn.com/uploads/em/32780d6a-f0c9-4a32-bece-4fab1d175cf7.jpg" width="560" alt="Buildathon: Women in the Built World"></a>
+
+- 📍 5th Avenue, New York, NY · 4.7 mi · AI
+- 👤 Pahul Sachdeva · gratis
+
+---
+
 ## 🟦 Controllo del 19 novembre 2026, 06:50 · 2 nuovi
 
 ### 🟧 Giovedì 19 novembre
