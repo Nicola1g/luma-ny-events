@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 19 novembre 2026, 06:50 · 2 nuovi
+
+### 🟧 Giovedì 19 novembre
+
+#### 19:15 · [The Next Space Economy Is Being Built Now](https://luma.com/04xdqc6z)
+
+<a href="https://luma.com/04xdqc6z"><img src="https://images.lumacdn.com/uploads/my/bf7c73de-9561-40d6-adfb-0cd0818d6da4.png" width="560" alt="The Next Space Economy Is Being Built Now"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.5 mi · TECH
+- 👤 Phillip Klein, Eric Brandon, Elliot Horlick · gratis, serve approvazione, 13 posti rimasti
+
+### 🟧 Martedì 1 dicembre
+
+#### 10:00 · [WPP x Higgsfield Holiday Gathering](https://luma.com/9coodong)
+
+<a href="https://luma.com/9coodong"><img src="https://images.lumacdn.com/uploads/ab/1f550f29-c8cf-4b6a-9e26-2e6c3ec82fbf.png" width="560" alt="WPP x Higgsfield Holiday Gathering"></a>
+
+- 📍 45 Grand St, New York, NY · 0.7 mi · AI
+- 👤 Mariam Asmar, Jasmyn Jarnigan, Laina · gratis, serve approvazione, 40 posti rimasti
+
+---
+
 ## 🟦 Controllo del 18 novembre 2026, 21:38 · 8 nuovi
 
 ### 🟧 Martedì 24 novembre
