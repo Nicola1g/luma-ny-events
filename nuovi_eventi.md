@@ -1,5 +1,116 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 20 novembre 2026, 15:29 · 13 nuovi
+
+### 🟧 Domenica 22 novembre
+
+#### 09:00 · [Creator Economy Hack - powered by You.com](https://luma.com/creator-economy-hack-nyc)
+
+<a href="https://luma.com/creator-economy-hack-nyc"><img src="https://images.lumacdn.com/uploads/yy/b20ef2eb-3112-42dc-9af5-ce20b140705b.png" width="560" alt="Creator Economy Hack - powered by You.com"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · AI
+- 👤 Somya Gupta, Natalie Neptune, Aventa · gratis, serve approvazione, 146 posti rimasti
+
+#### 16:00 · [RAD collective - cafe coworking social :)](https://luma.com/k1obiub3)
+
+<a href="https://luma.com/k1obiub3"><img src="https://images.lumacdn.com/gallery-images/pe/25bd7050-d381-4966-aeb5-92fb8350d4b5" width="560" alt="RAD collective - cafe coworking social :)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · AI
+- 👤 hafsah :) · gratis, serve approvazione
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:00 · [2026 Deep Tech Founders & Investors Summit | Robotics, World Models, & AI Infrastructure](https://luma.com/rfrr11la)
+
+<a href="https://luma.com/rfrr11la"><img src="https://images.lumacdn.com/uploads/ca/0aa7076d-216d-41f6-888c-69038a029bea.gif" width="560" alt="2026 Deep Tech Founders &amp; Investors Summit | Robotics, World Models, &amp; AI Infrastructure"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · AI
+- 👤 Tyler Raciti, Ajmal Thahseen, Volumes Inc. · gratis, serve approvazione
+
+#### 20:30 · [MouseCat Presents: YC NYC Founder Poker Night](https://luma.com/8xg63le2)
+
+<a href="https://luma.com/8xg63le2"><img src="https://images.lumacdn.com/uploads/0m/e3233dfa-32b4-4a44-b8c7-f2ddec4aefef.png" width="560" alt="MouseCat Presents: YC NYC Founder Poker Night"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 Joseph McAllister · gratis, serve approvazione
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 09:00 · [ON_Discourse Breakfast Club for AI Leaders: 2027: Provocations, Not Predictions](https://luma.com/bjzq2pa6)
+
+<a href="https://luma.com/bjzq2pa6"><img src="https://images.lumacdn.com/uploads/ja/f4cfb798-8ab8-406e-b88e-4d7ddc15a3f3.png" width="560" alt="ON_Discourse Breakfast Club for AI Leaders: 2027: Provocations, Not Predictions"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 0.4 mi · AI
+- 👤 Toby Daniels · gratis, serve approvazione, 57 posti rimasti
+
+#### 18:00 · [Health AI Happy Hour - Health Frontier NYC🗽](https://luma.com/jp748c8d)
+
+<a href="https://luma.com/jp748c8d"><img src="https://images.lumacdn.com/uploads/q2/412899bf-a0db-40e0-8fed-8f8274b1c941.jpg" width="560" alt="Health AI Happy Hour - Health Frontier NYC🗽"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 Healthcare AI Guy Media, Next Gen Hospital · gratis, serve approvazione, 187 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 10:00 · [Make B2B Fun Again: Coworking Day](https://luma.com/g3y4aak4)
+
+<a href="https://luma.com/g3y4aak4"><img src="https://images.lumacdn.com/uploads/49/4090af57-a9ab-43bc-b3a7-d20355b3c9fb.jpg" width="560" alt="Make B2B Fun Again: Coworking Day"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · TECH
+- 👤 Ashley Jefferson, Maci Parr, Tiffany Knighten · a pagamento, 22 posti rimasti
+
+### 🟧 Lunedì 7 dicembre
+
+#### 17:30 · [NY Fintech Connect](https://luma.com/hpaufekc)
+
+<a href="https://luma.com/hpaufekc"><img src="https://images.lumacdn.com/uploads/io/a0e3bef6-df51-4f05-b03e-22979a218569.png" width="560" alt="NY Fintech Connect"></a>
+
+- 📍 Transatlantic Innovation Hub powered by ATLAS, New York, NY · 2.9 mi · TECH
+- 👤 Transatlantic Innovation Hub NY, Amina Instinct · gratis, serve approvazione, 45 posti rimasti
+
+#### 18:00 · [AI in Women's Health: from Diagnosis to Care](https://luma.com/37nmjfzd)
+
+<a href="https://luma.com/37nmjfzd"><img src="https://images.lumacdn.com/uploads/8j/d4daf441-6e5a-4e42-b213-5d1d835f8693.png" width="560" alt="AI in Women&#x27;s Health: from Diagnosis to Care"></a>
+
+- 📍 Fabrik DUMBO, Brooklyn, NY · 1.2 mi · AI
+- 👤 Whitney, Nikitaa Kewalramani, Athena Yao · gratis, 35 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:00 · [Offline Art Cafe: 2027 Vision Board Night](https://luma.com/bu2ac3si)
+
+<a href="https://luma.com/bu2ac3si"><img src="https://images.lumacdn.com/uploads/sc/0d4ff4ee-bfb5-49e1-a708-71f4dcef22f7.png" width="560" alt="Offline Art Cafe: 2027 Vision Board Night"></a>
+
+- 📍 Happy Medium, New York, NY · 0.6 mi · TECH
+- 👤 amy, Naime Phanichewa · gratis, serve approvazione, 63 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 14:00 · [Level up your marketing for 2027 with Meta + Muse + Zapier](https://luma.com/4yj4vnqf)
+
+<a href="https://luma.com/4yj4vnqf"><img src="https://images.lumacdn.com/uploads/cf/bd2899da-ee66-473e-b32f-93db7ef8f58b.png" width="560" alt="Level up your marketing for 2027 with Meta + Muse + Zapier"></a>
+
+- 📍 50 Hudson Yards, New York, NY · 2.9 mi · TECH
+- 👤 Lindsey Lopez · gratis, serve approvazione, 36 posti rimasti
+
+#### 17:30 · [Fall 2026 Flagship Cohort Demo Day | QUAY Acceleration](https://luma.com/jk1prv9x)
+
+<a href="https://luma.com/jk1prv9x"><img src="https://images.lumacdn.com/uploads/4u/85229b15-a33f-443f-a8a0-f9461b1c7b61.png" width="560" alt="Fall 2026 Flagship Cohort Demo Day | QUAY Acceleration"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 QUAY Acceleration, Pearl Cohen · gratis, serve approvazione, 113 posti rimasti
+
+### 🟧 Lunedì 14 dicembre
+
+#### 07:00 · [Fintech Run Club: Jingle Jog](https://luma.com/apmkl801)
+
+<a href="https://luma.com/apmkl801"><img src="https://images.unsplash.com/photo-1763950270216-cc3a7bde6aa8?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyOXx8d2ludGVyJTIwcnVufGVufDF8fHx8MTc5NTE5ODEzMHww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Fintech Run Club: Jingle Jog"></a>
+
+- 📍 Columbus Circle, New York, NY · 4.1 mi · TECH
+- 👤 Jillian Deveaux, Ilana Fass · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 20 novembre 2026, 06:51 · 5 nuovi
 
 ### 🟧 Domenica 22 novembre
