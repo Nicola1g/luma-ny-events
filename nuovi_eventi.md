@@ -1,5 +1,81 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 19 novembre 2026, 21:23 · 8 nuovi
+
+### 🟧 Martedì 24 novembre
+
+#### 18:30 · [Informal Proofs 007 | Maya Man, Ben Shirken & Eugene Jung](https://luma.com/lxvml4ib)
+
+<a href="https://luma.com/lxvml4ib"><img src="https://images.lumacdn.com/uploads/sm/4c70a87b-c5fb-490d-842e-cfb0d8d1267f.png" width="560" alt="Informal Proofs 007 | Maya Man, Ben Shirken &amp; Eugene Jung"></a>
+
+- 📍 Threes Brewing Greenpoint, Brooklyn, NY · 2.8 mi · AI
+- 👤 Ian Glover, James Hinton · gratis
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:00 · [AI AFTER: NYC Founders & Entrepreneurs Afterwork Hangout #9 @230 Fifth Rooftop (INDOOR)](https://luma.com/cv7pfsew)
+
+<a href="https://luma.com/cv7pfsew"><img src="https://images.lumacdn.com/uploads/1r/1832b8dd-dd32-4607-b97a-9071b7a195b1.png" width="560" alt="AI AFTER: NYC Founders &amp; Entrepreneurs Afterwork Hangout #9 @230 Fifth Rooftop (INDOOR)"></a>
+
+- 📍 230 Fifth Rooftop Bar, New York, NY · 2.3 mi · AI
+- 👤 Barcelona Digital Nomads · gratis
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 19:00 · [Open House at Fat Cat Fab Lab](https://luma.com/jqb7pbl8)
+
+<a href="https://luma.com/jqb7pbl8"><img src="https://images.lumacdn.com/uploads/lb/615767e9-1aa9-43ff-ace1-1557fc6a2e36.gif" width="560" alt="Open House at Fat Cat Fab Lab"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Fat Cat Fab Lab · gratis
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:30 · [Data and AI Beyond the Demo: An Executive Roundtable & Dinner](https://luma.com/dyuzk0e6)
+
+<a href="https://luma.com/dyuzk0e6"><img src="https://images.lumacdn.com/uploads/ga/b8a51e04-0047-42f4-b523-6b50f0e7507c.png" width="560" alt="Data and AI Beyond the Demo: An Executive Roundtable &amp; Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · AI
+- 👤 TiDB, powered by PingCAP, Philippe Felix, Ritika · gratis, serve approvazione
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:00 · [Future Self Series: Visualize Your 2027](https://luma.com/a6pgxe39)
+
+<a href="https://luma.com/a6pgxe39"><img src="https://images.lumacdn.com/uploads/vo/057e135f-d229-4226-b307-3e0747f077c3.png" width="560" alt="Future Self Series: Visualize Your 2027"></a>
+
+- 📍 Fabrik NYC, New York, NY · 0.7 mi · AI
+- 👤 Janel Abrahami, Fabrik NYC · gratis, 57 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 19:00 · [Executive Dinner : Leveraging AI Agents](https://luma.com/nyc-dinner-ai)
+
+<a href="https://luma.com/nyc-dinner-ai"><img src="https://images.unsplash.com/photo-1572402554573-3380b6197404?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxN3x8bmV3JTIweW9yayUyMGNpdHl8ZW58MHx8fHwxNzg3MDg2MDE0fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Executive Dinner : Leveraging AI Agents"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.6 mi · AI
+- 👤 Omar Ashraf, Ramón Muchacho (Stack AI) · gratis, serve approvazione, 13 posti rimasti
+
+### 🟧 Lunedì 14 dicembre
+
+#### 18:00 · [Creative Builders x Design Engineering Assembly](https://luma.com/0noy6xf1)
+
+<a href="https://luma.com/0noy6xf1"><img src="https://images.lumacdn.com/uploads/dw/4069e7ae-748c-498a-a1f9-dd29919f1d96.png" width="560" alt="Creative Builders x Design Engineering Assembly"></a>
+
+- 📍 Datadog, New York, NY · 3.1 mi · TECH
+- 👤 Natalya Shelburne, Doug DeMarco, Datadog · gratis, serve approvazione, 151 posti rimasti
+
+### 🟧 Venerdì 18 dicembre
+
+#### 17:00 · [Founders & Creators Year-End Gala Mixer- Where AI, Fashion & Capital Connect](https://luma.com/6z0qbegs)
+
+<a href="https://luma.com/6z0qbegs"><img src="https://images.lumacdn.com/uploads/mz/4a1407e6-9281-43fc-8577-57e2c69198bb.png" width="560" alt="Founders &amp; Creators Year-End Gala Mixer- Where AI, Fashion &amp; Capital Connect"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 Tony Henry, 99 YARDS, Lucia Liu · a pagamento, serve approvazione, 145 posti rimasti
+
+---
+
 ## 🟦 Controllo del 19 novembre 2026, 15:45 · 20 nuovi
 
 ### 🟧 Giovedì 19 novembre
