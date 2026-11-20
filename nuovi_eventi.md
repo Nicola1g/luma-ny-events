@@ -1,5 +1,52 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 20 novembre 2026, 06:51 · 5 nuovi
+
+### 🟧 Domenica 22 novembre
+
+#### 12:00 · [3D Printing 101 at Fat Cat Fab Lab](https://luma.com/0o2u3cy8)
+
+<a href="https://luma.com/0o2u3cy8"><img src="https://images.lumacdn.com/uploads/4e/53b6027d-8469-4f16-aa96-f4432808a149.jpg" width="560" alt="3D Printing 101 at Fat Cat Fab Lab"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Anevay · a pagamento, 2 posti rimasti
+
+### 🟧 Mercoledì 25 novembre
+
+#### 19:00 · [Home-cooked dinner for Builders](https://luma.com/7dsj7caf)
+
+<a href="https://luma.com/7dsj7caf"><img src="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-19.png" width="560" alt="Home-cooked dinner for Builders"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.0 mi · TECH
+- 👤 Pranav · gratis, serve approvazione
+
+### 🟧 Sabato 28 novembre
+
+#### 14:00 · [TQX: Living Alpha, Building Trading Agents That Learn](https://luma.com/k5dc3s5z)
+
+<a href="https://luma.com/k5dc3s5z"><img src="https://images.lumacdn.com/uploads/cr/ab70138d-e8d3-48a2-8cb4-746baed5aa35.png" width="560" alt="TQX: Living Alpha, Building Trading Agents That Learn"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 Joshua Tsou, Audrey Z, Mark Minnie · gratis, serve approvazione, 88 posti rimasti
+
+### 🟧 Martedì 15 dicembre
+
+#### 17:30 · [Ditch the Deck NYC: AI Show Not Tell](https://luma.com/rjy203mw)
+
+<a href="https://luma.com/rjy203mw"><img src="https://images.lumacdn.com/uploads/hz/51280a15-178d-4b9f-949f-51c72ea4241a.png" width="560" alt="Ditch the Deck NYC: AI Show Not Tell"></a>
+
+- 📍 Gunderson Dettmer, New York, NY · 2.6 mi · AI
+- 👤 Bella Pivo, Greg Raiz, Jess Lynch · gratis, serve approvazione, esaurito
+
+#### 18:30 · [END OF YEAR PARTY!](https://luma.com/jwkmuchc)
+
+<a href="https://luma.com/jwkmuchc"><img src="https://images.lumacdn.com/uploads/rg/c86cc3b0-6a6c-4769-ba52-528f189f951f.png" width="560" alt="END OF YEAR PARTY!"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.6 mi · TECH
+- 👤 La French Tech New York, Caroline Faucher Winter · a pagamento, serve approvazione, 167 posti rimasti
+
+---
+
 ## 🟦 Controllo del 19 novembre 2026, 21:23 · 8 nuovi
 
 ### 🟧 Martedì 24 novembre
