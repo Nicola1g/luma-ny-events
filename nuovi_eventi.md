@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 21 novembre 2026, 14:25 · 2 nuovi
+
+### 🟧 Martedì 8 dicembre
+
+#### 20:00 · [Citizen AI - AI Cafe](https://luma.com/hfm2dc6y)
+
+<a href="https://luma.com/hfm2dc6y"><img src="https://images.lumacdn.com/uploads/my/f740a8b0-8b0f-4121-8a63-70d627ee75e4.png" width="560" alt="Citizen AI - AI Cafe"></a>
+
+- 📍 Qahwah House - Broadway, New York, NY · 6.7 mi · AI
+- 👤 Cristian Capotescu · gratis
+
+### 🟧 Mercoledì 23 dicembre
+
+#### 18:00 · [Startup Pitch Events NYC: 5 Founders on Stage](https://luma.com/q30ow2q2)
+
+<a href="https://luma.com/q30ow2q2"><img src="https://images.lumacdn.com/uploads/qj/509ecea7-6705-45d1-9b05-12e70b8cd5b2.png" width="560" alt="Startup Pitch Events NYC: 5 Founders on Stage"></a>
+
+- 📍 American Whiskey - Midtown, New York, NY · 2.6 mi · TECH
+- 👤 Ascent Valley · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 20 novembre 2026, 21:25 · 7 nuovi
 
 ### 🟧 Lunedì 23 novembre
