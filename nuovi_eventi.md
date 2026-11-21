@@ -1,5 +1,72 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 20 novembre 2026, 21:25 · 7 nuovi
+
+### 🟧 Lunedì 23 novembre
+
+#### 18:30 · [Inside the Startup Engine](https://luma.com/p57kwq78)
+
+<a href="https://luma.com/p57kwq78"><img src="https://images.lumacdn.com/uploads/ij/b223c6e9-c7b4-4af3-b86b-8fcbc8fb9e08.png" width="560" alt="Inside the Startup Engine"></a>
+
+- 📍 NYU MakerSpace, Brooklyn, NY · 1.6 mi · TECH
+- 👤 Beatrix Boer, Tansin Taj, Janice L · gratis, serve approvazione
+
+### 🟧 Lunedì 30 novembre
+
+#### 14:00 · [One Product, Endless Possibilities: AI Video Training for Performance Marketers](https://luma.com/xbn4ato7)
+
+<a href="https://luma.com/xbn4ato7"><img src="https://images.lumacdn.com/uploads/07/a97d510f-018a-434b-a397-2d2c61f6cb0d.png" width="560" alt="One Product, Endless Possibilities: AI Video Training for Performance Marketers"></a>
+
+- 📍 45 Grand St, New York, NY · 0.7 mi · AI
+- 👤 Mariam Asmar, Daniil Karp, Laina · gratis, serve approvazione, 44 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 13:30 · [Tech@NYU x Databricks office tour](https://luma.com/io7kikx1)
+
+<a href="https://luma.com/io7kikx1"><img src="https://images.lumacdn.com/uploads/4p/ec61b6e8-47d0-433e-ba8e-2282756cff93.png" width="560" alt="Tech@NYU x Databricks office tour"></a>
+
+- 📍 5 Bryant Pk, New York, NY · 3.0 mi · TECH
+- 👤 Yoonchul Shin · gratis
+
+### 🟧 Giovedì 10 dicembre
+
+#### 18:00 · [Agents in Production: Demo Night](https://luma.com/plastic-qnmy)
+
+<a href="https://luma.com/plastic-qnmy"><img src="https://images.lumacdn.com/api-uploads/qq/adf16fe5-941e-4380-b6ec-5feb170fdcb5.jpg" width="560" alt="Agents in Production: Demo Night"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · AI
+- 👤 Marc, Lily Luo, David Nebinski · gratis, serve approvazione, 96 posti rimasti
+
+### 🟧 Lunedì 14 dicembre
+
+#### 18:00 · [Merry Shipmas · New York](https://luma.com/9t2p2jjs)
+
+<a href="https://luma.com/9t2p2jjs"><img src="https://images.lumacdn.com/uploads/gz/a4030aba-c412-44d0-9751-67b95559b115.jpg" width="560" alt="Merry Shipmas · New York"></a>
+
+- 📍 Fractal Tech, Brooklyn, NY · 3.1 mi · AI
+- 👤 NERDCONF, Fractal NYC · gratis
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 18:00 · [Agents After Hours: A Healthtech Holiday Happy Hour](https://luma.com/eic6lif8)
+
+<a href="https://luma.com/eic6lif8"><img src="https://images.lumacdn.com/uploads/d7/53c2675b-950f-4d2a-b8d8-50179c97ca84.png" width="560" alt="Agents After Hours: A Healthtech Holiday Happy Hour"></a>
+
+- 📍 Vin Sur Vingt Wine Bar - NOMAD, New York, NY · 2.3 mi · AI
+- 👤 Kelly, David Khaydatov · gratis, serve approvazione, 46 posti rimasti
+
+### 🟧 Lunedì 25 gennaio
+
+#### 16:30 · [SuperConnectors:Japan Pitch Night](https://luma.com/0xqwpt2l)
+
+<a href="https://luma.com/0xqwpt2l"><img src="https://images.lumacdn.com/uploads/e4/c3f51a3a-4c01-417e-9d9b-e8a0e9977096.png" width="560" alt="SuperConnectors:Japan Pitch Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.7 mi · TECH
+- 👤 organizzatore n/d · gratis, serve approvazione, 77 posti rimasti
+
+---
+
 ## 🟦 Controllo del 20 novembre 2026, 15:29 · 13 nuovi
 
 ### 🟧 Domenica 22 novembre
