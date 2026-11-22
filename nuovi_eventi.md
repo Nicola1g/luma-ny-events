@@ -1,5 +1,70 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 21 novembre 2026, 20:24 · 7 nuovi
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:00 · [TWC NYC — General Meeting (Dec 2026)](https://luma.com/actwl4bn)
+
+<a href="https://luma.com/actwl4bn"><img src="https://images.lumacdn.com/uploads/8s/a092a5ae-8321-4734-97ba-a2da6b349ded.png" width="560" alt="TWC NYC — General Meeting (Dec 2026)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.2 mi · TECH
+- 👤 Tech Workers Coalition NY, CUNY PIT Lab · gratis, 37 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 19:00 · [The Bet. End of Year Drinks](https://luma.com/s9vpxsfi)
+
+<a href="https://luma.com/s9vpxsfi"><img src="https://images.lumacdn.com/uploads/q6/84b005a0-7f04-4f3e-87a3-6054d378733c.png" width="560" alt="The Bet. End of Year Drinks"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 The Bet, Clara Le Cleï, Dannerys Peralta · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 09:00 · [\[NYC\] Bluehost AI Builder Tour, $30000 awards](https://luma.com/pwur767y)
+
+<a href="https://luma.com/pwur767y"><img src="https://images.lumacdn.com/uploads/tl/183b782d-6ec2-42f8-9a23-812de31f3784.png" width="560" alt="[NYC] Bluehost AI Builder Tour, $30000 awards"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 AICamp admin · gratis, 197 posti rimasti
+
+#### 19:00 · [KTN's Year-End Party: Secret Santa](https://luma.com/6kwt1ho2)
+
+<a href="https://luma.com/6kwt1ho2"><img src="https://images.lumacdn.com/uploads/cf/f35c2f4f-148f-4fda-842c-196d93d9b564.jpg" width="560" alt="KTN&#x27;s Year-End Party: Secret Santa"></a>
+
+- 📍 Walker Hotel Tribeca, New York, NY · 0.4 mi · TECH
+- 👤 KTN: Korean Tech Network · a pagamento, serve approvazione
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:30 · [PMAI: EOY Party](https://luma.com/pioneerai-nfi8)
+
+<a href="https://luma.com/pioneerai-nfi8"><img src="https://images.lumacdn.com/uploads/kj/e28a5bd5-f276-4d22-af55-07e025ec5208.jpg" width="560" alt="PMAI: EOY Party"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · AI
+- 👤 Jeffrey Hang, Nick Gu, Kitty Hu · a pagamento, serve approvazione
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 17:30 · [VAST & Tensormesh AI Infra Meetup](https://luma.com/tmq4cg5u)
+
+<a href="https://luma.com/tmq4cg5u"><img src="https://images.lumacdn.com/uploads/b1/e97ddd44-fdb5-466e-8069-06f57d8b53af.png" width="560" alt="VAST &amp; Tensormesh AI Infra Meetup"></a>
+
+- 📍 VAST Data, New York, NY · 2.9 mi · AI
+- 👤 VAST Data, Tensormesh · gratis, serve approvazione, 148 posti rimasti
+
+### 🟧 Venerdì 18 dicembre
+
+#### 17:00 · [Holiday Tech Happy Hour by Startup Grind](https://luma.com/rae1x2o6)
+
+<a href="https://luma.com/rae1x2o6"><img src="https://images.lumacdn.com/event-covers/qm/c71605f1-d6ca-49ae-b25c-4bb95f1f9dd0.png" width="560" alt="Holiday Tech Happy Hour by Startup Grind"></a>
+
+- 📍 Time Out Market Union Square, New York, New York · 1.7 mi · TECH
+- 👤 Joshua Ness · gratis
+
+---
+
 ## 🟦 Controllo del 21 novembre 2026, 14:25 · 2 nuovi
 
 ### 🟧 Martedì 8 dicembre
