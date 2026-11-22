@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 22 novembre 2026, 06:37 · 2 nuovi
+
+### 🟧 Lunedì 7 dicembre
+
+#### 18:00 · [Deepline GTM + AI Outcome Engineering Lightning Talks NYC - Speakers from Ramp, Rippling, Profound, Sequen, Cognition, OneGTM, Dust](https://luma.com/tnz8kiaa)
+
+<a href="https://luma.com/tnz8kiaa"><img src="https://images.lumacdn.com/api-uploads/f7/fba07498-9a9d-45b5-a4ee-a34a4a650e62.png" width="560" alt="Deepline GTM + AI Outcome Engineering Lightning Talks NYC - Speakers from Ramp, Rippling, Profound, Sequen, Cognition, OneGTM, Dust"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.3 mi · AI
+- 👤 Jai Toor · gratis, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 12:00 · [Most Useless UI Design Challenge](https://luma.com/v36niqmn)
+
+<a href="https://luma.com/v36niqmn"><img src="https://images.lumacdn.com/uploads/82/6a7ed16a-b824-4e29-8add-4e5a6a8e720d.png" width="560" alt="Most Useless UI Design Challenge"></a>
+
+- 📍 Fashion Institute of Technology, New York, NY · 2.4 mi · TECH
+- 👤 Kokona Akatsu · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 21 novembre 2026, 20:24 · 7 nuovi
 
 ### 🟧 Martedì 1 dicembre
