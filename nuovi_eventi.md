@@ -1,5 +1,63 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 22 novembre 2026, 14:48 · 6 nuovi
+
+### 🟧 Lunedì 23 novembre
+
+#### 18:30 · [Intro to Electronics - Soldering!](https://luma.com/9tmpki30)
+
+<a href="https://luma.com/9tmpki30"><img src="https://images.unsplash.com/photo-1640955785023-1854685dae05?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxMXx8ZWxlY3Ryb25pY3N8ZW58MHx8fHwxNzg5OTQ0MTYwfDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Intro to Electronics - Soldering!"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Sam S, Stewart Newfeld · gratis, 7 posti rimasti
+
+### 🟧 Domenica 29 novembre
+
+#### 13:00 · [Beginner Soldering Workshop: Electronics 101](https://luma.com/t4qfiuhp)
+
+<a href="https://luma.com/t4qfiuhp"><img src="https://images.lumacdn.com/uploads/eh/97ba374f-7440-4bc4-8d72-69ec1eb90df0.jpg" width="560" alt="Beginner Soldering Workshop: Electronics 101"></a>
+
+- 📍 660 Washington Ave apt 4r, Brooklyn, NY · 3.2 mi · TECH
+- 👤 olivia barr · a pagamento, esaurito
+
+### 🟧 Giovedì 3 dicembre
+
+#### 12:00 · [Nordic AI Luncheon At Cooley](https://luma.com/kmbj3xzh)
+
+<a href="https://luma.com/kmbj3xzh"><img src="https://images.lumacdn.com/uploads/y5/ab723b5f-b7b1-4606-86cc-3a33778b1d92.jpg" width="560" alt="Nordic AI Luncheon At Cooley"></a>
+
+- 📍 Cooley LLP, New York, NY · 2.9 mi · AI
+- 👤 Tero Kuittinen · gratis, serve approvazione, 27 posti rimasti
+
+### 🟧 Sabato 5 dicembre
+
+#### 14:00 · [Intro to Soldering & Electronics: Make a Mini Piano](https://luma.com/z3n13d77)
+
+<a href="https://luma.com/z3n13d77"><img src="https://images.lumacdn.com/uploads/uj/bf4a07c2-755e-4ecd-a736-4e5b2363ba6c.png" width="560" alt="Intro to Soldering &amp; Electronics: Make a Mini Piano"></a>
+
+- 📍 67 35th St, Brooklyn, NY · 3.9 mi · TECH
+- 👤 Desk Job · a pagamento, 5 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:30 · [Pepper Clinicians (and Friends!) Holiday Cheer](https://luma.com/fomclopl)
+
+<a href="https://luma.com/fomclopl"><img src="https://images.lumacdn.com/uploads/7c/c818969a-1451-45e3-9dd4-fe5e52271d93.png" width="560" alt="Pepper Clinicians (and Friends!) Holiday Cheer"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.7 mi · TECH
+- 👤 Cyrus Attia, M.D. · gratis, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 18:30 · [AI Demo Night #15 – Brought to you by TechUnited & BetterFutureLabs](https://luma.com/aidn-dec)
+
+<a href="https://luma.com/aidn-dec"><img src="https://images.lumacdn.com/uploads/qj/e9e6434b-9dad-4217-a93e-0bec442afa59.png" width="560" alt="AI Demo Night #15 – Brought to you by TechUnited &amp; BetterFutureLabs"></a>
+
+- 📍 Brown Rudnick LLP, New York, NY · 3.1 mi · AI
+- 👤 MJ Durkin, Jackie Anzaroot · a pagamento, 97 posti rimasti
+
+---
+
 ## 🟦 Controllo del 22 novembre 2026, 06:37 · 2 nuovi
 
 ### 🟧 Lunedì 7 dicembre
