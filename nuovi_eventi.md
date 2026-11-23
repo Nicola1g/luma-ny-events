@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 23 novembre 2026, 08:04 · 1 nuovi
+
+### 🟧 Giovedì 10 dicembre
+
+#### 20:30 · [Ship it ASAPLY](https://luma.com/x6nvtr2t)
+
+<a href="https://luma.com/x6nvtr2t"><img src="https://images.lumacdn.com/uploads/vk/85cd1449-590f-42a7-aff7-1d102b1258ce.png" width="560" alt="Ship it ASAPLY"></a>
+
+- 📍 1460 Broadway, New York, NY · 3.1 mi · TECH
+- 👤 Chaira Harder · gratis, serve approvazione, 14 posti rimasti
+
+---
+
 ## 🟦 Controllo del 22 novembre 2026, 20:48 · 6 nuovi
 
 ### 🟧 Lunedì 23 novembre
