@@ -1,5 +1,63 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 22 novembre 2026, 20:48 · 6 nuovi
+
+### 🟧 Lunedì 23 novembre
+
+#### 18:30 · [How The Internet Changed Us: Infocracy - Byung-Chul Han Reading Group](https://luma.com/zz0yobpw)
+
+<a href="https://luma.com/zz0yobpw"><img src="https://images.lumacdn.com/uploads/c0/3a7ebce9-f27b-4f8c-98db-dc513e55038f.png" width="560" alt="How The Internet Changed Us: Infocracy - Byung-Chul Han Reading Group"></a>
+
+- 📍 29 Nassau Ave, Brooklyn, NY · 2.8 mi · TECH
+- 👤 Lauren Harrington, Ellis · gratis
+
+### 🟧 Lunedì 30 novembre
+
+#### 19:00 · [Transit Techies #40: Game Night! | Ben Muschol (TransitGuessr), Vickram Peter (Subwhere.co), Sunny Ng (Subwaydle)](https://luma.com/transit-techies-40)
+
+<a href="https://luma.com/transit-techies-40"><img src="https://images.lumacdn.com/uploads/n4/814448cb-f007-4dc4-94ec-c674530a7e0b.png" width="560" alt="Transit Techies #40: Game Night! | Ben Muschol (TransitGuessr), Vickram Peter (Subwhere.co), Sunny Ng (Subwaydle)"></a>
+
+- 📍 370 Jay St, Brooklyn, NY · 1.7 mi · TECH
+- 👤 CUSP at NYU Tandon, Sunny Ng · gratis
+
+### 🟧 Giovedì 3 dicembre
+
+#### 17:00 · [AI in Payments: From Fraud Detection to Smarter Money Movement](https://luma.com/AIPayment)
+
+<a href="https://luma.com/AIPayment"><img src="https://images.lumacdn.com/uploads/uc/6643fdec-55af-4606-94a5-1ed7475d20dd.gif" width="560" alt="AI in Payments: From Fraud Detection to Smarter Money Movement"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 XDC Network, XDC Tech, DART Studio · gratis, serve approvazione, 107 posti rimasti
+
+### 🟧 Venerdì 11 dicembre
+
+#### 10:00 · [Oversight - The Use of Artificial Intelligence in Public Health and Healthcare](https://luma.com/c940ukdk)
+
+<a href="https://luma.com/c940ukdk"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw0fHxob3NwaXRhbHxlbnwxfHx8fDE3OTUwMjIwNDR8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Oversight - The Use of Artificial Intelligence in Public Health and Healthcare"></a>
+
+- 📍 250 Broadway 8th floor, New York, NY · 0.1 mi · AI
+- 👤 Megan Lagerquist · gratis
+
+### 🟧 Sabato 12 dicembre
+
+#### 13:00 · [Soft Landing: Career Visions & Connections for the New Year](https://luma.com/4dbeoike)
+
+<a href="https://luma.com/4dbeoike"><img src="https://images.lumacdn.com/uploads/ne/2148cf35-2acf-48e6-befa-a9f4eab78ac0.jpg" width="560" alt="Soft Landing: Career Visions &amp; Connections for the New Year"></a>
+
+- 📍 Chelsea, New York, NY · 2.3 mi · TECH
+- 👤 soft landing nyc · gratis, serve approvazione
+
+### 🟧 Lunedì 14 dicembre
+
+#### 19:00 · [After Hours at No More](https://luma.com/ishaans-4qnc)
+
+<a href="https://luma.com/ishaans-4qnc"><img src="https://images.lumacdn.com/uploads/xw/a7982ef5-6c05-4e03-988d-03ba9a713cf7.png" width="560" alt="After Hours at No More"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.6 mi · TECH
+- 👤 Ishaan Das, No More Cafe Nogueira · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 22 novembre 2026, 14:48 · 6 nuovi
 
 ### 🟧 Lunedì 23 novembre
