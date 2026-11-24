@@ -1,5 +1,223 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 23 novembre 2026, 21:17 · 26 nuovi
+
+### 🟧 Lunedì 30 novembre
+
+#### 00:00 · [Santai Hackathon #1](https://luma.com/76s0u4sl)
+
+<a href="https://luma.com/76s0u4sl"><img src="https://images.lumacdn.com/uploads/iq/4d69246c-608b-4591-8390-c5e8d87e65e5.png" width="560" alt="Santai Hackathon #1"></a>
+
+- 📍 377 Broadway, New York, NY · 0.4 mi · AI
+- 👤 Jay Mudholkar · gratis
+
+#### 17:00 · [PIT Stop! Celebration](https://luma.com/9n06ksn0)
+
+<a href="https://luma.com/9n06ksn0"><img src="https://images.lumacdn.com/uploads/zq/720abb57-0fa1-4838-9603-ad318444d4ad.png" width="560" alt="PIT Stop! Celebration"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · TECH
+- 👤 ashley, CUNY PIT Lab · gratis, 87 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 18:00 · [Coram AI Holiday Drinks](https://luma.com/ae6heyoa)
+
+<a href="https://luma.com/ae6heyoa"><img src="https://images.lumacdn.com/uploads/yr/ed95f80b-2a6f-459e-84b2-17be47f78f75.jpg" width="560" alt="Coram AI Holiday Drinks"></a>
+
+- 📍 Ace Hotel New York, New York, NY · 2.5 mi · TECH
+- 👤 Grace Tashie-Lewis · gratis, serve approvazione, 32 posti rimasti
+
+#### 18:00 · [Kana Agentic Marketers Dinner](https://luma.com/tax6ekpg)
+
+<a href="https://luma.com/tax6ekpg"><img src="https://images.lumacdn.com/uploads/0a/5a1e7575-cdb8-4fe2-a281-659154197f45.png" width="560" alt="Kana Agentic Marketers Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · AI
+- 👤 Kana Marketing · gratis, serve approvazione, 60 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 17:00 · [Newark Tech Holiday Party](https://luma.com/95o9m2qt)
+
+<a href="https://luma.com/95o9m2qt"><img src="https://images.lumacdn.com/uploads/xl/adf110c8-d21c-4482-8692-4fe674b51d92.png" width="560" alt="Newark Tech Holiday Party"></a>
+
+- 📍 Newark Local Beer, Newark, New Jersey · 8.8 mi · TECH
+- 👤 Audible, Audible - Ashlee, MJ Durkin · gratis, 245 posti rimasti
+
+#### 17:00 · [Cocktails and the new Salesforce | New York](https://luma.com/pxwucgtd)
+
+<a href="https://luma.com/pxwucgtd"><img src="https://images.lumacdn.com/uploads/9v/7f836b43-992f-426d-b740-189e08e17214.png" width="560" alt="Cocktails and the new Salesforce | New York"></a>
+
+- 📍 Javits Center, New York, NY · 3.1 mi · AI
+- 👤 Kristin Nowzek, Andrei Golukhov · gratis, serve approvazione
+
+#### 17:00 · [Learn from Women in AI's Hottest New Roles at Frontier Labs: FDE & AI Architect](https://luma.com/audacious-fde-ai)
+
+<a href="https://luma.com/audacious-fde-ai"><img src="https://images.lumacdn.com/uploads/9g/df38ff06-ad80-42f5-a017-3ee1befb7c3d.png" width="560" alt="Learn from Women in AI&#x27;s Hottest New Roles at Frontier Labs: FDE &amp; AI Architect"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · AI
+- 👤 Team @ AudaciousAF, Samantha Provenza, Paige Kehoe · gratis, serve approvazione, 196 posti rimasti
+
+#### 18:00 · [NYC AI Demos #13: Unicorns](https://luma.com/nyc13)
+
+<a href="https://luma.com/nyc13"><img src="https://images.lumacdn.com/uploads/ct/925d3879-c210-44a2-a3b3-bac02de5ece3.png" width="560" alt="NYC AI Demos #13: Unicorns"></a>
+
+- 📍 The Refinery at Domino Offices, Brooklyn, NY · 2.0 mi · AI
+- 👤 Kyle Bhiro, Tech NYC, Two Trees · gratis, serve approvazione
+
+### 🟧 Venerdì 4 dicembre
+
+#### 16:00 · [Early Biotech Playbook: Fireside Chat with Medicilon](https://luma.com/tfa6t90v)
+
+<a href="https://luma.com/tfa6t90v"><img src="https://images.lumacdn.com/uploads/ef/ef04f452-42d7-4b5f-bc84-1a13491ca6d1.png" width="560" alt="Early Biotech Playbook: Fireside Chat with Medicilon"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · TECH
+- 👤 Nucleate HQ, Nucleate NY · gratis, serve approvazione, 34 posti rimasti
+
+### 🟧 Lunedì 7 dicembre
+
+#### 10:00 · [AI + Robotics Hack @ Bergen](https://luma.com/bergen-robotics-hack)
+
+<a href="https://luma.com/bergen-robotics-hack"><img src="https://images.lumacdn.com/uploads/sa/9aa3007f-8d79-4b37-8ece-1030dc287441.png" width="560" alt="AI + Robotics Hack @ Bergen"></a>
+
+- 📍 Paramus, NJ (indirizzo visibile solo agli iscritti) · 16.9 mi · AI
+- 👤 Michael Raspuzzi, Tyler Rydell, Assemblyman Chris Tully · gratis, serve approvazione, 45 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 14:00 · [Anthropic + TikTok + Zapier IRL Event](https://luma.com/lg3fgzkf)
+
+<a href="https://luma.com/lg3fgzkf"><img src="https://images.lumacdn.com/uploads/iw/6a6774c2-9bf6-4f29-8206-5c15e879c304.png" width="560" alt="Anthropic + TikTok + Zapier IRL Event"></a>
+
+- 📍 151 W 42nd St, New York, NY · 3.2 mi · AI
+- 👤 Lindsey Lopez · gratis, serve approvazione, 36 posti rimasti
+
+#### 17:30 · [Atlassian for Startups Demo Night — New York City](https://luma.com/cqpnjuta)
+
+<a href="https://luma.com/cqpnjuta"><img src="https://images.lumacdn.com/uploads/u6/7c2deb4e-0127-4c80-9c69-3bd494af400c.png" width="560" alt="Atlassian for Startups Demo Night — New York City"></a>
+
+- 📍 888 Broadway, New York, NY · 2.0 mi · AI
+- 👤 Kelly Chan · gratis, serve approvazione
+
+#### 18:00 · [NYC Pitch Night: Applied AI](https://luma.com/uejvnrij)
+
+<a href="https://luma.com/uejvnrij"><img src="https://images.lumacdn.com/uploads/1o/d5920001-91df-4687-83a5-fc6bbf69f75a.jpg" width="560" alt="NYC Pitch Night: Applied AI"></a>
+
+- 📍 Project Farmhouse, New York, NY · 1.7 mi · AI
+- 👤 Swissnex in Boston and New York, C10 Labs, Anne Blum · gratis, serve approvazione, 134 posti rimasti
+
+#### 18:00 · [Putting Computational Molecular Design on the Critical Path as the Prelude to a Revolution](https://luma.com/nyagim-x8b5)
+
+<a href="https://luma.com/nyagim-x8b5"><img src="https://images.lumacdn.com/uploads/63/0c6d6c80-8eb8-4631-8d16-9e2879ba1cc8.png" width="560" alt="Putting Computational Molecular Design on the Critical Path as the Prelude to a Revolution"></a>
+
+- 📍 Schrödinger, New York, NY · 3.3 mi · AI
+- 👤 Jacob Robson Tull, Sarah Sirin · gratis, serve approvazione, 77 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:30 · [After the Demo: NYC Data & AI Builders Happy Hour](https://luma.com/8yn991bq)
+
+<a href="https://luma.com/8yn991bq"><img src="https://images.lumacdn.com/uploads/9l/0e3273bb-9d37-4b85-9a6f-667e566ff099.webp" width="560" alt="After the Demo: NYC Data &amp; AI Builders Happy Hour"></a>
+
+- 📍 The Bronx Brewery & Hudson Yards Kitchen, New York, NY · 2.8 mi · AI
+- 👤 TiDB, powered by PingCAP, Ritika, Philippe Felix · gratis, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 19:00 · [THE COLLECTIVE: Annual Black Tie Gala](https://luma.com/the-278c)
+
+<a href="https://luma.com/the-278c"><img src="https://images.lumacdn.com/uploads/5v/0166124a-06b0-4325-95ec-69db366c40ab.png" width="560" alt="THE COLLECTIVE: Annual Black Tie Gala"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 Jonas W, Claira Janover, Brian Kim-Koutsis · a pagamento, serve approvazione
+
+### 🟧 Venerdì 11 dicembre
+
+#### 10:00 · [The AI Briefing by Startup Grind: Getting AI Through Legal & Risk Review](https://luma.com/g6srsb8f)
+
+<a href="https://luma.com/g6srsb8f"><img src="https://images.lumacdn.com/uploads/uh/8095e435-1ed0-47c2-b894-bf2d7c85cf52.png" width="560" alt="The AI Briefing by Startup Grind: Getting AI Through Legal &amp; Risk Review"></a>
+
+- 📍 Civic Hall, New York, NY · 1.7 mi · AI
+- 👤 Joshua Ness · gratis
+
+### 🟧 Martedì 15 dicembre
+
+#### 18:00 · [AI Circle x EPAM | NeurIPS Download Happy Hour + Private Dinner](https://luma.com/ai-kwvs)
+
+<a href="https://luma.com/ai-kwvs"><img src="https://images.lumacdn.com/uploads/dm/e669cea8-31d0-4971-a653-fdce85317ab3.jpg" width="560" alt="AI Circle x EPAM | NeurIPS Download Happy Hour + Private Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Gabrielle Halady, Albert - Founder of AI Circle, Shahed Serajuddin · gratis, serve approvazione, 32 posti rimasti
+
+#### 18:00 · [AI CIRCLE X EPAM | Signal & Noise: Downtown NYC Gallery Night for AI Researchers](https://luma.com/ai-u3on)
+
+<a href="https://luma.com/ai-u3on"><img src="https://images.lumacdn.com/uploads/rt/763957fa-9eaf-4f67-9ac9-30c311768098.png" width="560" alt="AI CIRCLE X EPAM | Signal &amp; Noise: Downtown NYC Gallery Night for AI Researchers"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Gabrielle Halady, Albert - Founder of AI Circle, Ken Morimoto · gratis, serve approvazione, 60 posti rimasti
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 17:30 · [RL Meetup- NYC](https://luma.com/anyscale-zykf)
+
+<a href="https://luma.com/anyscale-zykf"><img src="https://images.lumacdn.com/uploads/rj/1e6fa12b-f9f0-47c0-be7a-332b7bd6d258.png" width="560" alt="RL Meetup- NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · AI
+- 👤 Colette Tay, Datadog · gratis, 92 posti rimasti
+
+#### 18:30 · [Sweater Weather GTM 🎄](https://luma.com/dkrwh60a)
+
+<a href="https://luma.com/dkrwh60a"><img src="https://images.lumacdn.com/uploads/qw/3f8ab67b-8fdc-4ee6-86e8-03ec4573e4aa.png" width="560" alt="Sweater Weather GTM 🎄"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.4 mi · TECH
+- 👤 Arvi Carkanji, Hunter Weinsheink, Sivan Michaeli Roimi · gratis, serve approvazione, 67 posti rimasti
+
+### 🟧 Martedì 22 dicembre
+
+#### 18:00 · [Founders Holiday Mixer (w/ The AI Collective)](https://luma.com/aic-ny-12-22)
+
+<a href="https://luma.com/aic-ny-12-22"><img src="https://images.lumacdn.com/api-uploads/30/6c0f73e6-47f8-48c3-9999-c5ce7e991a5d.png" width="560" alt="Founders Holiday Mixer (w/ The AI Collective)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · AI
+- 👤 The AI Collective, Jenny Ge @ Syndicat, Jonathan K · gratis, serve approvazione, 75 posti rimasti
+
+### 🟧 Giovedì 7 gennaio
+
+#### 13:00 · [APM Interviews 101: Product Teardown](https://luma.com/sps-jan2027)
+
+<a href="https://luma.com/sps-jan2027"><img src="https://images.lumacdn.com/uploads/9w/729be728-6f09-47e3-8cdc-4d12cfd440a7.png" width="560" alt="APM Interviews 101: Product Teardown"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · TECH
+- 👤 Skyler Basco, Fabrik NYC · a pagamento, serve approvazione, 47 posti rimasti
+
+### 🟧 Mercoledì 13 gennaio
+
+#### 18:00 · [The Debug Table: Build Night + Claude MCP Demo](https://luma.com/1v66yhh0)
+
+<a href="https://luma.com/1v66yhh0"><img src="https://images.lumacdn.com/uploads/oh/94bd8f69-5f3f-463b-b078-3ab14727f8b9.jpg" width="560" alt="The Debug Table: Build Night + Claude MCP Demo"></a>
+
+- 📍 Whole Foods Market, New York, NY · 2.4 mi · TECH
+- 👤 Maria Campbell · gratis, 4 posti rimasti
+
+### 🟧 Martedì 19 gennaio
+
+#### 12:00 · [CTO Craft Mixers: New York](https://luma.com/78vw9ah5)
+
+<a href="https://luma.com/78vw9ah5"><img src="https://images.lumacdn.com/uploads/3s/123cc893-e679-4044-bb94-4d2d7f19173c.png" width="560" alt="CTO Craft Mixers: New York"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · AI
+- 👤 CTO Craft, Sergey Tsyba · gratis, serve approvazione, 32 posti rimasti
+
+### 🟧 Domenica 6 giugno
+
+#### 17:00 · [Tech Pizza Party NYC](https://luma.com/h22dnme3)
+
+<a href="https://luma.com/h22dnme3"><img src="https://images.lumacdn.com/gallery-images/8y/a2e0515c-2303-44a3-b46b-81834d47a71d" width="560" alt="Tech Pizza Party NYC"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 Crazy Startup Guy, Technology Founders of America · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 23 novembre 2026, 08:04 · 1 nuovi
 
 ### 🟧 Giovedì 10 dicembre
