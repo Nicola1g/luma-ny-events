@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 24 novembre 2026, 08:53 · 3 nuovi
+
+### 🟧 Sabato 5 dicembre
+
+#### 13:00 · [AI Kickback](https://luma.com/07jvms0b)
+
+<a href="https://luma.com/07jvms0b"><img src="https://images.lumacdn.com/uploads/by/12ba0a7a-e4bc-4008-829c-b81926e2b0d1.jpg" width="560" alt="AI Kickback"></a>
+
+- 📍 Moxy NYC Times Square, New York, NY · 2.9 mi · AI
+- 👤 Leonzo Vargas, Brian "Berg" Carson · gratis, 22 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 19:00 · [Irreplaceable Creatives x Good Neighbors Dinner](https://luma.com/qtt1ccsy)
+
+<a href="https://luma.com/qtt1ccsy"><img src="https://images.lumacdn.com/uploads/7a/0610c39f-ff79-47dc-bd9e-26056f3ad486.png" width="560" alt="Irreplaceable Creatives x Good Neighbors Dinner"></a>
+
+- 📍 Il Fiorista, New York, NY · 2.3 mi · TECH
+- 👤 Jeremy Ornstein, Shaina Zafar · gratis
+
+### 🟧 Sabato 12 dicembre
+
+#### 11:00 · [Work & Brew App Celebration: Coworking Session x Speakeasy](https://luma.com/7rdn607g)
+
+<a href="https://luma.com/7rdn607g"><img src="https://images.lumacdn.com/uploads/0z/520ddf1a-bb35-4d2b-ab09-8a54f5d9e271.png" width="560" alt="Work &amp; Brew App Celebration: Coworking Session x Speakeasy"></a>
+
+- 📍 Cafè Lakay, Brooklyn, NY · 6.6 mi · TECH
+- 👤 Work & Brew · gratis, 32 posti rimasti
+
+---
+
 ## 🟦 Controllo del 23 novembre 2026, 21:17 · 26 nuovi
 
 ### 🟧 Lunedì 30 novembre
