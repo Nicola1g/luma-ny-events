@@ -1,5 +1,155 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 24 novembre 2026, 18:56 · 18 nuovi
+
+### 🟧 Domenica 29 novembre
+
+#### 12:00 · [AI, NY, and Our Future | RAD Collective Workshop](https://luma.com/ue8p3927)
+
+<a href="https://luma.com/ue8p3927"><img src="https://images.lumacdn.com/uploads/7x/8519a68d-32be-4dfa-a435-0a88bb54ccc1.png" width="560" alt="AI, NY, and Our Future | RAD Collective Workshop"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · AI
+- 👤 Bryce Rogers · gratis
+
+### 🟧 Lunedì 30 novembre
+
+#### 20:00 · [AIC Voice at NYU — Students, AI & the Future of Learning (Session 1)](https://luma.com/gm9z5r95)
+
+<a href="https://luma.com/gm9z5r95"><img src="https://images.lumacdn.com/uploads/c0/12d8cfc8-4178-4627-8b02-77b961738be3.png" width="560" alt="AIC Voice at NYU — Students, AI &amp; the Future of Learning (Session 1)"></a>
+
+- 📍 Elmer Holmes Bobst Library, New York, NY · 1.2 mi · AI
+- 👤 Rhea · gratis, serve approvazione, 5 posti rimasti
+
+### 🟧 Martedì 1 dicembre
+
+#### 19:00 · [Happy Hour @ Mercor NYC](https://luma.com/zjqitfkm)
+
+<a href="https://luma.com/zjqitfkm"><img src="https://images.lumacdn.com/uploads/k1/1e3a0ad0-4d87-4a6b-bf88-5684ae6136d0.png" width="560" alt="Happy Hour @ Mercor NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.3 mi · AI
+- 👤 Mercor · gratis, serve approvazione, 38 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 14:00 · [Claude SMB Workshop with Fine Line Consultants - New York](https://luma.com/hm5xow49)
+
+<a href="https://luma.com/hm5xow49"><img src="https://images.lumacdn.com/uploads/dv/29073328-6cfd-4455-8c68-cd57dcafd7f2.jpg" width="560" alt="Claude SMB Workshop with Fine Line Consultants - New York"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · AI
+- 👤 Saad Bin Tariq · gratis, serve approvazione, 54 posti rimasti
+
+#### 16:00 · [*in spite of*- with Mark Hurst](https://luma.com/nz69cxqq)
+
+<a href="https://luma.com/nz69cxqq"><img src="https://images.lumacdn.com/uploads/a2/baf9aa68-4a7f-4dc4-835b-c1b1caaa7a10.jpg" width="560" alt="*in spite of*- with Mark Hurst"></a>
+
+- 📍 SVA MFA Interaction Design, New York, NY · 2.1 mi · TECH
+- 👤 SVA MFA Interaction Design · gratis, 47 posti rimasti
+
+#### 16:00 · [Latent Space Social](https://luma.com/jth3xjd7)
+
+<a href="https://luma.com/jth3xjd7"><img src="https://images.lumacdn.com/uploads/xm/717a7990-d4a9-46af-b494-db3f6d9308c4.jpg" width="560" alt="Latent Space Social"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.6 mi · AI
+- 👤 [ LSC ], Hsing-Hsing Li, Michael Smith · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 08:00 · [Climate Coffee NYC](https://luma.com/x70yztid)
+
+<a href="https://luma.com/x70yztid"><img src="https://images.lumacdn.com/event-covers/kr/393bce44-b262-497c-a8fc-4a84c493fc99.jpg" width="560" alt="Climate Coffee NYC"></a>
+
+- 📍 Café-Flor / Bar 21, New York, New York · 2.2 mi · TECH
+- 👤 Isabella Aouad Arelle, Thomas Gautier · gratis, serve approvazione, 57 posti rimasti
+
+#### 10:00 · [The Warehouse: Winter Edition](https://luma.com/c54iihd7)
+
+<a href="https://luma.com/c54iihd7"><img src="https://images.lumacdn.com/uploads/7j/c03f8250-0eb8-46aa-b191-e45c809896e1.png" width="560" alt="The Warehouse: Winter Edition"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Celia Davis, Dominic Smith, Yiting Liu · a pagamento, serve approvazione
+
+#### 17:00 · [Agents of Risk: Insurance AI Build & Pitch](https://luma.com/x3zis13e)
+
+<a href="https://luma.com/x3zis13e"><img src="https://images.lumacdn.com/uploads/tv/e07644ed-bcb5-42e9-8a06-a58cf8b3ac91.png" width="560" alt="Agents of Risk: Insurance AI Build &amp; Pitch"></a>
+
+- 📍 Fabrik DUMBO, Brooklyn, NY · 1.2 mi · AI
+- 👤 Christopher Martinez, Arun Prasad, Tavily Events · gratis, serve approvazione
+
+#### 18:00 · [SheXTech NYC - Find your circle](https://luma.com/fu0erd2h)
+
+<a href="https://luma.com/fu0erd2h"><img src="https://images.lumacdn.com/uploads/ve/7173beff-d1dd-4bbb-a047-d17487a24b02.png" width="560" alt="SheXTech NYC - Find your circle"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.5 mi · AI
+- 👤 Sai Jahnavi G, Ishani · gratis, serve approvazione, esaurito
+
+#### 18:00 · [The Real Cost of AI: Lessons from Teams Running It at Scale](https://luma.com/21l5tw57)
+
+<a href="https://luma.com/21l5tw57"><img src="https://images.lumacdn.com/uploads/py/3a1aa571-db1e-4902-ac6f-99d88360ca52.png" width="560" alt="The Real Cost of AI: Lessons from Teams Running It at Scale"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 Asaf Wolff, Eyal Gurevich · gratis, serve approvazione, 79 posti rimasti
+
+### 🟧 Lunedì 7 dicembre
+
+#### 08:00 · [Co-working w/ Creatives + Capsule](https://luma.com/nyccowork1226)
+
+<a href="https://luma.com/nyccowork1226"><img src="https://images.lumacdn.com/uploads/kc/5ff232d7-1d87-47f0-8fd9-a964b22104d9.jpg" width="560" alt="Co-working w/ Creatives + Capsule"></a>
+
+- 📍 The Malin NoMad, New York, NY · 2.4 mi · TECH
+- 👤 Diana K, Whitney McDonald · gratis, serve approvazione, 41 posti rimasti
+
+#### 18:00 · [The Shortlist: December Founder Showcase](https://luma.com/shortlistdecember)
+
+<a href="https://luma.com/shortlistdecember"><img src="https://images.lumacdn.com/uploads/g9/d5d28703-e064-4896-9ad7-3da4d13340a9.jpg" width="560" alt="The Shortlist: December Founder Showcase"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Ivor Stratford, Lauren Stein · gratis, serve approvazione, 221 posti rimasti
+
+#### 18:00 · [When Agents Run the Company: The Rise of the Autonomous Firm](https://luma.com/48nsr2lg)
+
+<a href="https://luma.com/48nsr2lg"><img src="https://images.lumacdn.com/uploads/wb/15c378d3-ad7c-4688-b948-3426f8f1d46a.png" width="560" alt="When Agents Run the Company: The Rise of the Autonomous Firm"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 NYU Stern Fubon Center · gratis
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:00 · [The Ugly Side of Moving Your Startup to NYC](https://luma.com/uglytalk-mjsk)
+
+<a href="https://luma.com/uglytalk-mjsk"><img src="https://images.lumacdn.com/api-uploads/6e/4faeb593-b423-4ca1-95a9-733929fe6109.jpg" width="560" alt="The Ugly Side of Moving Your Startup to NYC"></a>
+
+- 📍 1270 6th Ave, New York, NY · 3.5 mi · TECH
+- 👤 Ugly Talk HQ, Christopher Martinez, Rafa Barroso · gratis, serve approvazione
+
+### 🟧 Venerdì 18 dicembre
+
+#### 09:00 · [RoboTax TechWalk | NYC, 12/18](https://luma.com/inj8rzcd)
+
+<a href="https://luma.com/inj8rzcd"><img src="https://images.lumacdn.com/uploads/bh/55dae1b5-5f02-4def-b6ba-276f13690fa4.png" width="560" alt="RoboTax TechWalk | NYC, 12/18"></a>
+
+- 📍 Central Park, New York, New York · 5.3 mi · TECH
+- 👤 Christine Farrier Rosemin, Caroline Gomes, Ben Bartolone · gratis
+
+### 🟧 Martedì 5 gennaio
+
+#### 18:30 · [Spirituality x AI: Volume 1](https://luma.com/spn5d3bh)
+
+<a href="https://luma.com/spn5d3bh"><img src="https://images.lumacdn.com/uploads/co/781ee7ed-7fc1-4d16-be1b-3d4fc2543c73.png" width="560" alt="Spirituality x AI: Volume 1"></a>
+
+- 📍 Lower Manhattan, New York, NY · 0.6 mi · AI
+- 👤 Sonia · gratis, serve approvazione, 27 posti rimasti
+
+### 🟧 Martedì 9 marzo
+
+#### 18:00 · [Startup Pitch & Networking in NYC Manhattan](https://luma.com/wfvmzyac)
+
+<a href="https://luma.com/wfvmzyac"><img src="https://images.lumacdn.com/api-uploads/vz/6256a5a0-9fd3-48ea-9015-575a4be6b919" width="560" alt="Startup Pitch &amp; Networking in NYC Manhattan"></a>
+
+- 📍 Whiskey Cellar NYC, New York, NY · 1.4 mi · TECH
+- 👤 Startup Valley · gratis, serve approvazione, 116 posti rimasti
+
+---
+
 ## 🟦 Controllo del 24 novembre 2026, 08:53 · 3 nuovi
 
 ### 🟧 Sabato 5 dicembre
