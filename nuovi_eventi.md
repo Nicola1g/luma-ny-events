@@ -1,5 +1,52 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 25 novembre 2026, 03:46 · 5 nuovi
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:45 · [Meet the team investing up to $250K per startup: NYC founders happy hour](https://luma.com/elev-emm2)
+
+<a href="https://luma.com/elev-emm2"><img src="https://images.lumacdn.com/uploads/pe/92006fb8-4735-4416-8f87-3107843f8eef.png" width="560" alt="Meet the team investing up to $250K per startup: NYC founders happy hour"></a>
+
+- 📍 307 W 38th St #1505, New York, NY · 3.0 mi · TECH
+- 👤 Elev X! by NEC X · gratis, 97 posti rimasti
+
+#### 19:00 · [NYCFC Founders Dinner with Rho: 2nd Edition](https://luma.com/ohgvwfbx)
+
+<a href="https://luma.com/ohgvwfbx"><img src="https://images.lumacdn.com/uploads/1o/6176c18d-99b9-431a-9fa4-3853cba20c0a.png" width="560" alt="NYCFC Founders Dinner with Rho: 2nd Edition"></a>
+
+- 📍 Fushimi Times Square, New York, NY · 3.3 mi · TECH
+- 👤 Aakash Shah (NYC Founders Club), Pilar Pheffer, Drew Parten · gratis, serve approvazione, 11 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 18:00 · [Verified NYC · Formal Verification at AWS: Proofs in Production](https://luma.com/kck2i4to)
+
+<a href="https://luma.com/kck2i4to"><img src="https://images.lumacdn.com/gallery-images/87/0b766ae1-14a6-4eae-925f-75e0515c671f.png" width="560" alt="Verified NYC · Formal Verification at AWS: Proofs in Production"></a>
+
+- 📍 Warren Weaver Hall (CIWW), New York, NY · 1.2 mi · TECH
+- 👤 Marios Georgiou · gratis, 37 posti rimasti
+
+### 🟧 Giovedì 21 gennaio
+
+#### 18:30 · [Data Salon, January 2027](https://luma.com/ixm3kouw)
+
+<a href="https://luma.com/ixm3kouw"><img src="https://images.lumacdn.com/uploads/1j/09accc96-c8a1-4a5c-b90c-404eac11300b.png" width="560" alt="Data Salon, January 2027"></a>
+
+- 📍 Fractal Tech, Brooklyn, NY · 3.1 mi · TECH
+- 👤 Akpanoluo Etteh, Fractal NYC · gratis, 96 posti rimasti
+
+### 🟧 Mercoledì 17 febbraio
+
+#### 17:30 · [Beyond the Backtest: AI, Trading Strategies & the Research Behind Them](https://luma.com/cxxh1whp)
+
+<a href="https://luma.com/cxxh1whp"><img src="https://images.lumacdn.com/uploads/yx/d991b24d-3f0e-4747-8604-0ece65e0b8b1.png" width="560" alt="Beyond the Backtest: AI, Trading Strategies &amp; the Research Behind Them"></a>
+
+- 📍 Community Classrooms at Pier 57, New York, NY · 2.1 mi · AI
+- 👤 AI Velocity Trading · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 24 novembre 2026, 18:56 · 18 nuovi
 
 ### 🟧 Domenica 29 novembre
