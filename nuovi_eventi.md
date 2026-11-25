@@ -1,5 +1,118 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 25 novembre 2026, 14:23 · 13 nuovi
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:00 · [Tech Social Tuesdays](https://luma.com/dybvmd0e)
+
+<a href="https://luma.com/dybvmd0e"><img src="https://images.lumacdn.com/uploads/fr/353718ec-3461-445d-b36f-1296dc2b27f4.png" width="560" alt="Tech Social Tuesdays"></a>
+
+- 📍 326 W 37th St, New York, NY · 3.0 mi · TECH
+- 👤 Tech Social Mixer · gratis, 144 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 09:00 · [Finance, Funding & the Future, Presented by KPMG & Corgi](https://luma.com/corginyc-hzy8)
+
+<a href="https://luma.com/corginyc-hzy8"><img src="https://images.lumacdn.com/uploads/3e/cf4a5c3d-ae2e-4fe9-bd0e-a309566cdc89.png" width="560" alt="Finance, Funding &amp; the Future, Presented by KPMG &amp; Corgi"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · TECH
+- 👤 Maddie, Bradley, jamie · gratis, serve approvazione, 42 posti rimasti
+
+#### 18:00 · [Ukrainian Tech Meetup v.23](https://luma.com/ty13bwb4)
+
+<a href="https://luma.com/ty13bwb4"><img src="https://images.lumacdn.com/uploads/e8/242ff6c8-6c41-4e26-b5ae-5b68a9f6abba.png" width="560" alt="Ukrainian Tech Meetup v.23"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · TECH
+- 👤 Olesia Kvasnetska, Andrii Chornous, Kostiantyn Diug · gratis, serve approvazione
+
+#### 18:30 · [Omnea X Insight Partners -Analyst to Operator](https://luma.com/bwsfyou3)
+
+<a href="https://luma.com/bwsfyou3"><img src="https://images.lumacdn.com/uploads/m9/ae6db415-82e3-4de6-a867-83e0c77f2869.png" width="560" alt="Omnea X Insight Partners -Analyst to Operator"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 Omnea · gratis, serve approvazione, 35 posti rimasti
+
+### 🟧 Lunedì 7 dicembre
+
+#### 18:00 · [Lift While We Climb - The Capital Shaping the Future](https://luma.com/5d746qvx)
+
+<a href="https://luma.com/5d746qvx"><img src="https://images.lumacdn.com/uploads/8x/e9072d82-e351-4cd3-9298-dd3821d92346.png" width="560" alt="Lift While We Climb - The Capital Shaping the Future"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 Jeremy Cowan, Leah Williams, CEO, Digitalundivided, Mr. David Spungen · gratis, serve approvazione, 23 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 15:00 · [a new way of living: demo day nyc @the residency](https://luma.com/wlyv90f0)
+
+<a href="https://luma.com/wlyv90f0"><img src="https://images.lumacdn.com/uploads/5e/1dbacfe5-033c-49f3-b096-c820529e798b.png" width="560" alt="a new way of living: demo day nyc @the residency"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.8 mi · AI
+- 👤 Erzso Abram, Lili Davis · gratis, serve approvazione, 116 posti rimasti
+
+#### 17:30 · [Harvard Alumni in Tech: Holiday Party](https://luma.com/uwkdpgtr)
+
+<a href="https://luma.com/uwkdpgtr"><img src="https://images.lumacdn.com/uploads/n9/99b63a14-597e-4040-b54f-19f2769e22e8.png" width="560" alt="Harvard Alumni in Tech: Holiday Party"></a>
+
+- 📍 Sugar Mouse NYC, New York, NY · 1.5 mi · TECH
+- 👤 Harvard Alumni in Tech, Daniela Andrade · a pagamento, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 09:00 · [Brooklyn Healthtech Co-working](https://luma.com/n64hs5kl)
+
+<a href="https://luma.com/n64hs5kl"><img src="https://images.lumacdn.com/uploads/0q/a0eed5a4-62c2-492c-aecf-7a9360e3a6d8.png" width="560" alt="Brooklyn Healthtech Co-working"></a>
+
+- 📍 Kings County, New York (indirizzo visibile solo agli iscritti) · 1.2 mi · TECH
+- 👤 Vadim Gordin, Fabrik NYC · a pagamento, 17 posti rimasti
+
+#### 18:30 · [The Infinite Wager: Risk, Uncertainty, and the Philosophy of Predictive Tech](https://luma.com/8m0v9g0c)
+
+<a href="https://luma.com/8m0v9g0c"><img src="https://images.lumacdn.com/uploads/ky/9cafb660-0f8f-4394-bfd3-2995d31383fb.png" width="560" alt="The Infinite Wager: Risk, Uncertainty, and the Philosophy of Predictive Tech"></a>
+
+- 📍 Index Greenpoint, Brooklyn, NY · 3.0 mi · AI
+- 👤 Emma Stamm · a pagamento
+
+### 🟧 Sabato 12 dicembre
+
+#### 15:00 · [Optimize React Apps](https://luma.com/7p4d7wfd)
+
+<a href="https://luma.com/7p4d7wfd"><img src="https://images.lumacdn.com/event-covers/w3/a5b34535-d0f0-4cee-9e2b-b4a0448744ac" width="560" alt="Optimize React Apps"></a>
+
+- 📍 Equal Space ES550 Tech & Innovation Campus, Newark, NJ · 8.8 mi · TECH
+- 👤 Raphael Husbands · gratis
+
+### 🟧 Lunedì 14 dicembre
+
+#### 18:00 · [Dream It, Prompt It, Pin It: 2027 AI Vision Board Workshop](https://luma.com/3bywflrl)
+
+<a href="https://luma.com/3bywflrl"><img src="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-13.png" width="560" alt="Dream It, Prompt It, Pin It: 2027 AI Vision Board Workshop"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.3 mi · AI
+- 👤 Kimberley Bueno, New York Coworking Friends · gratis, 195 posti rimasti
+
+### 🟧 Giovedì 14 gennaio
+
+#### 08:30 · [Fintech Coffee NYC](https://luma.com/NYCFC-Jan27)
+
+<a href="https://luma.com/NYCFC-Jan27"><img src="https://images.lumacdn.com/uploads/7s/6b3d5baa-764f-488f-97a7-2f1582d610b8.png" width="560" alt="Fintech Coffee NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 FNN · gratis, serve approvazione
+
+### 🟧 Martedì 13 aprile
+
+#### 08:30 · [NY Fintech Week - Fintech Coffee](https://luma.com/NYCFC-Apr27)
+
+<a href="https://luma.com/NYCFC-Apr27"><img src="https://images.lumacdn.com/uploads/fb/57868e87-932d-4d5a-b5d2-ba2bc03093c5.png" width="560" alt="NY Fintech Week - Fintech Coffee"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.1 mi · TECH
+- 👤 FNN · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 25 novembre 2026, 03:46 · 5 nuovi
 
 ### 🟧 Giovedì 3 dicembre
