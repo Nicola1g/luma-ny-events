@@ -1,5 +1,63 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 25 novembre 2026, 22:38 · 6 nuovi
+
+### 🟧 Giovedì 3 dicembre
+
+#### 16:15 · [Builders Showcase](https://luma.com/v84c6szu)
+
+<a href="https://luma.com/v84c6szu"><img src="https://images.lumacdn.com/uploads/3y/a4cc5da0-1981-4e09-8fce-be62a5e97268.png" width="560" alt="Builders Showcase"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · AI
+- 👤 Sophia Xu, Julie Chung · gratis
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 19:00 · [The Birthday Party: A Christmas Formal](https://luma.com/dogood-rn6w)
+
+<a href="https://luma.com/dogood-rn6w"><img src="https://images.lumacdn.com/uploads/gu/577add9e-c18a-4de0-8ae6-6eb6262615e8.png" width="560" alt="The Birthday Party: A Christmas Formal"></a>
+
+- 📍 Apartment 5, New York, NY · 1.1 mi · TECH
+- 👤 Andy Choi, Christians*inTech, Tyler Emick · a pagamento, 97 posti rimasti
+
+### 🟧 Venerdì 11 dicembre
+
+#### 09:00 · [Madison Avenue: The Media and Advertising Hackathon: Powered by Plug & Play VC and Base44](https://luma.com/media-hack-nyc)
+
+<a href="https://luma.com/media-hack-nyc"><img src="https://images.lumacdn.com/uploads/oh/f8e75748-343f-416f-ae2c-559c13aaee24.png" width="560" alt="Madison Avenue: The Media and Advertising Hackathon: Powered by Plug &amp; Play VC and Base44"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.6 mi · AI
+- 👤 Somya Gupta, Alison Arnold, Ore Segal · gratis, serve approvazione, 83 posti rimasti
+
+### 🟧 Mercoledì 6 gennaio
+
+#### 18:00 · [Startup Pitch Events NYC: 5 Founders on Stage](https://luma.com/7kbrsnea)
+
+<a href="https://luma.com/7kbrsnea"><img src="https://images.lumacdn.com/uploads/qj/509ecea7-6705-45d1-9b05-12e70b8cd5b2.png" width="560" alt="Startup Pitch Events NYC: 5 Founders on Stage"></a>
+
+- 📍 The Lobby Bar & Garden, New York, NY · 2.6 mi · TECH
+- 👤 Ascent Valley · a pagamento, serve approvazione
+
+### 🟧 Domenica 10 gennaio
+
+#### 16:00 · [NVIDIA and The Retail Ecosystem Summit at NRF: Retail's Big Show 2027](https://luma.com/izk2nbfe)
+
+<a href="https://luma.com/izk2nbfe"><img src="https://images.lumacdn.com/uploads/z6/28efa165-edd9-4deb-9092-5d9d63b274a3.png" width="560" alt="NVIDIA and The Retail Ecosystem Summit at NRF: Retail&#x27;s Big Show 2027"></a>
+
+- 📍 Hudson VU, New York, NY · 3.6 mi · AI
+- 👤 organizzatore n/d · gratis, serve approvazione, 137 posti rimasti
+
+### 🟧 Mercoledì 20 gennaio
+
+#### 18:00 · [Startup Pitch Events NYC: 5 Founders on Stage](https://luma.com/reclu9wh)
+
+<a href="https://luma.com/reclu9wh"><img src="https://images.lumacdn.com/uploads/qj/509ecea7-6705-45d1-9b05-12e70b8cd5b2.png" width="560" alt="Startup Pitch Events NYC: 5 Founders on Stage"></a>
+
+- 📍 The Lobby Bar & Garden, New York, NY · 2.6 mi · TECH
+- 👤 Ascent Valley · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 25 novembre 2026, 14:23 · 13 nuovi
 
 ### 🟧 Martedì 1 dicembre
