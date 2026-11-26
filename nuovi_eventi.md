@@ -1,5 +1,45 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 26 novembre 2026, 12:01 · 4 nuovi
+
+### 🟧 Venerdì 27 novembre
+
+#### 18:30 · [The Met Meetup by Technically Social](https://luma.com/3hr32zq8)
+
+<a href="https://luma.com/3hr32zq8"><img src="https://images.lumacdn.com/uploads/8c/1f749060-6c9a-4128-b2ed-c0356813f762.jpg" width="560" alt="The Met Meetup by Technically Social"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 5.0 mi · TECH
+- 👤 Saumay Killa, Charles Inwald · gratis, serve approvazione, 47 posti rimasti
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:30 · [Intro to Laser Cutting & Engraving: Basic Use & Safety](https://luma.com/2ocjz9ya)
+
+<a href="https://luma.com/2ocjz9ya"><img src="https://images.lumacdn.com/uploads/77/333c75ff-bae2-4113-a829-5eeaee3b4813.jpg" width="560" alt="Intro to Laser Cutting &amp; Engraving: Basic Use &amp; Safety"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Omar B · a pagamento, 1 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 19:00 · [3D Printing 101 at Fat Cat Fab Lab](https://luma.com/8xghgjy9)
+
+<a href="https://luma.com/8xghgjy9"><img src="https://images.lumacdn.com/uploads/s9/ebdfbd18-e70c-44bc-8d5f-d127d0a94658.png" width="560" alt="3D Printing 101 at Fat Cat Fab Lab"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Omar B · a pagamento, 2 posti rimasti
+
+### 🟧 Sabato 5 dicembre
+
+#### 12:00 · [Rally to ban RSI - New York](https://luma.com/glxgrkzb)
+
+<a href="https://luma.com/glxgrkzb"><img src="https://images.lumacdn.com/uploads/ir/fc9e5c9a-235d-4ce8-833d-2cd12bb05403.png" width="560" alt="Rally to ban RSI - New York"></a>
+
+- 📍 Union Square Park, New York, NY · 1.8 mi · AI
+- 👤 Leon Kraiem · gratis
+
+---
+
 ## 🟦 Controllo del 25 novembre 2026, 22:38 · 6 nuovi
 
 ### 🟧 Giovedì 3 dicembre
