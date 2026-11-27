@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 26 novembre 2026, 20:47 · 3 nuovi
+
+### 🟧 Lunedì 30 novembre
+
+#### 10:00 · [Micro Monday's Coworking: Micro Launch](https://luma.com/qhqv8ugw)
+
+<a href="https://luma.com/qhqv8ugw"><img src="https://images.lumacdn.com/uploads/6d/df53659d-86d5-424d-97c0-2cbd755799de.png" width="560" alt="Micro Monday&#x27;s Coworking: Micro Launch"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 Jonathan K · gratis, serve approvazione
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 13:00 · [Machine Cinema x Higgsfield: NYC Agency Jam - Holiday Edition](https://luma.com/machine-heux)
+
+<a href="https://luma.com/machine-heux"><img src="https://images.lumacdn.com/uploads/o1/94cb314c-219b-4c8f-9f0a-d4250d83f15c.jpg" width="560" alt="Machine Cinema x Higgsfield: NYC Agency Jam - Holiday Edition"></a>
+
+- 📍 45 Grand St, New York, NY · 0.7 mi · AI
+- 👤 Affan, Meg Button, Minh Do · gratis, serve approvazione
+
+### 🟧 Martedì 15 dicembre
+
+#### 18:00 · [Fintech Run Club ft. Rain + Monk](https://luma.com/fintech-3ofy)
+
+<a href="https://luma.com/fintech-3ofy"><img src="https://images.lumacdn.com/uploads/33/8e25f639-0413-40e7-8d1a-7f52c56ee9af.png" width="560" alt="Fintech Run Club ft. Rain + Monk"></a>
+
+- 📍 Marsha P. Johnson Memorial Fountain, New York, NY · 1.4 mi · TECH
+- 👤 FinTech Run Club, Pedro D'Avila, Rain Events · gratis
+
+---
+
 ## 🟦 Controllo del 26 novembre 2026, 12:01 · 4 nuovi
 
 ### 🟧 Venerdì 27 novembre
