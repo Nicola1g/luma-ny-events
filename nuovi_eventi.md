@@ -1,5 +1,81 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 27 novembre 2026, 18:31 · 8 nuovi
+
+### 🟧 Domenica 29 novembre
+
+#### 11:00 · [JFounders Lunch](https://luma.com/dho01k0e)
+
+<a href="https://luma.com/dho01k0e"><img src="https://images.lumacdn.com/uploads/r6/22816933-db3b-4665-959f-5c669babe328.jpg" width="560" alt="JFounders Lunch"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.5 mi · TECH
+- 👤 nicolino berlingeri, Rabbi Avi Winner · a pagamento, serve approvazione, 19 posti rimasti
+
+### 🟧 Lunedì 30 novembre
+
+#### 18:30 · [Female Founders Dinner](https://luma.com/ffaidev)
+
+<a href="https://luma.com/ffaidev"><img src="https://images.lumacdn.com/gallery-images/sb/ca196165-c588-4b7a-83e7-7dbd526f83fc.png" width="560" alt="Female Founders Dinner"></a>
+
+- 📍 Barbuto, New York, NY · 1.8 mi · AI
+- 👤 Dana Zhang, Sabrina Wu, Ryan Cheah · gratis, serve approvazione, 6 posti rimasti
+
+### 🟧 Martedì 1 dicembre
+
+#### 09:00 · [Corworking @ the Corgi Cafe NYC](https://luma.com/corginyc-pw3d)
+
+<a href="https://luma.com/corginyc-pw3d"><img src="https://images.lumacdn.com/uploads/j9/f9cbaa48-9155-436b-9d18-c2ddb32ee007.png" width="560" alt="Corworking @ the Corgi Cafe NYC"></a>
+
+- 📍 Corgi Cafe, New York, NY · 2.4 mi · TECH
+- 👤 Maddie, jamie · gratis, serve approvazione, 92 posti rimasti
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 17:30 · [Port of Entry: A Mixer for Cross-Border Founders Landing in the US](https://luma.com/b25yi5cq)
+
+<a href="https://luma.com/b25yi5cq"><img src="https://images.lumacdn.com/uploads/wk/9e66fab3-72e2-4091-9833-82e24b627021.png" width="560" alt="Port of Entry: A Mixer for Cross-Border Founders Landing in the US"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · TECH
+- 👤 Andrés Cano, Isis-Luna Devroye · gratis, serve approvazione, 21 posti rimasti
+
+### 🟧 Venerdì 4 dicembre
+
+#### 20:00 · [STATE OF THE ART 2](https://luma.com/reign-4pgx)
+
+<a href="https://luma.com/reign-4pgx"><img src="https://images.lumacdn.com/uploads/tn/c1f89113-ed44-45ac-b5bf-2dbba61b0970.png" width="560" alt="STATE OF THE ART 2"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.9 mi · TECH
+- 👤 organizzatore n/d · gratis, serve approvazione
+
+### 🟧 Domenica 6 dicembre
+
+#### 14:00 · [Cocoa And Connections - WIP NYC](https://luma.com/vldkt3xp)
+
+<a href="https://luma.com/vldkt3xp"><img src="https://images.lumacdn.com/uploads/oi/3cc0bb49-2c59-4027-b25d-af86b1100553.png" width="560" alt="Cocoa And Connections - WIP NYC"></a>
+
+- 📍 Glace NY, New York, NY · 5.5 mi · TECH
+- 👤 Astika Gupta, Jenny Tran · gratis, serve approvazione
+
+### 🟧 Lunedì 14 dicembre
+
+#### 17:30 · [Fireside chat with Yitzhak Kesselman, Corporate Vice President at Microsoft](https://luma.com/mr96rfz8)
+
+<a href="https://luma.com/mr96rfz8"><img src="https://images.lumacdn.com/uploads/h1/60abe0b3-8246-4ddf-ad9c-2bef2d7933da.png" width="560" alt="Fireside chat with Yitzhak Kesselman, Corporate Vice President at Microsoft"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · AI
+- 👤 Mordechai Lightstone · a pagamento, serve approvazione
+
+### 🟧 Martedì 15 dicembre
+
+#### 18:30 · [Challenging the Hubris of the Tech Overlords](https://luma.com/newcenter-09vo)
+
+<a href="https://luma.com/newcenter-09vo"><img src="https://images.lumacdn.com/uploads/or/47b1a2be-1554-4c69-835a-ddbfe9cc94ff.png" width="560" alt="Challenging the Hubris of the Tech Overlords"></a>
+
+- 📍 Anthroposophical Society Ny Br, New York, NY · 1.8 mi · TECH
+- 👤 Anna Beth Lane · a pagamento, 57 posti rimasti
+
+---
+
 ## 🟦 Controllo del 27 novembre 2026, 07:40 · 1 nuovi
 
 ### 🟧 Venerdì 27 novembre
