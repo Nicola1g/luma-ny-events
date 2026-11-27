@@ -1,5 +1,18 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 27 novembre 2026, 07:40 · 1 nuovi
+
+### 🟧 Venerdì 27 novembre
+
+#### 14:00 · [AI Career & Smart Home Innovation](https://luma.com/tj55kd49)
+
+<a href="https://luma.com/tj55kd49"><img src="https://images.lumacdn.com/uploads/tb/ade8ad84-2d0d-4fbd-acde-59b0757fa118.jpg" width="560" alt="AI Career &amp; Smart Home Innovation"></a>
+
+- 📍 WeWork Office Space & Coworking, New York, NY · 2.7 mi · AI
+- 👤 Azure Partners, Rosetta Yu, Ran Lyu · gratis, serve approvazione
+
+---
+
 ## 🟦 Controllo del 26 novembre 2026, 20:47 · 3 nuovi
 
 ### 🟧 Lunedì 30 novembre
