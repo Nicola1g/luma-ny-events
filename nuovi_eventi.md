@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 28 novembre 2026, 18:44 · 2 nuovi
+
+### 🟧 Martedì 1 dicembre
+
+#### 18:00 · [Beyond ChinaMaxxing](https://luma.com/00llxywg)
+
+<a href="https://luma.com/00llxywg"><img src="https://images.lumacdn.com/uploads/di/f7375144-5b5d-4d82-90f4-e2463ace4863.jpg" width="560" alt="Beyond ChinaMaxxing"></a>
+
+- 📍 Betaworks, New York, NY · 1.9 mi · TECH
+- 👤 Betaworks, john borthwick · gratis, serve approvazione, 56 posti rimasti
+
+### 🟧 Venerdì 11 dicembre
+
+#### 18:00 · [AIC Voice at NYU — Students, AI & the Future of Learning (Session 5)](https://luma.com/fve6zkq9)
+
+<a href="https://luma.com/fve6zkq9"><img src="https://images.lumacdn.com/uploads/c0/12d8cfc8-4178-4627-8b02-77b961738be3.png" width="560" alt="AIC Voice at NYU — Students, AI &amp; the Future of Learning (Session 5)"></a>
+
+- 📍 Elmer Holmes Bobst Library, New York, NY · 1.2 mi · AI
+- 👤 Rhea · gratis, serve approvazione, 7 posti rimasti
+
+---
+
 ## 🟦 Controllo del 28 novembre 2026, 12:38 · 3 nuovi
 
 ### 🟧 Lunedì 30 novembre
