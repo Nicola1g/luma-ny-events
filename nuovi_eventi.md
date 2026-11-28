@@ -1,5 +1,36 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 28 novembre 2026, 12:38 · 3 nuovi
+
+### 🟧 Lunedì 30 novembre
+
+#### 10:00 · [Monday Founders Coworking Pod](https://luma.com/mon-1130)
+
+<a href="https://luma.com/mon-1130"><img src="https://images.lumacdn.com/uploads/vf/ef1999c4-609c-480c-ba0c-901696607cc7.jpg" width="560" alt="Monday Founders Coworking Pod"></a>
+
+- 📍 Moxy NYC Chelsea, New York, NY · 2.5 mi · TECH
+- 👤 Emi, Amelia Rooney · gratis
+
+### 🟧 Giovedì 3 dicembre
+
+#### 14:00 · [BuiltSmall Build 102: Advanced Building and Workflow Automations](https://luma.com/nowdrazp)
+
+<a href="https://luma.com/nowdrazp"><img src="https://images.lumacdn.com/uploads/pn/146e6f26-8a18-4398-9084-ad9f5d1b399d.png" width="560" alt="BuiltSmall Build 102: Advanced Building and Workflow Automations"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · AI
+- 👤 Welcome to Chinatown · gratis, 32 posti rimasti
+
+### 🟧 Sabato 19 dicembre
+
+#### 12:00 · [TechWalk | Brooklyn, 12/19](https://luma.com/techwalk-iqdn)
+
+<a href="https://luma.com/techwalk-iqdn"><img src="https://images.lumacdn.com/uploads/ix/0dfb7eca-1518-45da-b61d-5edfb40dd60b.png" width="560" alt="TechWalk | Brooklyn, 12/19"></a>
+
+- 📍 Prospect Park, Brooklyn, NY · 4.1 mi · TECH
+- 👤 Christine Farrier Rosemin, Audrey Schroder, Lauren McLean · gratis
+
+---
+
 ## 🟦 Controllo del 28 novembre 2026, 02:58 · 2 nuovi
 
 ### 🟧 Mercoledì 9 dicembre
