@@ -1,5 +1,27 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 28 novembre 2026, 02:58 · 2 nuovi
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 19:00 · [Dorothy Chang Fireside Chat - GIVC x CVP x CORE](https://luma.com/atbshgt8)
+
+<a href="https://luma.com/atbshgt8"><img src="https://images.lumacdn.com/uploads/ez/4c99075d-e9b1-4427-8896-9b591e56ef93.jpg" width="560" alt="Dorothy Chang Fireside Chat - GIVC x CVP x CORE"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 6.8 mi · AI
+- 👤 Diane Lang, Rhaya Jacobs · gratis
+
+### 🟧 Giovedì 10 dicembre
+
+#### 18:00 · [The Voice AI Stack: Building with EliseAI & AssemblyAI](https://luma.com/q8a12kv3)
+
+<a href="https://luma.com/q8a12kv3"><img src="https://images.lumacdn.com/uploads/0a/08bce19d-8eb9-459b-b935-15792181d7b8.png" width="560" alt="The Voice AI Stack: Building with EliseAI &amp; AssemblyAI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 Julie Krasnick, Evan Lee, Maria Morin · gratis, serve approvazione, 137 posti rimasti
+
+---
+
 ## 🟦 Controllo del 27 novembre 2026, 18:31 · 8 nuovi
 
 ### 🟧 Domenica 29 novembre
