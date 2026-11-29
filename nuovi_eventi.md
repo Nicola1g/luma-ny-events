@@ -1,5 +1,45 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 29 novembre 2026, 12:57 · 4 nuovi
+
+### 🟧 Domenica 29 novembre
+
+#### 16:00 · [Creativity & Physical AI](https://luma.com/wwaijll7)
+
+<a href="https://luma.com/wwaijll7"><img src="https://images.lumacdn.com/uploads/7n/971f37fd-5377-4051-86a5-cb0a65529f10.jpg" width="560" alt="Creativity &amp; Physical AI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · AI
+- 👤 Dien (Dean) Hu, Caid Technologies · gratis, 93 posti rimasti
+
+### 🟧 Giovedì 3 dicembre
+
+#### 11:00 · [Tech the Halls](https://luma.com/dwauzg50)
+
+<a href="https://luma.com/dwauzg50"><img src="https://images.lumacdn.com/uploads/2w/b14a4564-bed5-419c-b79d-ca81f2d81825.png" width="560" alt="Tech the Halls"></a>
+
+- 📍 400 Garden City Plaza suite 438, Garden City, NY · 20.4 mi · AI
+- 👤 Emily Lam · gratis
+
+### 🟧 Lunedì 7 dicembre
+
+#### 18:30 · [Clinical Development Leaders Dinner | NYC](https://luma.com/d5s9hrdz)
+
+<a href="https://luma.com/d5s9hrdz"><img src="https://images.lumacdn.com/uploads/k6/123358fd-60f9-4799-8a21-93774599dc25.png" width="560" alt="Clinical Development Leaders Dinner | NYC"></a>
+
+- 📍 Midtown Manhattan, New York, NY · 3.1 mi · AI
+- 👤 Amit Patel, John Udara Mendis · gratis, serve approvazione
+
+### 🟧 Sabato 12 dicembre
+
+#### 13:00 · [AI Kickback](https://luma.com/gvxc8xfu)
+
+<a href="https://luma.com/gvxc8xfu"><img src="https://images.lumacdn.com/uploads/by/12ba0a7a-e4bc-4008-829c-b81926e2b0d1.jpg" width="560" alt="AI Kickback"></a>
+
+- 📍 Moxy NYC Times Square, New York, NY · 2.9 mi · AI
+- 👤 Leonzo Vargas, Brian "Berg" Carson · gratis, 21 posti rimasti
+
+---
+
 ## 🟦 Controllo del 29 novembre 2026, 02:39 · 5 nuovi
 
 ### 🟧 Martedì 1 dicembre
