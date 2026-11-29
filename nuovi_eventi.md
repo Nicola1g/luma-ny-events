@@ -1,5 +1,54 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 29 novembre 2026, 02:39 · 5 nuovi
+
+### 🟧 Martedì 1 dicembre
+
+#### 19:30 · [midtown evening](https://luma.com/utf3tpkq)
+
+<a href="https://luma.com/utf3tpkq"><img src="https://images.lumacdn.com/uploads/36/66210f17-65f8-47cc-bef6-63c3938b6365.jpg" width="560" alt="midtown evening"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 4.1 mi · TECH
+- 👤 Ryan Cheah, Dana Zhang, Sabrina Wu · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 12:30 · [Fireside Chat with Chris Brown, Inspired Capital](https://luma.com/gmns41rc)
+
+<a href="https://luma.com/gmns41rc"><img src="https://images.lumacdn.com/uploads/vv/16d2b6f8-e66b-4057-9dd5-89bbec0203e7.png" width="560" alt="Fireside Chat with Chris Brown, Inspired Capital"></a>
+
+- 📍 NYU Stern School of Business, New York, NY · 1.2 mi · TECH
+- 👤 EEG · gratis
+
+### 🟧 Lunedì 7 dicembre
+
+#### 10:00 · [Monday Founders Coworking](https://luma.com/hvuvchwd)
+
+<a href="https://luma.com/hvuvchwd"><img src="https://images.lumacdn.com/uploads/0i/1c6abde2-b1d7-4d95-ac55-65a39fda4261.jpg" width="560" alt="Monday Founders Coworking"></a>
+
+- 📍 Moxy NYC Chelsea, New York, NY · 2.5 mi · TECH
+- 👤 Patrick Hwang · gratis
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:30 · [Build & Connect NYC: Build and Ship an App with Lovable](https://luma.com/lovable-nyc)
+
+<a href="https://luma.com/lovable-nyc"><img src="https://images.lumacdn.com/api-uploads/ra/51037f32-d17a-4009-a1e7-c0ffa03887d5.png" width="560" alt="Build &amp; Connect NYC: Build and Ship an App with Lovable"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · AI
+- 👤 Boaz Descalo (AIfirst.fyi) · a pagamento, serve approvazione, 17 posti rimasti
+
+### 🟧 Martedì 26 gennaio
+
+#### 19:00 · [Claude at NYC Info Session](https://luma.com/0p9bv4m1)
+
+<a href="https://luma.com/0p9bv4m1"><img src="https://images.lumacdn.com/uploads/u7/fcb3efa9-16c6-40a8-b31f-f74c989e5207.png" width="560" alt="Claude at NYC Info Session"></a>
+
+- 📍 Northeastern University New York City, New York, NY · 4.6 mi · AI
+- 👤 Claude Builders Club · gratis, 75 posti rimasti
+
+---
+
 ## 🟦 Controllo del 28 novembre 2026, 18:44 · 2 nuovi
 
 ### 🟧 Martedì 1 dicembre
