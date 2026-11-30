@@ -1,5 +1,81 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 29 novembre 2026, 19:25 · 8 nuovi
+
+### 🟧 Lunedì 30 novembre
+
+#### 17:30 · [The Judgement Behind the Build: Systems Thinking for You and Your Team](https://luma.com/always-qic0)
+
+<a href="https://luma.com/always-qic0"><img src="https://images.lumacdn.com/uploads/rt/1bb091d0-2656-4369-aea3-8692f551bc53.png" width="560" alt="The Judgement Behind the Build: Systems Thinking for You and Your Team"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · AI
+- 👤 sarah madden, Piper @ Table Stakes Media · gratis, serve approvazione
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 09:30 · [Wednesday Coworking - Founders, Builders, Creatives, Researchers, and Supporters](https://luma.com/0yyp0x5v)
+
+<a href="https://luma.com/0yyp0x5v"><img src="https://images.lumacdn.com/uploads/m2/d4d3e0eb-b1c1-43d5-9dd2-f5e9e1ba3e8b.jpg" width="560" alt="Wednesday Coworking - Founders, Builders, Creatives, Researchers, and Supporters"></a>
+
+- 📍 Moxy NYC Lower East Side, New York, New York · 0.8 mi · TECH
+- 👤 Patrick Hwang · gratis
+
+### 🟧 Giovedì 3 dicembre
+
+#### 17:30 · [Beyond the MVP: Deploying and Scaling Enterprise AI in BFSI](https://luma.com/wh3bk73s)
+
+<a href="https://luma.com/wh3bk73s"><img src="https://images.lumacdn.com/uploads/y6/490bc6e4-553f-40b6-8652-29ff413d406e.png" width="560" alt="Beyond the MVP: Deploying and Scaling Enterprise AI in BFSI"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Jayeeta Putatunda, Women in AI USA · gratis, serve approvazione, 68 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:00 · [Founders & Funders™: NYC Founders & VC Private Dinner](https://luma.com/seriesanyc12826)
+
+<a href="https://luma.com/seriesanyc12826"><img src="https://images.lumacdn.com/uploads/os/ac9b7930-92c0-41d1-badd-a90bd5226491.png" width="560" alt="Founders &amp; Funders™: NYC Founders &amp; VC Private Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.9 mi · TECH
+- 👤 Founders & Funders, Jeff Erickson, Adam Shaw · gratis, serve approvazione, 47 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 19:00 · [Open House at Fat Cat Fab Lab](https://luma.com/pzed8tak)
+
+<a href="https://luma.com/pzed8tak"><img src="https://images.lumacdn.com/uploads/lb/615767e9-1aa9-43ff-ace1-1557fc6a2e36.gif" width="560" alt="Open House at Fat Cat Fab Lab"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Fat Cat Fab Lab · gratis
+
+### 🟧 Giovedì 17 dicembre
+
+#### 18:30 · [Ctrl + Art + Celebrate: Women in AI Holiday Party at LUMAS Gallery](https://luma.com/womeninai-holidayparty)
+
+<a href="https://luma.com/womeninai-holidayparty"><img src="https://images.lumacdn.com/uploads/nm/3a6cd0f8-184e-4b3f-bc7b-a02dca9657e1.png" width="560" alt="Ctrl + Art + Celebrate: Women in AI Holiday Party at LUMAS Gallery"></a>
+
+- 📍 LUMAS, New York, NY · 1.0 mi · AI
+- 👤 Team @ AudaciousAF, Piper @ Table Stakes Media, Paige Kehoe · a pagamento, serve approvazione, 221 posti rimasti
+
+### 🟧 Sabato 19 dicembre
+
+#### 13:00 · [AI Kickback](https://luma.com/slgicguo)
+
+<a href="https://luma.com/slgicguo"><img src="https://images.lumacdn.com/uploads/by/12ba0a7a-e4bc-4008-829c-b81926e2b0d1.jpg" width="560" alt="AI Kickback"></a>
+
+- 📍 Moxy NYC Times Square, New York, NY · 2.9 mi · AI
+- 👤 Leonzo Vargas, Brian "Berg" Carson · gratis, 21 posti rimasti
+
+### 🟧 Giovedì 21 gennaio
+
+#### 19:00 · [From Connection All Progress Begins @ The Kaplen JCC on the Palisades 2.0](https://luma.com/z1ktda6s)
+
+<a href="https://luma.com/z1ktda6s"><img src="https://images.lumacdn.com/uploads/gm/da9e078e-cf59-4790-ac16-cbd5bcb2d0d2.jpg" width="560" alt="From Connection All Progress Begins @ The Kaplen JCC on the Palisades 2.0"></a>
+
+- 📍 Tenafly, New Jersey (indirizzo visibile solo agli iscritti) · 14.3 mi · TECH
+- 👤 Asaf Wolff, Kaplen JCC on the Palisades, Sharon Zur · gratis, serve approvazione, 457 posti rimasti
+
+---
+
 ## 🟦 Controllo del 29 novembre 2026, 12:57 · 4 nuovi
 
 ### 🟧 Domenica 29 novembre
