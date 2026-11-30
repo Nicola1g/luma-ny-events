@@ -1,5 +1,86 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 30 novembre 2026, 08:55 · 9 nuovi
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 09:00 · [Inclusion TechWalk | NYC, 12/2 w/ Twilio](https://luma.com/techwalk-a8aa)
+
+<a href="https://luma.com/techwalk-a8aa"><img src="https://images.lumacdn.com/uploads/a5/a215da98-e4a1-4145-9336-624f59680da1.png" width="560" alt="Inclusion TechWalk | NYC, 12/2 w/ Twilio"></a>
+
+- 📍 Central Park, New York, NY · 5.3 mi · TECH
+- 👤 Christine Farrier Rosemin, Caroline Gomes, Ben Bartolone · gratis
+
+#### 18:00 · [NYC Women In Deep Tech Networking Event](https://luma.com/3sx8v2lj)
+
+<a href="https://luma.com/3sx8v2lj"><img src="https://images.lumacdn.com/uploads/tk/38f124a3-c826-461c-ab4b-82a6aa707ef6.png" width="560" alt="NYC Women In Deep Tech Networking Event"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.8 mi · TECH
+- 👤 organizzatore n/d · gratis, serve approvazione
+
+### 🟧 Giovedì 3 dicembre
+
+#### 18:00 · [Speaker Series: How does Artificial Intelligence compare to the Human Brain?](https://luma.com/p4ebt1ci)
+
+<a href="https://luma.com/p4ebt1ci"><img src="https://images.unsplash.com/photo-1541336032412-2048a678540d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyfHxueWN8ZW58MXx8fHwxNzk0MzExNzc4fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Speaker Series: How does Artificial Intelligence compare to the Human Brain?"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 organizzatore n/d · a pagamento, 10 posti rimasti
+
+#### 18:30 · [Final Social](https://luma.com/zx0pzzz4)
+
+<a href="https://luma.com/zx0pzzz4"><img src="https://images.lumacdn.com/uploads/fj/fd31d5f5-ea19-4a47-9144-82863c6156a4.png" width="560" alt="Final Social"></a>
+
+- 📍 NYU Leslie Entrepreneurial Institute (Leslie eLab), New York, NY · 1.3 mi · TECH
+- 👤 Pope Cruz, Charice Huang, Tech@NYU · gratis
+
+### 🟧 Sabato 5 dicembre
+
+#### 10:00 · [Corgi Run Club NYC](https://luma.com/gi0fyfta)
+
+<a href="https://luma.com/gi0fyfta"><img src="https://images.lumacdn.com/uploads/qd/21e57ab1-9657-45be-9c66-ae6f30a59556.png" width="560" alt="Corgi Run Club NYC"></a>
+
+- 📍 Pier 34 at Hudson River Park, New York, NY · 1.0 mi · TECH
+- 👤 Maddie · gratis
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 18:30 · [Totalis Poker Night](https://luma.com/f1073u1k)
+
+<a href="https://luma.com/f1073u1k"><img src="https://images.lumacdn.com/uploads/5s/0e43126d-c389-4b8a-84fa-a289d196c8f4.png" width="560" alt="Totalis Poker Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · TECH
+- 👤 Pravesh Mansharamani, Eric · gratis, serve approvazione, 10 posti rimasti
+
+### 🟧 Giovedì 10 dicembre
+
+#### 19:00 · [Tribeca Club: Pizza Tour](https://luma.com/c0ywt5th)
+
+<a href="https://luma.com/c0ywt5th"><img src="https://images.lumacdn.com/uploads/pr/7415dc22-ae94-4a84-bc9a-31b7cf511be2.png" width="560" alt="Tribeca Club: Pizza Tour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.3 mi · TECH
+- 👤 NYC B2B · gratis, serve approvazione, 4 posti rimasti
+
+### 🟧 Domenica 13 dicembre
+
+#### 15:00 · [Informationbanker Fintech & AI networking walk](https://luma.com/nm4xewz5)
+
+<a href="https://luma.com/nm4xewz5"><img src="https://images.lumacdn.com/uploads/b8/40eb0778-c555-4afd-975f-57df7d9cab6f.jpg" width="560" alt="Informationbanker Fintech &amp; AI networking walk"></a>
+
+- 📍 15 Broad St, New York, New York · 0.5 mi · AI
+- 👤 Rutger van Faassen · gratis
+
+### 🟧 Giovedì 17 dicembre
+
+#### 18:00 · [AEC Trivia Night: The Industry Showdown](https://luma.com/AECTriviaNight)
+
+<a href="https://luma.com/AECTriviaNight"><img src="https://images.lumacdn.com/uploads/me/dddad831-f57c-4f77-9a4a-5e3ee824cfa9.png" width="560" alt="AEC Trivia Night: The Industry Showdown"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 2.7 mi · TECH
+- 👤 Contech Alliance · a pagamento, serve approvazione, 77 posti rimasti
+
+---
+
 ## 🟦 Controllo del 29 novembre 2026, 19:25 · 8 nuovi
 
 ### 🟧 Lunedì 30 novembre
