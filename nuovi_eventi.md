@@ -1,5 +1,241 @@
 # Nuovi eventi Luma - New York (tech + AI)
 
+## 🟦 Controllo del 1 dicembre 2026, 00:52 · 28 nuovi
+
+### 🟧 Martedì 1 dicembre
+
+#### 17:30 · [Build Without Breaking](https://luma.com/79fzlzfa)
+
+<a href="https://luma.com/79fzlzfa"><img src="https://images.lumacdn.com/uploads/vf/33b3e8c5-4e96-44b2-bdee-c0fc1ed772fb.png" width="560" alt="Build Without Breaking"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · AI
+- 👤 Perly D, Justin D'Souza · gratis, serve approvazione
+
+### 🟧 Mercoledì 2 dicembre
+
+#### 14:00 · [NYC 311 Wrapped](https://luma.com/hvdlityd)
+
+<a href="https://luma.com/hvdlityd"><img src="https://images.lumacdn.com/uploads/1o/4f9e3ab7-c959-47ef-8c10-2f8a233cd3bf.png" width="560" alt="NYC 311 Wrapped"></a>
+
+- 📍 NYC PIT Pop Up, New York, NY · 0.3 mi · TECH
+- 👤 CUNY PIT Lab · gratis
+
+### 🟧 Giovedì 3 dicembre
+
+#### 08:30 · [Breakfast w/ Builders: Tiya Gordon](https://luma.com/c2fm-8p9t)
+
+<a href="https://luma.com/c2fm-8p9t"><img src="https://images.lumacdn.com/uploads/3f/40478b0f-d062-4331-b66e-7e420e147ad7.png" width="560" alt="Breakfast w/ Builders: Tiya Gordon"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · TECH
+- 👤 Sammie Hasen, Neil Toomey · gratis, serve approvazione, esaurito
+
+#### 16:00 · [\[BEFORE AI for Real-World Impact Event\] Harlem Biospace Tour](https://luma.com/dxkx5i54)
+
+<a href="https://luma.com/dxkx5i54"><img src="https://images.lumacdn.com/uploads/ac/6608feb1-6b64-4613-ae4e-6d35dbe97bd2.jpg" width="560" alt="[BEFORE AI for Real-World Impact Event] Harlem Biospace Tour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 7.5 mi · TECH
+- 👤 Chrisha Nario · gratis, serve approvazione, 56 posti rimasti
+
+#### 16:30 · [Tip Of The Cap](https://luma.com/r33qfpfg)
+
+<a href="https://luma.com/r33qfpfg"><img src="https://images.lumacdn.com/uploads/af/c8e22bc0-5bde-4728-bef0-5cf621ac00c9.jpg" width="560" alt="Tip Of The Cap"></a>
+
+- 📍 VALERIE, New York, NY · 3.3 mi · TECH
+- 👤 Brandon DeSmyter · gratis
+
+#### 17:00 · [Myosin & Friends: Holiday Happy Hour](https://luma.com/6gee9ud5)
+
+<a href="https://luma.com/6gee9ud5"><img src="https://images.lumacdn.com/uploads/7p/efa8f238-96b6-4efa-9b1e-6c2366787cc6.png" width="560" alt="Myosin &amp; Friends: Holiday Happy Hour"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · TECH
+- 👤 Myosin.xyz, Victoria Mariscal · gratis
+
+#### 18:00 · [NYC DSSG | Data Diplomats For Nonprofits - December Happy Hour](https://luma.com/jdjtwkj4)
+
+<a href="https://luma.com/jdjtwkj4"><img src="https://images.lumacdn.com/gallery-images/rj/db0b5bd4-dc62-4581-837e-6d1b27ae1b0d" width="560" alt="NYC DSSG | Data Diplomats For Nonprofits - December Happy Hour"></a>
+
+- 📍 Pioneers Bar NYC, New York, NY · 2.5 mi · TECH
+- 👤 DSSG NYC | Data Diplomats for Nonprofits · gratis
+
+### 🟧 Venerdì 4 dicembre
+
+#### 08:00 · [Daring x Founders Common: Coffee Circle](https://luma.com/daring-yz1u)
+
+<a href="https://luma.com/daring-yz1u"><img src="https://images.lumacdn.com/uploads/4n/1f20a4dc-3714-41f1-8a4e-c6cb5f9c1d98.png" width="560" alt="Daring x Founders Common: Coffee Circle"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Maddi Holman · gratis, serve approvazione
+
+#### 10:00 · [Open Lab Fridays at Viam](https://luma.com/zyv7b318)
+
+<a href="https://luma.com/zyv7b318"><img src="https://images.lumacdn.com/uploads/nv/21a26cdc-0d02-4dad-9d9d-42f83d433bdd.png" width="560" alt="Open Lab Fridays at Viam"></a>
+
+- 📍 Viam, New York, NY · 4.3 mi · TECH
+- 👤 Camila Lamoratta, Alyssa Demirjian, Shannon Bradshaw · gratis, serve approvazione
+
+#### 11:00 · [F26 Demo Day](https://luma.com/jsqwrddn)
+
+<a href="https://luma.com/jsqwrddn"><img src="https://images.lumacdn.com/uploads/0p/eb13906e-bd68-46b7-9fa4-b2b82e05853a.png" width="560" alt="F26 Demo Day"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 7.7 mi · TECH
+- 👤 Almaworks Accelerator · gratis, serve approvazione, 60 posti rimasti
+
+#### 16:30 · [BNYC Motion Capture Destresser](https://luma.com/99s4yeqn)
+
+<a href="https://luma.com/99s4yeqn"><img src="https://images.lumacdn.com/uploads/n8/039e903f-09dc-431a-951b-49f6fcdb85d6.jpg" width="560" alt="BNYC Motion Capture Destresser"></a>
+
+- 📍 NYU Tandon @ The Yard, Brooklyn, NY · 1.8 mi · TECH
+- 👤 Brooklyn Navy Yard Club, Joanna S, Alda Boyd · gratis, 25 posti rimasti
+
+### 🟧 Sabato 5 dicembre
+
+#### 11:00 · [Build City x NEAR Legion: Builders Cafe](https://luma.com/pjgbim5o)
+
+<a href="https://luma.com/pjgbim5o"><img src="https://images.lumacdn.com/uploads/9u/1d50d26c-2b96-41cb-b6f7-5ee9d375773e.png" width="560" alt="Build City x NEAR Legion: Builders Cafe"></a>
+
+- 📍 MOTW Coffee and Pastries, Queens, NY · 15.7 mi · AI
+- 👤 Build City, Navneet Shrivastava, Tony Singh · gratis
+
+#### 14:00 · [Chai, Socials & Personal Apps](https://luma.com/28rsvvr7)
+
+<a href="https://luma.com/28rsvvr7"><img src="https://images.lumacdn.com/uploads/0a/a12685b2-1edc-41ad-968a-b9431cd157b0.png" width="560" alt="Chai, Socials &amp; Personal Apps"></a>
+
+- 📍 Kaafi By Chaiguy, New York, NY · 1.0 mi · AI
+- 👤 Akash Mukherjee · gratis
+
+### 🟧 Lunedì 7 dicembre
+
+#### 10:00 · [Mastering Claude Code: New York](https://luma.com/r056c6wo)
+
+<a href="https://luma.com/r056c6wo"><img src="https://images.lumacdn.com/uploads/5y/212d13d2-c30a-4cd1-b243-280419594d9d.png" width="560" alt="Mastering Claude Code: New York"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.6 mi · AI
+- 👤 Josh Page, Tom Ursell · gratis, serve approvazione
+
+#### 18:00 · [Private Equity AI NYC Meetup #1](https://luma.com/1ybt75pg)
+
+<a href="https://luma.com/1ybt75pg"><img src="https://images.lumacdn.com/uploads/tr/3e60743d-0acf-422f-9add-2e109b2269cc.png" width="560" alt="Private Equity AI NYC Meetup #1"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · AI
+- 👤 David Ongchoco, Hirsh P, Harvey · gratis, serve approvazione, 37 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 18:30 · [European Scaleup Night](https://luma.com/g7k51xrg)
+
+<a href="https://luma.com/g7k51xrg"><img src="https://images.lumacdn.com/uploads/2s/44b516e1-a4b2-4a49-84fe-c7e55203dc83.png" width="560" alt="European Scaleup Night"></a>
+
+- 📍 Henry R Kravis Hall, New York, NY · 7.7 mi · TECH
+- 👤 Carl-Vincent von Glenck, Leopold Scholz · gratis, serve approvazione, 136 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 17:30 · [Coffeehouse by Ode with Anthropic](https://luma.com/nabvpis9)
+
+<a href="https://luma.com/nabvpis9"><img src="https://images.lumacdn.com/uploads/if/8e3d55a7-ea12-4c61-bc27-e8e9002fc73b.png" width="560" alt="Coffeehouse by Ode with Anthropic"></a>
+
+- 📍 Glasshouse Chelsea, New York, NY · 2.6 mi · AI
+- 👤 Eddie Siegel, Jake Schaeffer, Hugh Wimberly · gratis, serve approvazione, 117 posti rimasti
+
+#### 18:30 · [Design Engineering Night: Agentic Commerce](https://luma.com/x0r9xhus)
+
+<a href="https://luma.com/x0r9xhus"><img src="https://images.lumacdn.com/uploads/gk/fd812586-d86e-4c14-9adb-65aa34013fb3.gif" width="560" alt="Design Engineering Night: Agentic Commerce"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Katie Donham (Koah), Mike Choi · gratis, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 19:00 · [After Hours: NYC Tech Holiday Party](https://luma.com/ig4749do)
+
+<a href="https://luma.com/ig4749do"><img src="https://images.lumacdn.com/uploads/9g/266fdc1a-c296-43a7-8629-c6dad4983ce7.png" width="560" alt="After Hours: NYC Tech Holiday Party"></a>
+
+- 📍 The Highlight Room, New York, NY · 0.8 mi · TECH
+- 👤 MTC: Manhattan Tech Collective, Steven Kim, Carlos Pagés · a pagamento, serve approvazione
+
+### 🟧 Venerdì 11 dicembre
+
+#### 09:00 · [TechWalk | NYC, 12/11](https://luma.com/techwalk-g0ic)
+
+<a href="https://luma.com/techwalk-g0ic"><img src="https://images.lumacdn.com/uploads/nn/7f5275e0-45b4-4fc4-aa7a-52d5b30c24d2.png" width="560" alt="TechWalk | NYC, 12/11"></a>
+
+- 📍 Central Park, New York, NY · 5.3 mi · TECH
+- 👤 Christine Farrier Rosemin, Ben Bartolone, Amy Koo · gratis
+
+### 🟧 Sabato 12 dicembre
+
+#### 09:30 · [Corgi Run Club NYC](https://luma.com/viga4xpa)
+
+<a href="https://luma.com/viga4xpa"><img src="https://images.lumacdn.com/uploads/qd/21e57ab1-9657-45be-9c66-ae6f30a59556.png" width="560" alt="Corgi Run Club NYC"></a>
+
+- 📍 Pier 34 at Hudson River Park, New York, NY · 1.0 mi · TECH
+- 👤 Maddie · gratis
+
+### 🟧 Domenica 13 dicembre
+
+#### 16:00 · [Astoria Game Devs Meetup](https://luma.com/frjhvqpa)
+
+<a href="https://luma.com/frjhvqpa"><img src="https://images.lumacdn.com/uploads/u6/67865ef0-c923-4987-a61d-a4d3cfb557ed.png" width="560" alt="Astoria Game Devs Meetup"></a>
+
+- 📍 Bohemian Hall & Beer Garden, Queens, NY · 6.3 mi · TECH
+- 👤 organizzatore n/d · gratis
+
+### 🟧 Lunedì 14 dicembre
+
+#### 19:00 · [Godot NYC Meetup](https://luma.com/8u4q9w4f)
+
+<a href="https://luma.com/8u4q9w4f"><img src="https://images.lumacdn.com/uploads/8t/0a99a6aa-1e6d-4d09-9acb-30088c78f0d9.png" width="560" alt="Godot NYC Meetup"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · TECH
+- 👤 Reid Hannaford, Nicholas O'Brien · gratis
+
+### 🟧 Martedì 15 dicembre
+
+#### 18:00 · [AI Paper Club](https://luma.com/tcwyb87y)
+
+<a href="https://luma.com/tcwyb87y"><img src="https://images.lumacdn.com/uploads/7r/d939338b-68fb-43bf-9fe8-b31b7640610d.png" width="560" alt="AI Paper Club"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 Solstice · gratis, serve approvazione
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 18:30 · [AI Dinner NY — RSI, n = np, and AGI 2027](https://luma.com/ai-december)
+
+<a href="https://luma.com/ai-december"><img src="https://images.lumacdn.com/uploads/ff/52794eee-f5e4-4481-a8fa-0d6700bced3e.png" width="560" alt="AI Dinner NY — RSI, n = np, and AGI 2027"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.9 mi · AI
+- 👤 Federico Ulfo, Ivo Galić, Andrew Hamilton · a pagamento, serve approvazione, 54 posti rimasti
+
+### 🟧 Giovedì 17 dicembre
+
+#### 18:30 · [Guava Founder Holiday Mixer](https://luma.com/q2atwa7z)
+
+<a href="https://luma.com/q2atwa7z"><img src="https://images.lumacdn.com/uploads/4l/66f468ac-5fa0-45cb-93e9-b473a6de6864.jpg" width="560" alt="Guava Founder Holiday Mixer"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Kelly Ifill · gratis, serve approvazione, 10 posti rimasti
+
+### 🟧 Venerdì 22 gennaio
+
+#### 09:00 · [Forward Deployed Engineer TechWalk | NYC, 1/22](https://luma.com/pgtrf91g)
+
+<a href="https://luma.com/pgtrf91g"><img src="https://images.lumacdn.com/uploads/5h/b1d1dacf-3400-4135-9e2e-9097058bb7fc.png" width="560" alt="Forward Deployed Engineer TechWalk | NYC, 1/22"></a>
+
+- 📍 Central Park, New York, New York · 5.3 mi · TECH
+- 👤 Christine Farrier Rosemin, Caroline Gomes, Ben Bartolone · gratis
+
+### 🟧 Martedì 9 febbraio
+
+#### 19:00 · [Build with AI Meetup - Feb](https://luma.com/y8etd6uu)
+
+<a href="https://luma.com/y8etd6uu"><img src="https://images.lumacdn.com/uploads/rr/46da5cb9-0d5f-4087-91ea-cdd1503da953.png" width="560" alt="Build with AI Meetup - Feb"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.5 mi · AI
+- 👤 Team @ AudaciousAF · gratis
+
+---
+
 ## 🟦 Controllo del 30 novembre 2026, 08:55 · 9 nuovi
 
 ### 🟧 Mercoledì 2 dicembre
