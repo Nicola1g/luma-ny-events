@@ -1,4 +1,4 @@
-# Nuovi eventi Luma - New York (tech + AI)
+# Nuovi eventi Luma - New York (tutte le categorie)
 
 ## 🟦 Controllo del 1 dicembre 2026, 21:55 · 28 nuovi
 

@@ -8,10 +8,11 @@ from zoneinfo import ZoneInfo
 URL = "https://api.luma.com/discover/get-paginated-events"
 LAT, LON = 40.7128, -74.0060          # Manhattan
 MAX_MILES = 25                        # raggio massimo da Manhattan
-SLUGS = ["tech", "ai"]
+SLUGS = ["tech", "ai", "crypto", "climate", "food", "arts",
+         "fitness", "wellness", "running", "games", "books", "family"]
 SEEN_FILE = Path("seen.json")
 OUT_FILE = Path("nuovi_eventi.md")
-HEADER = "# Nuovi eventi Luma - New York (tech + AI)\n\n"
+HEADER = "# Nuovi eventi Luma - New York (tutte le categorie)\n\n"
 IMG_WIDTH = 560                       # larghezza della foto, in pixel
 NY = ZoneInfo("America/New_York")
 GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
@@ -19,22 +20,30 @@ MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
         "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 
 
-def fetch_events(slug, max_pages=60):
+def fetch_events(slug=None, max_pages=120):
     entries, cursor = [], None
     for _ in range(max_pages):
-        params = {"latitude": LAT, "longitude": LON,
-                  "pagination_limit": 25, "slug": slug}
+        params = {"latitude": LAT, "longitude": LON, "pagination_limit": 50}
+        if slug:
+            params["slug"] = slug
         if cursor:
             params["pagination_cursor"] = cursor
-        r = requests.get(URL, params=params, timeout=30)
-        r.raise_for_status()
+        for attempt in range(3):
+            r = requests.get(URL, params=params, timeout=30)
+            if r.status_code in (403, 429):
+                time.sleep(15 * (attempt + 1))
+                continue
+            r.raise_for_status()
+            break
+        else:
+            r.raise_for_status()
         data = r.json()
         entries += data["entries"]
         if not data["has_more"]:
             return entries
         cursor = data["next_cursor"]
-        time.sleep(1)
-    raise RuntimeError(f"{slug}: lista non finita dopo {max_pages} pagine")
+        time.sleep(1.5)
+    raise RuntimeError(f"{slug or 'tutte'}: lista non finita dopo {max_pages} pagine")
 
 
 def miles_from_center(ev):
@@ -94,7 +103,7 @@ def riga_evento(entry, slugs, start):
     dist_txt = f" · {dist:.1f} mi" if dist is not None else ""
     nomi = [h.get("name") for h in (entry.get("hosts") or [])]
     hosts = ", ".join([n for n in nomi if n][:3]) or "organizzatore n/d"
-    cat = " + ".join(s.upper() for s in slugs)
+    cat = " + ".join(s.upper() for s in slugs) if slugs else "SENZA CATEGORIA"
     return (f"#### {start:%H:%M} · [{titolo_md(ev.get('name'))}]({link})\n\n"
             + foto(ev, link)
             + f"- 📍 {luogo(ev)}{dist_txt} · {cat}\n"
@@ -125,13 +134,16 @@ def main():
     seen = set() if first_run else set(json.loads(SEEN_FILE.read_text()))
 
     found = {}                          # api_id -> {"entry": ..., "slugs": [...]}
-    for slug in SLUGS:
+    for slug in [*SLUGS, None]:
         for e in fetch_events(slug):
             d = miles_from_center(e["event"])
             if d is not None and d > MAX_MILES:
                 continue                # troppo lontano da Manhattan
             item = found.setdefault(e["api_id"], {"entry": e, "slugs": []})
-            item["slugs"].append(slug)
+            if slug and slug not in item["slugs"]:
+                item["slugs"].append(slug)
+        if slug is not None:
+            time.sleep(2.5)
 
     new = {i: v for i, v in found.items() if i not in seen}
 
@@ -146,7 +158,9 @@ def main():
             ora = datetime.now(NY)
             titolo = (f"## 🟦 Controllo del {ora.day} {MESI[ora.month - 1]} {ora.year}, "
                       f"{ora:%H:%M} · {len(ordinati)} nuovi\n\n")
-            vecchio = OUT_FILE.read_text().removeprefix(HEADER) if OUT_FILE.exists() else ""
+            vecchio = OUT_FILE.read_text() if OUT_FILE.exists() else ""
+            if vecchio.startswith("# Nuovi eventi Luma"):
+                _, _, vecchio = vecchio.partition("\n\n")
             OUT_FILE.write_text(HEADER + titolo + corpo + "---\n\n" + vecchio)
 
     SEEN_FILE.write_text(json.dumps(sorted(seen | set(found))))
