@@ -1,5 +1,322 @@
 # Nuovi eventi Luma - New York (tutte le categorie)
 
+## 🟦 Controllo del 5 dicembre 2026, 15:27 · 39 nuovi
+
+### 🟧 Sabato 5 dicembre
+
+#### 14:00 · [Coffee & Crafts](https://luma.com/zsqhscce)
+
+<a href="https://luma.com/zsqhscce"><img src="https://images.lumacdn.com/uploads/on/c6a84533-279b-49cb-9d30-13a3f3d049af.png" width="560" alt="Coffee &amp; Crafts"></a>
+
+- 📍 Healing Bean Cafe | Arts and Coffee, Brooklyn, NY · 6.0 mi · ARTS + FAMILY
+- 👤 Studio Lupa · gratis
+
+#### 17:45 · [Circles: Founders Dinner](https://luma.com/chapter0-bpmi)
+
+<a href="https://luma.com/chapter0-bpmi"><img src="https://images.lumacdn.com/uploads/jl/5ebfa74c-4cd4-49ec-b0e1-b24dbc46d954.png" width="560" alt="Circles: Founders Dinner"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.5 mi · SENZA CATEGORIA
+- 👤 Chapter 0 · a pagamento, serve approvazione
+
+### 🟧 Domenica 6 dicembre
+
+#### 16:00 · [NIGHTSHADE SOUND BATH](https://luma.com/0g0uljs4)
+
+<a href="https://luma.com/0g0uljs4"><img src="https://images.lumacdn.com/uploads/fy/90190edf-26d7-4129-8666-dd0984631191.png" width="560" alt="NIGHTSHADE SOUND BATH"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · ARTS + WELLNESS
+- 👤 Morgan · a pagamento, 15 posti rimasti
+
+### 🟧 Lunedì 7 dicembre
+
+#### 21:30 · [Neocloud x AI Executive After-Party in the West Village](https://luma.com/0njx7pq3)
+
+<a href="https://luma.com/0njx7pq3"><img src="https://images.lumacdn.com/uploads/yb/05cc32c2-58ac-4429-a83e-564a6ac0906e.png" width="560" alt="Neocloud x AI Executive After-Party in the West Village"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · AI
+- 👤 Sebastian Metti, Mel Sucuoglu, Michelle Shen · gratis, serve approvazione, 34 posti rimasti
+
+### 🟧 Martedì 8 dicembre
+
+#### 08:00 · [Founders House x CPGD | Morning Reset](https://luma.com/founders-dsmp)
+
+<a href="https://luma.com/founders-dsmp"><img src="https://images.lumacdn.com/uploads/rg/274521ee-f7a5-4c29-a70d-2dacd58899d7.jpg" width="560" alt="Founders House x CPGD | Morning Reset"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.9 mi · SENZA CATEGORIA
+- 👤 Louisa Li, Ali Lee, Damian Tenuta · gratis, serve approvazione
+
+#### 19:00 · [On view (LIVE!): Rennie McDougall on Dance in New York](https://luma.com/991bp9ed)
+
+<a href="https://luma.com/991bp9ed"><img src="https://images.lumacdn.com/uploads/wi/a5c64f30-5d05-4fa6-a8d5-a2fdcf662ea7.jpg" width="560" alt="On view (LIVE!): Rennie McDougall on Dance in New York"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.3 mi · ARTS + BOOKS
+- 👤 Exhibits in New York · a pagamento, 31 posti rimasti
+
+### 🟧 Mercoledì 9 dicembre
+
+#### 17:30 · [\[NYC\] Enterprise AI Meetup - LLM Observability and Building Data Applications](https://luma.com/68d10mhi)
+
+<a href="https://luma.com/68d10mhi"><img src="https://images.lumacdn.com/uploads/5s/4d17b8cc-c5c5-49ea-b628-41495bd85a70.png" width="560" alt="[NYC] Enterprise AI Meetup - LLM Observability and Building Data Applications"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.9 mi · AI
+- 👤 AICamp admin · gratis, serve approvazione
+
+### 🟧 Giovedì 10 dicembre
+
+#### 19:00 · [The Tantric Path Of Love: Sacred Union](https://luma.com/7n6xc98r)
+
+<a href="https://luma.com/7n6xc98r"><img src="https://images.lumacdn.com/uploads/6c/d950f1b2-501c-47a6-88a4-77d515dc4983.jpg" width="560" alt="The Tantric Path Of Love: Sacred Union"></a>
+
+- 📍 Williamsburg, Brooklyn, NY · 2.6 mi · WELLNESS
+- 👤 Becky F · a pagamento
+
+### 🟧 Sabato 12 dicembre
+
+#### 13:00 · [Gamechange:Hack the Frame](https://luma.com/b8opdxfc)
+
+<a href="https://luma.com/b8opdxfc"><img src="https://images.lumacdn.com/gallery-images/fv/9ca2825f-781f-48c2-bc21-7dd90ac2d3ef" width="560" alt="Gamechange:Hack the Frame"></a>
+
+- 📍 NYC PIT Pop Up, New York, NY · 0.3 mi · TECH
+- 👤 Orchid Ryals, Lauren deLisa Coleman · gratis, serve approvazione, 27 posti rimasti
+
+#### 20:00 · [Brotaku: Tekken 8 - Live Comedy & Gaming at OS NYC](https://luma.com/mc169sr0)
+
+<a href="https://luma.com/mc169sr0"><img src="https://images.lumacdn.com/uploads/cp/65ab1ca5-687e-4fe6-9bf9-0b28363e0d40.png" width="560" alt="Brotaku: Tekken 8 - Live Comedy &amp; Gaming at OS NYC"></a>
+
+- 📍 OS NYC, New York, NY · 0.5 mi · GAMES
+- 👤 Christos · a pagamento
+
+### 🟧 Domenica 13 dicembre
+
+#### 12:00 · [Vision Board + XMAS Brunch | Latinasfest NYC 🎄🥂](https://luma.com/tl5cstxa)
+
+<a href="https://luma.com/tl5cstxa"><img src="https://images.lumacdn.com/uploads/5n/333cf2b7-a751-410e-9702-c5af57c73a89.png" width="560" alt="Vision Board + XMAS Brunch | Latinasfest NYC 🎄🥂"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.5 mi · ARTS
+- 👤 Latinas Fest · a pagamento, 14 posti rimasti
+
+#### 13:00 · [Energy Alchemy @ Club Cotton by Live The Process](https://luma.com/msho1r9w)
+
+<a href="https://luma.com/msho1r9w"><img src="https://images.lumacdn.com/uploads/b3/302fb81f-40f6-44c2-b539-a228bfd65232.jpg" width="560" alt="Energy Alchemy @ Club Cotton by Live The Process"></a>
+
+- 📍 30 Bond St, New York, NY · 1.2 mi · WELLNESS
+- 👤 Megan Dombrowski · a pagamento
+
+#### 15:00 · [PHOSMORA CHRISTMAS PHOTOSHOOT](https://luma.com/kffnwia3)
+
+<a href="https://luma.com/kffnwia3"><img src="https://images.lumacdn.com/uploads/zf/1545e5a5-5f2b-4e4b-a10f-a1560d8857ce.png" width="560" alt="PHOSMORA CHRISTMAS PHOTOSHOOT"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · ARTS
+- 👤 Anna Morano · a pagamento, serve approvazione, 7 posti rimasti
+
+### 🟧 Lunedì 14 dicembre
+
+#### 19:00 · [NYC Tech Poker @ SPC ($1/$1)](https://luma.com/g6ibggsh)
+
+<a href="https://luma.com/g6ibggsh"><img src="https://images.lumacdn.com/event-covers/wr/b322ff4f-2fbc-4def-9905-feafca1e3712" width="560" alt="NYC Tech Poker @ SPC ($1/$1)"></a>
+
+- 📍 34 Cliff St, New York, New York · 0.3 mi · TECH + GAMES
+- 👤 Tem · gratis, 17 posti rimasti
+
+#### 19:00 · [Business Owners Meetup By The NYC Collective](https://luma.com/pnvn4q9t)
+
+<a href="https://luma.com/pnvn4q9t"><img src="https://images.lumacdn.com/uploads/2f/a129cf51-a12a-4833-8e98-1a37b8c7e131.jpg" width="560" alt="Business Owners Meetup By The NYC Collective"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.5 mi · SENZA CATEGORIA
+- 👤 Lova Kremer · gratis, serve approvazione, 32 posti rimasti
+
+### 🟧 Martedì 15 dicembre
+
+#### 18:00 · [Field Notes: Corraling Your Agents](https://luma.com/k5tiui2g)
+
+<a href="https://luma.com/k5tiui2g"><img src="https://images.lumacdn.com/uploads/gy/90ff63ca-be66-4401-ad9b-a666d7e5e7c2.png" width="560" alt="Field Notes: Corraling Your Agents"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 John Slinkman, Sajid Mehmood · gratis, serve approvazione
+
+#### 18:30 · [Social Intel Innovators - Holiday Party Edition](https://luma.com/1fcybhhc)
+
+<a href="https://luma.com/1fcybhhc"><img src="https://images.lumacdn.com/uploads/7q/ba10e3be-7142-4cd2-8082-e564aa0ee6b6.png" width="560" alt="Social Intel Innovators - Holiday Party Edition"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.3 mi · SENZA CATEGORIA
+- 👤 Siftsy, Brett Dashevsky · gratis, serve approvazione
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 17:00 · [The Studio Fireside Chat: Jesper Kristensen (Co-founder of Direct, founder of PsiFi) and Steven McPherson (Direct)](https://luma.com/d41t2q78)
+
+<a href="https://luma.com/d41t2q78"><img src="https://images.lumacdn.com/uploads/2h/575e75d9-c567-4f1e-8e38-373fa852e9c5.jpg" width="560" alt="The Studio Fireside Chat: Jesper Kristensen (Co-founder of Direct, founder of PsiFi) and Steven McPherson (Direct)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · CRYPTO
+- 👤 Manuel Rinaldi, Monad Foundation · gratis, serve approvazione, 115 posti rimasti
+
+#### 18:00 · [Plural x Kubernetes December Meetup, with speakers Nathaniel Endick (CI/CD Pipeline Design) & Cedric Clyburn (Distributed AI Inference)](https://luma.com/sohhwgrt)
+
+<a href="https://luma.com/sohhwgrt"><img src="https://images.lumacdn.com/uploads/es/f485afdf-8910-4f36-9d28-d809e3c29fb7.png" width="560" alt="Plural x Kubernetes December Meetup, with speakers Nathaniel Endick (CI/CD Pipeline Design) &amp; Cedric Clyburn (Distributed AI Inference)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · AI
+- 👤 Joy Jing, Aaron Smallberg, Michael Guarino · gratis, serve approvazione, 33 posti rimasti
+
+#### 18:00 · [Live Podcast: How to Grow Your Audience in 2027](https://luma.com/kit-zi2v)
+
+<a href="https://luma.com/kit-zi2v"><img src="https://images.lumacdn.com/uploads/d4/30b08d1f-ea45-4050-bd1a-edd40cf928e6.jpg" width="560" alt="Live Podcast: How to Grow Your Audience in 2027"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · SENZA CATEGORIA
+- 👤 Nathan Barry · gratis, 104 posti rimasti
+
+#### 19:30 · [An Evening of Black Studies: We Charge Genocide](https://luma.com/etlipwez)
+
+<a href="https://luma.com/etlipwez"><img src="https://images.lumacdn.com/uploads/pv/8bbb70a2-18ac-4fd2-9090-ffb8d776655e.png" width="560" alt="An Evening of Black Studies: We Charge Genocide"></a>
+
+- 📍 880 Park Pl, Brooklyn, NY · 4.1 mi · BOOKS
+- 👤 Shane Young · gratis
+
+### 🟧 Giovedì 17 dicembre
+
+#### 08:00 · [Morning Breathwork Experience at Lululemon Williamsburg](https://luma.com/mi06fl48)
+
+<a href="https://luma.com/mi06fl48"><img src="https://images.lumacdn.com/uploads/or/79cebfde-0363-4503-9fec-18df7bdcd988.png" width="560" alt="Morning Breathwork Experience at Lululemon Williamsburg"></a>
+
+- 📍 lululemon, Brooklyn, NY · 2.4 mi · WELLNESS
+- 👤 Katia Repina · gratis, 26 posti rimasti
+
+#### 18:00 · [Vital Flash Freeze Comp Save the Date](https://luma.com/ddczjz23)
+
+<a href="https://luma.com/ddczjz23"><img src="https://images.lumacdn.com/uploads/g7/6da11d9d-f4e3-43c5-b85f-6691e8323e27.png" width="560" alt="Vital Flash Freeze Comp Save the Date"></a>
+
+- 📍 VITAL Climbing Gym - Brooklyn, Brooklyn, NY · 2.8 mi · FITNESS
+- 👤 Dangle Climb Club · gratis
+
+#### 19:00 · [The Dinner Table Club at DAHLA (West Village)](https://luma.com/DinnerTableDAHLA)
+
+<a href="https://luma.com/DinnerTableDAHLA"><img src="https://images.lumacdn.com/api-uploads/au/647f0630-0170-446e-9a25-ef1017f28297.png" width="560" alt="The Dinner Table Club at DAHLA (West Village)"></a>
+
+- 📍 Dahla, New York, NY · 1.8 mi · FOOD
+- 👤 The Dinner Table Club · a pagamento, 12 posti rimasti
+
+### 🟧 Venerdì 18 dicembre
+
+#### 13:00 · [No.2 Make Up Masterclass](https://luma.com/hquie7un)
+
+<a href="https://luma.com/hquie7un"><img src="https://images.lumacdn.com/uploads/ia/a5591ae6-5fc2-4176-9533-da69d1238f01.jpg" width="560" alt="No.2 Make Up Masterclass"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.0 mi · ARTS
+- 👤 Girls with Skills, Dani palmiotto · gratis, serve approvazione, 9 posti rimasti
+
+#### 19:00 · [Ancestral Dream Circle](https://luma.com/anz04fkk)
+
+<a href="https://luma.com/anz04fkk"><img src="https://images.lumacdn.com/uploads/yr/96348f82-1487-40eb-b0d9-fc3f2b82c1fe.jpg" width="560" alt="Ancestral Dream Circle"></a>
+
+- 📍 15 W 12th St, New York, NY · 1.6 mi · WELLNESS
+- 👤 Daniel Pagano, PhD, SCCPsy, Psychoanalyst · a pagamento, 9 posti rimasti
+
+#### 19:00 · [EOY Holiday Mixer](https://luma.com/tbwiucpm)
+
+<a href="https://luma.com/tbwiucpm"><img src="https://images.lumacdn.com/gallery-images/qw/81e458c0-74c8-479c-bd0a-eb0feba34c6e.png" width="560" alt="EOY Holiday Mixer"></a>
+
+- 📍 Unlisted, New York, NY · 0.9 mi · SENZA CATEGORIA
+- 👤 Miles Nabritt, Isaiah Maxwell, Osmel | X Series Founder · gratis
+
+#### 22:00 · [Beyond the Gala – An Exclusive Year-End Afterparty](https://luma.com/8wfwf60c)
+
+<a href="https://luma.com/8wfwf60c"><img src="https://images.lumacdn.com/uploads/ei/d59ba404-2a1d-4235-b174-75c24b4120c6.png" width="560" alt="Beyond the Gala – An Exclusive Year-End Afterparty"></a>
+
+- 📍 PUBLIC Hotel, New York, NY · 1.0 mi · TECH
+- 👤 99 YARDS, All the Party Promotion, Tony Henry · gratis, serve approvazione
+
+### 🟧 Sabato 19 dicembre
+
+#### 11:00 · [Shorebird Arts & Crafts: Sewing with Caitlyn and NYC Plover Project](https://luma.com/4dv1192t)
+
+<a href="https://luma.com/4dv1192t"><img src="https://images.lumacdn.com/uploads/j6/be135da5-a42b-4e0b-96f5-8bfc690d4d97.jpg" width="560" alt="Shorebird Arts &amp; Crafts: Sewing with Caitlyn and NYC Plover Project"></a>
+
+- 📍 Queens Public Library at Arverne, Queens, NY · 14.3 mi · ARTS + FAMILY
+- 👤 Mel Julien, Caitlyn McLaughlin · gratis, 34 posti rimasti
+
+#### 15:00 · [Manifesting Motherlode: A Sims Vision Board Party (Sponsored by The Sims)](https://luma.com/bkl4i434)
+
+<a href="https://luma.com/bkl4i434"><img src="https://images.lumacdn.com/uploads/ne/7456021b-fe47-4f2d-a433-032a1a9bf848.jpg" width="560" alt="Manifesting Motherlode: A Sims Vision Board Party (Sponsored by The Sims)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · GAMES
+- 👤 Destiny Taylor · a pagamento, 12 posti rimasti
+
+#### 18:00 · [Wreath Making & Decorating 🎄](https://luma.com/woim752w)
+
+<a href="https://luma.com/woim752w"><img src="https://images.lumacdn.com/uploads/8o/345e456d-6bfe-468f-a8bb-aa40a501d797.jpg" width="560" alt="Wreath Making &amp; Decorating 🎄"></a>
+
+- 📍 Queens, NY (indirizzo visibile solo agli iscritti) · 4.2 mi · ARTS
+- 👤 Mimi Circle · a pagamento, 15 posti rimasti
+
+### 🟧 Domenica 20 dicembre
+
+#### 11:00 · [NYC Pet Holiday Market at Graham: Sunday, Dec 20](https://luma.com/4mgijlvw)
+
+<a href="https://luma.com/4mgijlvw"><img src="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-05.png" width="560" alt="NYC Pet Holiday Market at Graham: Sunday, Dec 20"></a>
+
+- 📍 300 Graham Ave, Brooklyn, NY · 3.3 mi · ARTS + FAMILY
+- 👤 NYC Pet · gratis
+
+#### 15:00 · [Iqam Reads x Sabeel Read & Greet](https://luma.com/dwotmlen)
+
+<a href="https://luma.com/dwotmlen"><img src="https://images.lumacdn.com/uploads/vc/c7a72407-facf-4dc0-8126-8b2edd718214.jpg" width="560" alt="Iqam Reads x Sabeel Read &amp; Greet"></a>
+
+- 📍 Chashni Cafe, Montclair, NJ · 12.9 mi · ARTS + BOOKS
+- 👤 Iqam, Sabeel · gratis, 38 posti rimasti
+
+#### 19:00 · [Winter Solstice Ceremony](https://luma.com/vh8ae24y)
+
+<a href="https://luma.com/vh8ae24y"><img src="https://images.lumacdn.com/uploads/dl/3f5968ca-2674-4587-9ba1-22e071ea0b18.jpg" width="560" alt="Winter Solstice Ceremony"></a>
+
+- 📍 Held Space, Brooklyn, NY · 3.0 mi · WELLNESS
+- 👤 Lauren Schiffer · a pagamento, 22 posti rimasti
+
+### 🟧 Lunedì 4 gennaio
+
+#### 17:00 · [Clinton Hill Middle School Tour](https://luma.com/gyp5epps)
+
+<a href="https://luma.com/gyp5epps"><img src="https://images.lumacdn.com/uploads/zz/e8a614cf-2c27-4bcf-883c-4c84a2dea433.png" width="560" alt="Clinton Hill Middle School Tour"></a>
+
+- 📍 1100 Fulton St, Brooklyn, NY · 3.4 mi · FAMILY
+- 👤 Mary Allison Pritchard, KFC, Kim Hatfield · gratis, 9 posti rimasti
+
+### 🟧 Giovedì 7 gennaio
+
+#### 17:00 · [International Elementary School Tour](https://luma.com/54od0gji)
+
+<a href="https://luma.com/54od0gji"><img src="https://images.lumacdn.com/uploads/lp/d1e374b7-1b57-4a2c-8ab6-e21a4fab4e29.png" width="560" alt="International Elementary School Tour"></a>
+
+- 📍 272 Macon St, Brooklyn, NY · 4.1 mi · FAMILY
+- 👤 Mary Allison Pritchard, Shakenia Malcolm, Shavonne Marshall-Wells · gratis, 9 posti rimasti
+
+### 🟧 Sabato 9 gennaio
+
+#### 10:00 · [Lamp That Thing Workshop](https://luma.com/4pbexf9o)
+
+<a href="https://luma.com/4pbexf9o"><img src="https://images.lumacdn.com/uploads/j4/2eda53d2-b63e-4f13-bbcc-3c3005ad2280.png" width="560" alt="Lamp That Thing Workshop"></a>
+
+- 📍 20 Grand Ave, Kings County, New York · 2.4 mi · ARTS
+- 👤 RecCreate Collective · a pagamento, 13 posti rimasti
+
+### 🟧 Mercoledì 13 gennaio
+
+#### 18:30 · [School of Soft Solder: 4 Week Course](https://luma.com/ewfl1b5p)
+
+<a href="https://luma.com/ewfl1b5p"><img src="https://images.lumacdn.com/uploads/xz/db643fc6-5986-42b4-b69f-a3dcbb3e278c.png" width="560" alt="School of Soft Solder: 4 Week Course"></a>
+
+- 📍 20 Grand Ave, Kings County, New York · 2.4 mi · ARTS
+- 👤 RecCreate Collective · a pagamento, 13 posti rimasti
+
+### 🟧 Sabato 16 gennaio
+
+#### 14:30 · [留白读书会｜ 《银河铁道之夜》共读](https://luma.com/8ddtm4tr)
+
+<a href="https://luma.com/8ddtm4tr"><img src="https://images.lumacdn.com/uploads/3u/ef4086c6-2163-4ee8-8adf-8873e9b99dc7.jpg" width="560" alt="留白读书会｜ 《银河铁道之夜》共读"></a>
+
+- 📍 Capital One Café, New York, NY · 0.9 mi · ARTS + BOOKS
+- 👤 Haiying Jiang · gratis, esaurito
+
+---
+
 ## 🟦 Controllo del 4 dicembre 2026, 15:48 · 55 nuovi
 
 ### 🟧 Venerdì 4 dicembre
