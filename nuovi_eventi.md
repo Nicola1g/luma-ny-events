@@ -1,5 +1,266 @@
 # Nuovi eventi Luma - New York (tutte le categorie)
 
+## 🟦 Controllo del 13 dicembre 2026, 22:47 · 31 nuovi
+
+### 🟧 Lunedì 14 dicembre
+
+#### 10:00 · [Coworking Mondays](https://luma.com/nsbfd73e)
+
+<a href="https://luma.com/nsbfd73e"><img src="https://images.lumacdn.com/gallery-images/ac/f40df4af-1ac7-4e8b-b5c5-b015bcaa795a.png" width="560" alt="Coworking Mondays"></a>
+
+- 📍 Moxy NYC Times Square, New York, NY · 2.9 mi · SENZA CATEGORIA
+- 👤 CoworkNChill · gratis
+
+#### 11:30 · [Homeschool Ice-Skate Day](https://luma.com/hocd9s94)
+
+<a href="https://luma.com/hocd9s94"><img src="https://images.lumacdn.com/gallery-images/ni/6dead781-4636-44be-80bb-c348ca463a5b" width="560" alt="Homeschool Ice-Skate Day"></a>
+
+- 📍 Queens, NY (indirizzo visibile solo agli iscritti) · 9.3 mi · FITNESS + FAMILY
+- 👤 Katherine Pastuizaca · gratis, 5 posti rimasti
+
+### 🟧 Martedì 15 dicembre
+
+#### 11:30 · [🀄🥤 Brew & Bam @ Soldados coffee (12/15)](https://luma.com/sy5y3rjx)
+
+<a href="https://luma.com/sy5y3rjx"><img src="https://images.lumacdn.com/uploads/ua/b9d51827-a570-4a8e-a7d6-d3c3e08072cd.jpg" width="560" alt="🀄🥤 Brew &amp; Bam @ Soldados coffee (12/15)"></a>
+
+- 📍 Soldados Coffee, Closter, NJ · 18.6 mi · GAMES
+- 👤 Bergen Mahj Club · a pagamento, 13 posti rimasti
+
+#### 18:30 · [Intro to Laser Cutting & Engraving: Basic Use & Safety](https://luma.com/peqfp9t1)
+
+<a href="https://luma.com/peqfp9t1"><img src="https://images.lumacdn.com/uploads/77/333c75ff-bae2-4113-a829-5eeaee3b4813.jpg" width="560" alt="Intro to Laser Cutting &amp; Engraving: Basic Use &amp; Safety"></a>
+
+- 📍 Fat Cat Fab Lab, New York, NY · 1.5 mi · TECH
+- 👤 Omar B · a pagamento, 0 posti rimasti
+
+### 🟧 Mercoledì 16 dicembre
+
+#### 10:30 · [December 16 Guided Play @cafeweekend](https://luma.com/7rch2wrw)
+
+<a href="https://luma.com/7rch2wrw"><img src="https://images.lumacdn.com/uploads/hn/78ee6d56-56de-4b28-9a0b-87823b96ec48.jpg" width="560" alt="December 16 Guided Play @cafeweekend"></a>
+
+- 📍 Cafe Weekend, Cresskill, NJ · 15.7 mi · GAMES
+- 👤 Bergen Mahj Club · a pagamento, 9 posti rimasti
+
+#### 18:15 · [Gong Journey with Samer Ghadry](https://luma.com/pwlznne0)
+
+<a href="https://luma.com/pwlznne0"><img src="https://images.lumacdn.com/uploads/sl/d56aa80b-f0b8-4aa4-8746-7b6d2418e92b.png" width="560" alt="Gong Journey with Samer Ghadry"></a>
+
+- 📍 Reforesters Laboratory, Brooklyn, NY · 2.3 mi · WELLNESS
+- 👤 Reforesters Laboratory, Samer Ghadry · a pagamento, 27 posti rimasti
+
+### 🟧 Giovedì 17 dicembre
+
+#### 18:00 · [NYC Systems December 2026](https://luma.com/99znb7s3)
+
+<a href="https://luma.com/99znb7s3"><img src="https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-16.png" width="560" alt="NYC Systems December 2026"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · TECH
+- 👤 Aaron Eline · gratis, 0 posti rimasti
+
+#### 18:30 · [watch bag charm workshop + drinks from Le Phin Cafe](https://luma.com/gq6heqjd)
+
+<a href="https://luma.com/gq6heqjd"><img src="https://images.lumacdn.com/uploads/cl/c35613a9-f0b5-49f1-a039-695397a6c998.png" width="560" alt="watch bag charm workshop + drinks from Le Phin Cafe"></a>
+
+- 📍 Lê Phin, New York, NY · 1.6 mi · ARTS
+- 👤 My Hoang · a pagamento, 1 posti rimasti
+
+### 🟧 Venerdì 18 dicembre
+
+#### 13:00 · [Funding Options for Founders Workshop](https://luma.com/jrwrmquy)
+
+<a href="https://luma.com/jrwrmquy"><img src="https://images.lumacdn.com/uploads/ne/fc52060b-5bf4-46f9-8d23-d04e62ce18b0.png" width="560" alt="Funding Options for Founders Workshop"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.1 mi · CRYPTO
+- 👤 Skyline, Daniel (Treggs) · gratis, serve approvazione
+
+#### 18:30 · [CDFi Year-End Seminar in New York](https://luma.com/fb50rqyi)
+
+<a href="https://luma.com/fb50rqyi"><img src="https://images.lumacdn.com/uploads/lw/995a7289-5865-4536-834d-0d0b25ec552e.png" width="560" alt="CDFi Year-End Seminar in New York"></a>
+
+- 📍 WeWork Office Space & Coworking, New York, NY · 3.1 mi · CRYPTO
+- 👤 Young Suk · gratis, serve approvazione
+
+### 🟧 Sabato 19 dicembre
+
+#### 11:00 · [Closet Sale & Holiday Toy Drive](https://luma.com/7nihrpo2)
+
+<a href="https://luma.com/7nihrpo2"><img src="https://images.lumacdn.com/uploads/5a/5d20cb5b-2c42-43d8-b735-dc6e026358dd.png" width="560" alt="Closet Sale &amp; Holiday Toy Drive"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.2 mi · SENZA CATEGORIA
+- 👤 shauna faulisi · gratis, serve approvazione
+
+#### 13:00 · [Fireside Chat: Go-to-Market in the AI Era](https://luma.com/x5ccsdd0)
+
+<a href="https://luma.com/x5ccsdd0"><img src="https://images.lumacdn.com/uploads/93/91642740-cab4-49ba-a6ee-8d2aa74b33fa.webp" width="560" alt="Fireside Chat: Go-to-Market in the AI Era"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.7 mi · AI
+- 👤 Lucia Liu, Breakline Society · gratis, serve approvazione, 12 posti rimasti
+
+#### 18:00 · [Jingle Paws Howliday Karaoke!](https://luma.com/borisand-ajxz)
+
+<a href="https://luma.com/borisand-ajxz"><img src="https://images.lumacdn.com/uploads/24/47dc31c6-66da-4cee-85af-defc98b21b2d.jpg" width="560" alt="Jingle Paws Howliday Karaoke!"></a>
+
+- 📍 Boris & Horton, New York, NY · 1.7 mi · SENZA CATEGORIA
+- 👤 Boris Horton · gratis
+
+#### 19:00 · [LISTENING SESSION | Music To Play In The Dark](https://luma.com/t50idjql)
+
+<a href="https://luma.com/t50idjql"><img src="https://images.lumacdn.com/uploads/uf/9d7d34dc-28d7-40a0-a52d-37bfe90511a1.jpg" width="560" alt="LISTENING SESSION | Music To Play In The Dark"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · ARTS
+- 👤 OOO, Studio Wenjüe Lu, Jiaqi Studio · a pagamento, 52 posti rimasti
+
+#### 19:00 · [Philosophy at the Museum: Machiavellianism and Armor](https://luma.com/x7zs8r93)
+
+<a href="https://luma.com/x7zs8r93"><img src="https://images.lumacdn.com/uploads/b6/daf3340c-aa9e-411f-883b-bceba9b58cb0.jpg" width="560" alt="Philosophy at the Museum: Machiavellianism and Armor"></a>
+
+- 📍 The Metropolitan Museum of Art, New York, New York · 5.1 mi · SENZA CATEGORIA
+- 👤 New York Philosophical Society, Weiyang Gao, Kirstin Varallo · a pagamento, serve approvazione, 18 posti rimasti
+
+### 🟧 Domenica 20 dicembre
+
+#### 09:30 · [Winter Solstice Sound & Flow](https://luma.com/vvj1ejpa)
+
+<a href="https://luma.com/vvj1ejpa"><img src="https://images.lumacdn.com/uploads/2y/616174ae-c60f-4a5e-8fcf-4cc395905a10.jpg" width="560" alt="Winter Solstice Sound &amp; Flow"></a>
+
+- 📍 Alta Dispensary, New York, NY · 0.8 mi · WELLNESS
+- 👤 Samantha Martins · a pagamento, 11 posti rimasti
+
+#### 12:00 · [Weekly Walk](https://luma.com/tju68793)
+
+<a href="https://luma.com/tju68793"><img src="https://images.lumacdn.com/event-covers/4h/463a671f-58df-4081-8411-444db061afd1.jpg" width="560" alt="Weekly Walk"></a>
+
+- 📍 Adventure Playground, New York, NY · 4.4 mi · FITNESS
+- 👤 City Girls Who Walk · gratis
+
+### 🟧 Giovedì 24 dicembre
+
+#### 19:00 · [Game Night](https://luma.com/lt457pc9)
+
+<a href="https://luma.com/lt457pc9"><img src="https://images.lumacdn.com/uploads/cl/7625b0ea-4436-45de-a419-301940a2f1fd.jpg" width="560" alt="Game Night"></a>
+
+- 📍 Khyber Coffee and Tea House - Hackensack, Hackensack, NJ · 12.1 mi · GAMES
+- 👤 Iqam · gratis
+
+### 🟧 Martedì 29 dicembre
+
+#### 18:30 · [Cake Decorating Workshop 🍰](https://luma.com/maayans-uacf)
+
+<a href="https://luma.com/maayans-uacf"><img src="https://images.lumacdn.com/uploads/0x/ebe8e281-f54d-4ec2-baff-a52902d0130a.jpg" width="560" alt="Cake Decorating Workshop 🍰"></a>
+
+- 📍 519 Broome St 2nd floor, New York, NY · 0.8 mi · FOOD + ARTS
+- 👤 Maayan's Hospitality Group · a pagamento, 38 posti rimasti
+
+### 🟧 Venerdì 8 gennaio
+
+#### 20:00 · [Capricorn Season Breathwork Gathering](https://luma.com/8e2p1o4g)
+
+<a href="https://luma.com/8e2p1o4g"><img src="https://images.lumacdn.com/uploads/br/16184a95-4e24-48c4-b84d-38c7f15a35f2.jpg" width="560" alt="Capricorn Season Breathwork Gathering"></a>
+
+- 📍 Reforesters Laboratory, Brooklyn, NY · 2.3 mi · WELLNESS
+- 👤 Reforesters Laboratory, Eden Sky, Mina Bahadori · a pagamento, 14 posti rimasti
+
+### 🟧 Sabato 9 gennaio
+
+#### 16:00 · [破壳游戏： 推演一个目标，看见卡点和超能力](https://luma.com/1gtj59u1)
+
+<a href="https://luma.com/1gtj59u1"><img src="https://images.lumacdn.com/uploads/90/ff010d35-cae6-4a53-a020-90f763df33c7.jpg" width="560" alt="破壳游戏： 推演一个目标，看见卡点和超能力"></a>
+
+- 📍 Zenhae Spa, New York, NY · 2.9 mi · GAMES
+- 👤 由美, Leslie · gratis, 1 posti rimasti
+
+### 🟧 Lunedì 11 gennaio
+
+#### 18:00 · [Soirée Monologue](https://luma.com/bbnk7mvl)
+
+<a href="https://luma.com/bbnk7mvl"><img src="https://images.lumacdn.com/uploads/iw/160c9444-5c3f-4cfd-ac94-178067009ac7.png" width="560" alt="Soirée Monologue"></a>
+
+- 📍 Lower Manhattan, New York, NY · 0.6 mi · ARTS
+- 👤 Flo Ankah · gratis
+
+### 🟧 Martedì 12 gennaio
+
+#### 17:00 · [Downtown Elementary School Tour (2-3 Grade Director Led)](https://luma.com/6z5hsbh3)
+
+<a href="https://luma.com/6z5hsbh3"><img src="https://images.lumacdn.com/uploads/6x/1757ce22-06f6-4827-b4af-47cdfdf06d04.png" width="560" alt="Downtown Elementary School Tour (2-3 Grade Director Led)"></a>
+
+- 📍 80 Willoughby St, Brooklyn, NY · 1.8 mi · FAMILY
+- 👤 Mary Allison Pritchard, Stephanie Hernandez, Zoë Johnson · gratis, 8 posti rimasti
+
+### 🟧 Mercoledì 13 gennaio
+
+#### 10:45 · [Downtown Elementary School Tour](https://luma.com/inbydp85)
+
+<a href="https://luma.com/inbydp85"><img src="https://images.lumacdn.com/uploads/6x/1757ce22-06f6-4827-b4af-47cdfdf06d04.png" width="560" alt="Downtown Elementary School Tour"></a>
+
+- 📍 80 Willoughby St, Brooklyn, NY · 1.8 mi · FAMILY
+- 👤 Mary Allison Pritchard, Stephanie Hernandez, Zoë Johnson · gratis, 9 posti rimasti
+
+### 🟧 Sabato 16 gennaio
+
+#### 14:00 · [Curatorial Walkthough of TzTa ትዝታ Ethiopian Jewish Worlds](https://luma.com/yy32966p)
+
+<a href="https://luma.com/yy32966p"><img src="https://images.lumacdn.com/uploads/t5/c1560bb5-d13a-45c3-950f-2653430b8391.jpg" width="560" alt="Curatorial Walkthough of TzTa ትዝታ Ethiopian Jewish Worlds"></a>
+
+- 📍 Fridman Gallery, New York, NY · 0.8 mi · ARTS
+- 👤 Fridman Gallery · gratis
+
+### 🟧 Martedì 19 gennaio
+
+#### 18:30 · [Coaster Painting 🎨](https://luma.com/wvhm623c)
+
+<a href="https://luma.com/wvhm623c"><img src="https://images.lumacdn.com/uploads/lx/414c2550-32c6-47b7-98f5-36ec6c7669c1.jpg" width="560" alt="Coaster Painting 🎨"></a>
+
+- 📍 Fluffy Fluffy Cafe & Bar, New York, NY · 1.6 mi · ARTS
+- 👤 Craft Club NYC · a pagamento, 10 posti rimasti
+
+### 🟧 Mercoledì 20 gennaio
+
+#### 18:30 · [MOST Networking Event (Finance/Investments/Tech)](https://luma.com/d569jdce)
+
+<a href="https://luma.com/d569jdce"><img src="https://images.lumacdn.com/uploads/wu/2e4ea804-b8f0-4c32-838e-88ef7445e475.jpg" width="560" alt="MOST Networking Event (Finance/Investments/Tech)"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · SENZA CATEGORIA
+- 👤 Olia Kalinina · a pagamento, serve approvazione, 40 posti rimasti
+
+### 🟧 Domenica 24 gennaio
+
+#### 14:00 · [Water as Portal: a Suminagashi Workshop](https://luma.com/klgqxo1f)
+
+<a href="https://luma.com/klgqxo1f"><img src="https://images.lumacdn.com/uploads/cy/d3382cb6-b7c6-471c-b2ea-d95274ec8c6a.png" width="560" alt="Water as Portal: a Suminagashi Workshop"></a>
+
+- 📍 21-07 41st Ave, Queens County, New York · 4.4 mi · ARTS
+- 👤 Queens Collaborative · a pagamento, 9 posti rimasti
+
+#### 15:00 · [Title TBA · Tomas Ortega and Simon Park](https://luma.com/rwwmbc96)
+
+<a href="https://luma.com/rwwmbc96"><img src="https://images.lumacdn.com/uploads/pb/aa9037a1-9556-45af-89f3-857ba2725f2e.png" width="560" alt="Title TBA · Tomas Ortega and Simon Park"></a>
+
+- 📍 Warren Weaver Hall (CIWW), New York, NY · 1.2 mi · TECH
+- 👤 Justin Asher · gratis
+
+### 🟧 Martedì 26 gennaio
+
+#### 17:00 · [Launching Technology Ventures from your PhD](https://luma.com/sldy7owq)
+
+<a href="https://luma.com/sldy7owq"><img src="https://images.lumacdn.com/event-covers/x0/ab092f04-2b7b-46a9-94d7-db622d39dc99" width="560" alt="Launching Technology Ventures from your PhD"></a>
+
+- 📍 New York, New York (indirizzo visibile solo agli iscritti) · 3.0 mi · TECH
+- 👤 Samantha Laite, Tomer Joshua, Nicholas Bartelo · gratis, serve approvazione, 117 posti rimasti
+
+### 🟧 Martedì 2 febbraio
+
+#### 17:00 · [Apache Iceberg Meetup NYC](https://luma.com/c1us394z)
+
+<a href="https://luma.com/c1us394z"><img src="https://images.unsplash.com/photo-1635944095210-23114a1fb7c0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxfHxpY2ViZXJnfGVufDF8fHx8MTc5NTYzNjg0OXww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="Apache Iceberg Meetup NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · TECH
+- 👤 Brad Miro, Sung Yun · gratis, serve approvazione, 142 posti rimasti
+
+---
+
 ## 🟦 Controllo del 12 dicembre 2026, 23:22 · 37 nuovi
 
 ### 🟧 Domenica 13 dicembre
