@@ -1,5 +1,493 @@
 # Nuovi eventi Luma - New York (tutte le categorie)
 
+## 🟦 Controllo del 18 dicembre 2026, 12:43 · 60 nuovi
+
+### 🟧 Venerdì 18 dicembre
+
+#### 14:00 · [Open Studio 🎨](https://luma.com/mimi-a5hl)
+
+<a href="https://luma.com/mimi-a5hl"><img src="https://images.lumacdn.com/uploads/xo/fb5c794d-773d-4c9f-934c-aefedb31d83d.jpg" width="560" alt="Open Studio 🎨"></a>
+
+- 📍 43-32 22nd St, Queens, NY · 4.1 mi · ARTS
+- 👤 Mimi Circle · a pagamento, serve approvazione
+
+#### 17:00 · [The Holiday Planner: Build Your Own Charm](https://luma.com/ifzx48ns)
+
+<a href="https://luma.com/ifzx48ns"><img src="https://images.lumacdn.com/uploads/d6/d2c4662d-d032-40ef-b844-603235fab882.png" width="560" alt="The Holiday Planner: Build Your Own Charm"></a>
+
+- 📍 176 9th Ave, New York, NY · 2.2 mi · ARTS
+- 👤 Min & Mon · gratis, 96 posti rimasti
+
+#### 19:00 · [Can Passion Sponsor You? · Panel Discussion (ELSEHERE)](https://luma.com/9ii8kr4s)
+
+<a href="https://luma.com/9ii8kr4s"><img src="https://images.lumacdn.com/uploads/14/d5c19cfe-432a-45b0-93b2-62884f8ada06.jpg" width="560" alt="Can Passion Sponsor You? · Panel Discussion (ELSEHERE)"></a>
+
+- 📍 56 Bogart St, Brooklyn, NY · 3.8 mi · ARTS
+- 👤 Yuyang Hu · gratis
+
+### 🟧 Sabato 19 dicembre
+
+#### 11:00 · [Handmade Holidays: Tin Embossed Gifts](https://luma.com/hzn09hkp)
+
+<a href="https://luma.com/hzn09hkp"><img src="https://images.lumacdn.com/uploads/ia/8a6a6a0d-4551-46b6-92fc-34594221d290.jpg" width="560" alt="Handmade Holidays: Tin Embossed Gifts"></a>
+
+- 📍 257 Varet St, Brooklyn, NY · 3.8 mi · ARTS
+- 👤 loverworld · a pagamento, 7 posti rimasti
+
+#### 13:00 · [ep/bc-1 live sets: crates of the ancestors + nishévitha](https://luma.com/0nhxxz4h)
+
+<a href="https://luma.com/0nhxxz4h"><img src="https://images.lumacdn.com/uploads/w3/6b652262-e10e-4863-b345-c0351955854d.png" width="560" alt="ep/bc-1 live sets: crates of the ancestors + nishévitha"></a>
+
+- 📍 216 Lafayette St, New York, NY · 0.8 mi · ARTS
+- 👤 teenage engineering department store · gratis
+
+#### 14:00 · [H.u.b. Sound DJS: The S & C Bday Jam](https://luma.com/lbr784cd)
+
+<a href="https://luma.com/lbr784cd"><img src="https://images.lumacdn.com/uploads/7c/c29d6d01-f12e-4a14-bc24-ac7a4a5aeb56.png" width="560" alt="H.u.b. Sound DJS: The S &amp; C Bday Jam"></a>
+
+- 📍 12-09 Astoria Blvd, Queens, NY · 5.7 mi · ARTS
+- 👤 Sage HH · gratis
+
+#### 17:00 · [The Holiday Planner: Painting Night with Artist Herikita](https://luma.com/s7kgvpf8)
+
+<a href="https://luma.com/s7kgvpf8"><img src="https://images.lumacdn.com/uploads/1v/457c1402-0d7b-45a4-b926-15eb1730e6e7.png" width="560" alt="The Holiday Planner: Painting Night with Artist Herikita"></a>
+
+- 📍 176 9th Ave, New York, NY · 2.2 mi · ARTS
+- 👤 Min & Mon · gratis, 94 posti rimasti
+
+#### 18:00 · [Labor Art Review Holiday Party](https://luma.com/82ke9j9e)
+
+<a href="https://luma.com/82ke9j9e"><img src="https://images.lumacdn.com/uploads/hp/1419f29e-1113-4aac-b7de-d23ffc2ce1f5.png" width="560" alt="Labor Art Review Holiday Party"></a>
+
+- 📍 Starr Bar, Brooklyn, NY · 4.4 mi · ARTS
+- 👤 Barrie Cline · gratis
+
+#### 20:00 · [Pull Up for Juju: Her First Live Set 🎤](https://luma.com/o4xv50wf)
+
+<a href="https://luma.com/o4xv50wf"><img src="https://images.lumacdn.com/uploads/4u/1960fcca-3e08-4e32-9c8a-94fc39c17241.jpg" width="560" alt="Pull Up for Juju: Her First Live Set 🎤"></a>
+
+- 📍 The Bronx Beer Hall, Bronx, NY · 11.5 mi · ARTS
+- 👤 Rudy Blanco · gratis
+
+#### 23:00 · [No Sleep Saturdays – Rooftop & Open Bar](https://luma.com/7oyumwnr)
+
+<a href="https://luma.com/7oyumwnr"><img src="https://images.lumacdn.com/uploads/kz/4f323f91-8ae7-4370-9df4-7573db5c0834.png" width="560" alt="No Sleep Saturdays – Rooftop &amp; Open Bar"></a>
+
+- 📍 95 Delancey St, New York, NY · 1.0 mi · SENZA CATEGORIA
+- 👤 All the Party Promotion, Max Millie, Stephanie Rose Marie · a pagamento, serve approvazione
+
+### 🟧 Domenica 20 dicembre
+
+#### 14:00 · [Women Who Lead: Holiday Female Founder Reset by After Hours Club](https://luma.com/kxgibux8)
+
+<a href="https://luma.com/kxgibux8"><img src="https://images.lumacdn.com/uploads/w5/8ba85337-f955-452e-8902-43e67e26e47b.png" width="560" alt="Women Who Lead: Holiday Female Founder Reset by After Hours Club"></a>
+
+- 📍 Element Brooklyn Gallery of Scent, New York, NY · 0.4 mi · ARTS + WELLNESS
+- 👤 After Hours Club · a pagamento, serve approvazione, 17 posti rimasti
+
+#### 16:00 · [Christmas Charity Fashion Show](https://luma.com/977nyyuk)
+
+<a href="https://luma.com/977nyyuk"><img src="https://images.lumacdn.com/uploads/w9/687a345b-6a3e-44ef-a6bd-855f0f8dc248.jpg" width="560" alt="Christmas Charity Fashion Show"></a>
+
+- 📍 641 62nd St unit c, Brooklyn, NY · 5.3 mi · ARTS
+- 👤 Jack Ho · a pagamento
+
+#### 16:00 · [Nueva York Navidad](https://luma.com/zriac9pq)
+
+<a href="https://luma.com/zriac9pq"><img src="https://images.lumacdn.com/uploads/26/3d705497-c28f-486a-9bad-b9628f81be0d.jpg" width="560" alt="Nueva York Navidad"></a>
+
+- 📍 SAPOARA Restaurant & Bar, New York, NY · 6.9 mi · ARTS
+- 👤 Artists for Puerto Rico · a pagamento
+
+### 🟧 Lunedì 21 dicembre
+
+#### 10:00 · [Micro Monday's Coworking](https://luma.com/yf8aolmo)
+
+<a href="https://luma.com/yf8aolmo"><img src="https://images.lumacdn.com/uploads/6d/df53659d-86d5-424d-97c0-2cbd755799de.png" width="560" alt="Micro Monday&#x27;s Coworking"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.6 mi · AI
+- 👤 Jonathan K · gratis
+
+#### 18:30 · [New Year/Solstice Vision Boarding](https://luma.com/3ayg0y0m)
+
+<a href="https://luma.com/3ayg0y0m"><img src="https://images.unsplash.com/photo-1521176437925-c7efad6226c6?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw1fHxzdW5zZXQlMjBmb3Jlc3QlMjBzbm93fGVufDF8fHx8MTc5NzMxMDAwNXww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="New Year/Solstice Vision Boarding"></a>
+
+- 📍 TALEA Beer Co. - Cobble Hill, Brooklyn, NY · 1.9 mi · ARTS
+- 👤 Arielle Kaye · gratis
+
+#### 20:30 · [Crown Heights Somatic Breathwork Group](https://luma.com/oeg5nogp)
+
+<a href="https://luma.com/oeg5nogp"><img src="https://images.lumacdn.com/uploads/hu/55ebcdef-24d2-4483-aafe-377ff364948a.jpg" width="560" alt="Crown Heights Somatic Breathwork Group"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 4.5 mi · WELLNESS
+- 👤 Devorah Leah Eilenberg · a pagamento, serve approvazione, 5 posti rimasti
+
+### 🟧 Martedì 22 dicembre
+
+#### 10:30 · [Holiday Breakfast](https://luma.com/28wx8zem)
+
+<a href="https://luma.com/28wx8zem"><img src="https://images.lumacdn.com/uploads/fk/55805f0f-afee-45b9-a794-a434a3a9d887.png" width="560" alt="Holiday Breakfast"></a>
+
+- 📍 Keller Williams Realty Gold Coast, Manhasset, NY · 16.7 mi · FOOD
+- 👤 Keller Williams Gold Coast · gratis
+
+### 🟧 Venerdì 25 dicembre
+
+#### 16:00 · [don't spend xmas alone!](https://luma.com/xmasstogether)
+
+<a href="https://luma.com/xmasstogether"><img src="https://images.lumacdn.com/uploads/pq/56269b50-fd38-44a2-b9ca-698e11a399f6.png" width="560" alt="don&#x27;t spend xmas alone!"></a>
+
+- 📍 Bronx, NY (indirizzo visibile solo agli iscritti) · 10.1 mi · SENZA CATEGORIA
+- 👤 soft(spaces) · a pagamento, 47 posti rimasti
+
+### 🟧 Sabato 26 dicembre
+
+#### 15:00 · [Holiday Cookie Swap](https://luma.com/puwz7aln)
+
+<a href="https://luma.com/puwz7aln"><img src="https://images.lumacdn.com/uploads/91/b1fc857b-55af-45ab-8887-4c7383f1ac1e.png" width="560" alt="Holiday Cookie Swap"></a>
+
+- 📍 342 Hewes St, Brooklyn, NY · 2.9 mi · FOOD
+- 👤 Come Forever Garage · gratis
+
+### 🟧 Domenica 27 dicembre
+
+#### 11:00 · [The Art of a Slow Morning](https://luma.com/akh3rb3f)
+
+<a href="https://luma.com/akh3rb3f"><img src="https://images.lumacdn.com/uploads/oz/00d830c3-f8b9-47b6-9d5d-d6ee0957c763.jpg" width="560" alt="The Art of a Slow Morning"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.0 mi · FOOD
+- 👤 teagather · a pagamento, 5 posti rimasti
+
+#### 14:00 · [NCL: Manifesting Your Dreams 2027](https://luma.com/r9qh3s3c)
+
+<a href="https://luma.com/r9qh3s3c"><img src="https://images.lumacdn.com/uploads/x8/96b70e5a-78a9-4b1b-86d9-d6b0ad9ad2b6.jpg" width="560" alt="NCL: Manifesting Your Dreams 2027"></a>
+
+- 📍 Queens, NY (indirizzo visibile solo agli iscritti) · 4.3 mi · WELLNESS
+- 👤 NamasteCity Life · gratis, serve approvazione, 0 posti rimasti
+
+### 🟧 Lunedì 4 gennaio
+
+#### 10:30 · [Windsor Terrace Middle School Tour](https://luma.com/5an0snxm)
+
+<a href="https://luma.com/5an0snxm"><img src="https://images.lumacdn.com/uploads/iq/01a0bb20-66f4-4323-aa85-80ce3c5995b1.png" width="560" alt="Windsor Terrace Middle School Tour"></a>
+
+- 📍 3002 Fort Hamilton Pkwy, Brooklyn, NY · 4.7 mi · FAMILY
+- 👤 Mary Allison Pritchard, Riley Weaver, Christel mitchell · gratis, 15 posti rimasti
+
+### 🟧 Mercoledì 6 gennaio
+
+#### 18:00 · [January Book Club (Steeped in Stories)](https://luma.com/ozxone02)
+
+<a href="https://luma.com/ozxone02"><img src="https://images.lumacdn.com/uploads/3a/15efc3f3-ba5e-4fc6-b0b0-607a88070339.jpg" width="560" alt="January Book Club (Steeped in Stories)"></a>
+
+- 📍 MOKAFÉ, New York, NY · 3.3 mi · ARTS + BOOKS
+- 👤 Steeped in Stories · gratis
+
+#### 18:00 · [BORDERLESS HAPPY HOUR 🌎🍻](https://luma.com/ewa19gg8)
+
+<a href="https://luma.com/ewa19gg8"><img src="https://images.lumacdn.com/uploads/yr/c1df7f29-092a-4718-963f-10b87d819a5f.png" width="560" alt="BORDERLESS HAPPY HOUR 🌎🍻"></a>
+
+- 📍 Waiting on a Friend, New York, NY · 1.8 mi · SENZA CATEGORIA
+- 👤 Borderless · gratis
+
+#### 18:15 · [CSLI Event #4 Merrick](https://luma.com/l5jkvzrx)
+
+<a href="https://luma.com/l5jkvzrx"><img src="https://images.unsplash.com/photo-1646816185462-b9970adda183?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxMXx8YmlnJTIwa2lkcyUyMGhlbHBpbmclMjBsaXR0bGUlMjBraWRzfGVufDF8fHx8MTc5NTEwMzQ0MXww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="CSLI Event #4 Merrick"></a>
+
+- 📍 Merrick Golf Club Clubhouse, Merrick, NY · 23.8 mi · SENZA CATEGORIA
+- 👤 Amy Rosenkrantz · gratis
+
+### 🟧 Giovedì 7 gennaio
+
+#### 10:00 · [Made for Mothers North Jersey: Find Your People, Find Your Voice with Maria Del Russo](https://luma.com/ifiwrd8h)
+
+<a href="https://luma.com/ifiwrd8h"><img src="https://images.lumacdn.com/uploads/59/6c3a7033-3e63-44dd-be0b-089b304ec683.png" width="560" alt="Made for Mothers North Jersey: Find Your People, Find Your Voice with Maria Del Russo"></a>
+
+- 📍 Parteaz, East Hanover, NJ · 21.2 mi · FAMILY
+- 👤 Kylie Cimaglia · a pagamento, 27 posti rimasti
+
+### 🟧 Domenica 10 gennaio
+
+#### 18:15 · [Laura Wolf & Charlotte Jacobs at Reforesters Lab](https://luma.com/dg0crspl)
+
+<a href="https://luma.com/dg0crspl"><img src="https://images.lumacdn.com/uploads/ag/1c91725b-b3f7-4143-875b-a9ddc16474bd.png" width="560" alt="Laura Wolf &amp; Charlotte Jacobs at Reforesters Lab"></a>
+
+- 📍 Reforesters Laboratory, Brooklyn, NY · 2.3 mi · ARTS
+- 👤 Reforesters Laboratory, Charlotte Jacobs, Laura Wolf · a pagamento, 41 posti rimasti
+
+### 🟧 Lunedì 11 gennaio
+
+#### 18:30 · [Retail Invitational](https://luma.com/ct3ztal8)
+
+<a href="https://luma.com/ct3ztal8"><img src="https://images.lumacdn.com/uploads/v2/54aa8423-dcc4-4a14-9083-ad17196ca896.png" width="560" alt="Retail Invitational"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.2 mi · GAMES
+- 👤 Lauren Jones · gratis, serve approvazione, 126 posti rimasti
+
+### 🟧 Martedì 12 gennaio
+
+#### 18:30 · [Finance Leadership Dinner with Tabs and Deloitte](https://luma.com/q0xyrh8r)
+
+<a href="https://luma.com/q0xyrh8r"><img src="https://images.lumacdn.com/uploads/6u/5e98b4c7-10f1-4a59-88fb-dd5780247d65.png" width="560" alt="Finance Leadership Dinner with Tabs and Deloitte"></a>
+
+- 📍 Rezdôra, New York, NY · 2.0 mi · SENZA CATEGORIA
+- 👤 Lily Wang, Jenna Sekutera, Adam Rochman · gratis, serve approvazione
+
+### 🟧 Mercoledì 13 gennaio
+
+#### 17:30 · [VC Late Night: No Slop. Some AI.](https://luma.com/f1vtz3u9)
+
+<a href="https://luma.com/f1vtz3u9"><img src="https://images.lumacdn.com/uploads/6y/c7d6042b-91be-4bc9-a8e8-3207c5ff7f52.jpg" width="560" alt="VC Late Night: No Slop. Some AI."></a>
+
+- 📍 Casa Komos, New York, NY · 1.7 mi · TECH + ARTS
+- 👤 Matthew Hooper, Alex Trotta · gratis, serve approvazione, 91 posti rimasti
+
+#### 18:00 · [AI AFTER: NYC Founders & Entrepreneurs Afterwork Hangout #11 @230 Fifth Rooftop (INDOOR)](https://luma.com/bl0qr1wm)
+
+<a href="https://luma.com/bl0qr1wm"><img src="https://images.lumacdn.com/uploads/1r/1832b8dd-dd32-4607-b97a-9071b7a195b1.png" width="560" alt="AI AFTER: NYC Founders &amp; Entrepreneurs Afterwork Hangout #11 @230 Fifth Rooftop (INDOOR)"></a>
+
+- 📍 230 Fifth Rooftop Bar, New York, NY · 2.3 mi · AI
+- 👤 Barcelona Digital Nomads · gratis
+
+#### 18:30 · [Finance Leaders Dinner: 2027 Priorities | Mercury x Rillet](https://luma.com/a3e66f21)
+
+<a href="https://luma.com/a3e66f21"><img src="https://images.lumacdn.com/uploads/ei/88021821-dbfc-470d-b5f0-3a6930ed0a03.png" width="560" alt="Finance Leaders Dinner: 2027 Priorities | Mercury x Rillet"></a>
+
+- 📍 The Clocktower, New York, NY · 2.2 mi · SENZA CATEGORIA
+- 👤 Holly Hanson, Darragh Collins · gratis, serve approvazione
+
+### 🟧 Giovedì 14 gennaio
+
+#### 17:00 · [NYC E-Commerce Seller Club January Meetup](https://luma.com/0phsz51z)
+
+<a href="https://luma.com/0phsz51z"><img src="https://images.lumacdn.com/uploads/po/5624d455-3b60-42a5-9038-413dc5a6fda6.png" width="560" alt="NYC E-Commerce Seller Club January Meetup"></a>
+
+- 📍 Studio at The JACX, Queens, NY · 4.3 mi · SENZA CATEGORIA
+- 👤 Jack Jiang · gratis, serve approvazione, 47 posti rimasti
+
+#### 18:00 · [Black Women in Audio's Last Call First Draft](https://luma.com/9n1ix3hi)
+
+<a href="https://luma.com/9n1ix3hi"><img src="https://images.lumacdn.com/uploads/11/080b5cbc-3739-43d6-b1ef-93912b84d074.png" width="560" alt="Black Women in Audio&#x27;s Last Call First Draft"></a>
+
+- 📍 Marche Rue Dix Shop & Beauty Salon, Brooklyn, NY · 3.9 mi · ARTS
+- 👤 Miah Hardy · a pagamento
+
+#### 18:00 · [On Imagining Otherwise: A Reading and Panel](https://luma.com/113mbhzy)
+
+<a href="https://luma.com/113mbhzy"><img src="https://images.lumacdn.com/uploads/di/fe5a7fee-c57d-4c29-88f9-71a0a840c8f2.jpg" width="560" alt="On Imagining Otherwise: A Reading and Panel"></a>
+
+- 📍 Printed Matter, Inc., New York, NY · 2.6 mi · ARTS + BOOKS
+- 👤 Kaye, Regine Malibiran · gratis
+
+#### 18:00 · [Opening Reception — Black Forest Library: Soup Kitchen](https://luma.com/vanalen-j3zo)
+
+<a href="https://luma.com/vanalen-j3zo"><img src="https://images.lumacdn.com/uploads/ch/57970bb5-5580-4409-8f7e-a543c1618da3.png" width="560" alt="Opening Reception — Black Forest Library: Soup Kitchen"></a>
+
+- 📍 Van Alen Institute, Brooklyn, NY · 2.4 mi · ARTS
+- 👤 Van Alen Institute, Black Forest · gratis
+
+### 🟧 Venerdì 15 gennaio
+
+#### 19:00 · [Evening Reception with Ocean Agentics](https://luma.com/pi4f9g68)
+
+<a href="https://luma.com/pi4f9g68"><img src="https://images.lumacdn.com/uploads/qx/4cb0d44d-49e6-4a8d-8698-3b49f35e2e08.jpg" width="560" alt="Evening Reception with Ocean Agentics"></a>
+
+- 📍 Ophelia Lounge NYC, New York, NY · 3.5 mi · TECH + CLIMATE
+- 👤 Danielle Turner · gratis, serve approvazione
+
+### 🟧 Domenica 17 gennaio
+
+#### 13:00 · [Cozy Yoga Rest & Read 🫖 (Williamsburg)](https://luma.com/r4lkichk)
+
+<a href="https://luma.com/r4lkichk"><img src="https://images.lumacdn.com/uploads/ub/401ac2a2-aa04-4165-815d-7bf0cf46eee5.jpg" width="560" alt="Cozy Yoga Rest &amp; Read 🫖 (Williamsburg)"></a>
+
+- 📍 Reforesters Laboratory, Kings County, New York · 2.3 mi · FITNESS + WELLNESS + BOOKS
+- 👤 Reforesters Laboratory, NY Yoga Club · a pagamento, 3 posti rimasti
+
+### 🟧 Martedì 19 gennaio
+
+#### 17:30 · [Toast to 2027: Friends & Founders Mixer](https://luma.com/k1tbz2o6)
+
+<a href="https://luma.com/k1tbz2o6"><img src="https://images.lumacdn.com/uploads/kf/599fb1b0-6898-4128-ae3f-ebe546355268.png" width="560" alt="Toast to 2027: Friends &amp; Founders Mixer"></a>
+
+- 📍 Sound + Fury Brewery and Kitchen, Brooklyn, NY · 1.8 mi · TECH + CLIMATE
+- 👤 Urban Future Lab · gratis
+
+#### 18:00 · [Build Your 2027: LEGO® x Human Design Lab](https://luma.com/3vpchq5v)
+
+<a href="https://luma.com/3vpchq5v"><img src="https://images.lumacdn.com/uploads/en/cfe5b2ec-540f-4d8d-a004-9f9645c1ef0d.jpg" width="560" alt="Build Your 2027: LEGO® x Human Design Lab"></a>
+
+- 📍 Fabrik NYC, New York, New York · 0.7 mi · SENZA CATEGORIA
+- 👤 Tijana Buric, Fabrik NYC, Saad Bin Tariq · a pagamento, serve approvazione, 24 posti rimasti
+
+#### 20:00 · [Animation Nights New York (ANNY) at The Gutter Spare Room!](https://luma.com/se5csva0)
+
+<a href="https://luma.com/se5csva0"><img src="https://images.lumacdn.com/event-covers/7f/a59ef448-dc7e-44bf-8e38-d3c56f1dd0b3" width="560" alt="Animation Nights New York (ANNY) at The Gutter Spare Room!"></a>
+
+- 📍 Kings County, New York (indirizzo visibile solo agli iscritti) · 2.9 mi · ARTS
+- 👤 Animation Nights · gratis
+
+### 🟧 Mercoledì 20 gennaio
+
+#### 08:30 · [NYC 1 Million Cups](https://luma.com/dwr2msia)
+
+<a href="https://luma.com/dwr2msia"><img src="https://images.lumacdn.com/event-covers/8y/b063e149-9e26-4629-9f9d-a14b66cecc5c.png" width="560" alt="NYC 1 Million Cups"></a>
+
+- 📍 Edge Studio Voice Over, New York, New York · 3.3 mi · TECH
+- 👤 Tech Incubator at Queens College · gratis
+
+#### 09:00 · [Together Hospitality Roundtable @ Ludico](https://luma.com/oighadaf)
+
+<a href="https://luma.com/oighadaf"><img src="https://images.lumacdn.com/uploads/gl/1866205b-978a-4cc5-8b19-edc677a74e54.png" width="560" alt="Together Hospitality Roundtable @ Ludico"></a>
+
+- 📍 Ludico Tribeca, New York, NY · 0.4 mi · SENZA CATEGORIA
+- 👤 Together Hospitality · gratis, serve approvazione
+
+### 🟧 Giovedì 21 gennaio
+
+#### 09:00 · [Reproductive Rights & Access in 2027 & Beyond: A Funder Briefing](https://luma.com/igqk60dv)
+
+<a href="https://luma.com/igqk60dv"><img src="https://images.lumacdn.com/uploads/01/56f261f4-136f-45b8-b632-0e53d21afdc9.png" width="560" alt="Reproductive Rights &amp; Access in 2027 &amp; Beyond: A Funder Briefing"></a>
+
+- 📍 The J.M. Kaplan Fund, New York, NY · 2.2 mi · SENZA CATEGORIA
+- 👤 Elena Cata, Risa Kaufman, Lenore Davis · gratis, 46 posti rimasti
+
+#### 17:30 · [Claude for Marketers: A Hands-On Workshop](https://luma.com/xfgmdose)
+
+<a href="https://luma.com/xfgmdose"><img src="https://images.lumacdn.com/uploads/jd/a1fa81e0-dd8b-41d6-8ad7-b2d4d11d0c98.png" width="560" alt="Claude for Marketers: A Hands-On Workshop"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.7 mi · AI
+- 👤 Alex Disler, Matt Shenton, Vladimir Litoshenko · gratis, serve approvazione, 57 posti rimasti
+
+### 🟧 Venerdì 22 gennaio
+
+#### 19:30 · [Star Trek Game Night](https://luma.com/3dq5p854)
+
+<a href="https://luma.com/3dq5p854"><img src="https://images.lumacdn.com/uploads/6r/9f29330f-3983-4eb5-82f4-17ad5f693cca.webp" width="560" alt="Star Trek Game Night"></a>
+
+- 📍 McHale's Bar & Grill, New York, NY · 3.6 mi · GAMES
+- 👤 Starbase NYC · gratis
+
+#### 21:00 · [ZāR: A Fresh New Year](https://luma.com/m2ocfiuy)
+
+<a href="https://luma.com/m2ocfiuy"><img src="https://images.lumacdn.com/uploads/9p/e1862404-76fd-43eb-83ac-5eb0a46c7379.jpg" width="560" alt="ZāR: A Fresh New Year"></a>
+
+- 📍 Othership Williamsburg, Brooklyn, NY · 2.6 mi · WELLNESS
+- 👤 ZāR, Hazem Shoirah, Rodrigue Karam · a pagamento, serve approvazione, 163 posti rimasti
+
+### 🟧 Sabato 23 gennaio
+
+#### 09:30 · [Girl Scout Entrepreneurship and Innovation Workshop with Liberty Mutual](https://luma.com/i1zwt4nk)
+
+<a href="https://luma.com/i1zwt4nk"><img src="https://images.lumacdn.com/gallery-images/3i/dc2c8a40-d4c1-4450-9149-cb698ee34b4b" width="560" alt="Girl Scout Entrepreneurship and Innovation Workshop with Liberty Mutual"></a>
+
+- 📍 Girl Scouts of Nassau County, Garden City, NY · 20.5 mi · FAMILY
+- 👤 GSNC · gratis, 0 posti rimasti
+
+### 🟧 Martedì 26 gennaio
+
+#### 17:00 · [CaptivateConnect: AI Unfiltered NYC](https://luma.com/captivateconnect-nyc27)
+
+<a href="https://luma.com/captivateconnect-nyc27"><img src="https://images.lumacdn.com/uploads/vf/022d3014-60e9-4b7a-b972-263e12699a18.png" width="560" alt="CaptivateConnect: AI Unfiltered NYC"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.4 mi · AI
+- 👤 CaptivateIQ · gratis, serve approvazione, 26 posti rimasti
+
+### 🟧 Mercoledì 27 gennaio
+
+#### 17:00 · [The Future of Trade Credit Insurance Careers](https://luma.com/u1a1kaub)
+
+<a href="https://luma.com/u1a1kaub"><img src="https://images.lumacdn.com/uploads/uw/cabb2bbb-df89-461f-92ff-f8958289a284.png" width="560" alt="The Future of Trade Credit Insurance Careers"></a>
+
+- 📍 The Aurelian, New York, NY · 3.7 mi · SENZA CATEGORIA
+- 👤 Lizzy Legge · gratis
+
+#### 17:30 · [Idea to MVP with AI Tools \[AEC Curricular Series\]](https://luma.com/nmpqpzkl)
+
+<a href="https://luma.com/nmpqpzkl"><img src="https://images.lumacdn.com/event-covers/nb/151b5717-12d3-424f-a3b8-6df7ba8e6866.png" width="560" alt="Idea to MVP with AI Tools [AEC Curricular Series]"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.8 mi · SENZA CATEGORIA
+- 👤 Mercan Topkara, Ngozi Odita, SLP NYC Alumni Engagement Committee · gratis, serve approvazione, 63 posti rimasti
+
+#### 18:30 · [IN GLORIOUS SMELL-O-VISION! A scented film screening](https://luma.com/uilw9ft9)
+
+<a href="https://luma.com/uilw9ft9"><img src="https://images.lumacdn.com/uploads/uo/db6e23ec-349f-490e-abb2-4d5b943f7dea.jpg" width="560" alt="IN GLORIOUS SMELL-O-VISION! A scented film screening"></a>
+
+- 📍 FUGUE GALLERY, New York, NY · 0.6 mi · ARTS
+- 👤 Fugue Gallery, Andreas Keller, Helena from Fugue Gallery · a pagamento, 27 posti rimasti
+
+### 🟧 Martedì 9 febbraio
+
+#### 18:00 · [BE-Ex & WISE 2027 Winter Soirée](https://luma.com/2027-beex-winter-soiree)
+
+<a href="https://luma.com/2027-beex-winter-soiree"><img src="https://images.lumacdn.com/uploads/e2/d5f9239c-7930-4406-825e-2b8f3d031ac7.jpg" width="560" alt="BE-Ex &amp; WISE 2027 Winter Soirée"></a>
+
+- 📍 31 Chambers St, New York, NY · 0.1 mi · CLIMATE
+- 👤 organizzatore n/d · a pagamento, 245 posti rimasti
+
+### 🟧 Mercoledì 10 febbraio
+
+#### 18:00 · [Ops Builder Session NYC: Build the Tools Your Team Actually Needs with AI](https://luma.com/softr-ajh7)
+
+<a href="https://luma.com/softr-ajh7"><img src="https://images.lumacdn.com/uploads/4r/a2473300-c939-4baa-a938-ce24f1b0c883.png" width="560" alt="Ops Builder Session NYC: Build the Tools Your Team Actually Needs with AI"></a>
+
+- 📍 Fabrik NYC, New York, NY · 0.7 mi · AI
+- 👤 Juliana Olarte, Francisco Opazo · gratis, 34 posti rimasti
+
+### 🟧 Giovedì 11 febbraio
+
+#### 18:00 · [For the Love of Revenue | Female Founders Night](https://luma.com/60ig6fo5)
+
+<a href="https://luma.com/60ig6fo5"><img src="https://images.lumacdn.com/uploads/kx/8233917c-1a87-4c51-854b-a48af172604e.jpg" width="560" alt="For the Love of Revenue | Female Founders Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.6 mi · SENZA CATEGORIA
+- 👤 Giselle Baumet, Fabrik NYC · gratis, serve approvazione, 32 posti rimasti
+
+### 🟧 Sabato 13 febbraio
+
+#### 10:00 · [NYC February Run | Bio-Health Athletic Club](https://luma.com/1mrk0vrm)
+
+<a href="https://luma.com/1mrk0vrm"><img src="https://images.lumacdn.com/event-covers/6p/b42c155b-c5ab-49c9-b4d4-3c8cd9e5946d" width="560" alt="NYC February Run | Bio-Health Athletic Club"></a>
+
+- 📍 Pier 46 at Hudson River Park, New York, NY · 1.5 mi · TECH + FITNESS + RUNNING
+- 👤 Matt Stergiou, Phillip Eckert · gratis
+
+#### 12:00 · [Final Fantasy XIV: Evercold Cupsleeve NYC](https://luma.com/dfyaho1c)
+
+<a href="https://luma.com/dfyaho1c"><img src="https://images.lumacdn.com/uploads/pq/92cad4a5-24b9-419d-8da9-70654801858d.jpg" width="560" alt="Final Fantasy XIV: Evercold Cupsleeve NYC"></a>
+
+- 📍 Olly Olly Market, New York, NY · 2.7 mi · ARTS + GAMES
+- 👤 Ibnat Hossain · gratis
+
+### 🟧 Giovedì 25 febbraio
+
+#### 18:30 · [Love at First Hire](https://luma.com/ordb76wm)
+
+<a href="https://luma.com/ordb76wm"><img src="https://images.lumacdn.com/gallery-images/no/54192b67-1c2a-4b08-92a7-b8b678c83e5f.png" width="560" alt="Love at First Hire"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.4 mi · SENZA CATEGORIA
+- 👤 Cassie Nachmann · a pagamento, serve approvazione
+
+### 🟧 Martedì 9 marzo
+
+#### 19:00 · [Build with AI Meetup - Mar](https://luma.com/twr5r62u)
+
+<a href="https://luma.com/twr5r62u"><img src="https://images.lumacdn.com/uploads/rr/46da5cb9-0d5f-4087-91ea-cdd1503da953.png" width="560" alt="Build with AI Meetup - Mar"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.4 mi · AI
+- 👤 Team @ AudaciousAF · gratis
+
+### 🟧 Sabato 27 marzo
+
+#### 17:00 · [Hou Exhibition Opening](https://luma.com/accentisa-37am)
+
+<a href="https://luma.com/accentisa-37am"><img src="https://images.lumacdn.com/gallery-images/ly/6e401872-c970-4cd1-8961-20f714b9dcf3" width="560" alt="Hou Exhibition Opening"></a>
+
+- 📍 Accent Sisters 重音社, New York, NY · 1.9 mi · ARTS
+- 👤 Accent Accent, Hou wang · gratis
+
+---
+
 ## 🟦 Controllo del 17 dicembre 2026, 12:55 · 52 nuovi
 
 ### 🟧 Giovedì 17 dicembre
