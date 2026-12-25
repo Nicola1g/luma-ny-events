@@ -1,5 +1,147 @@
 # Nuovi eventi Luma - New York (tutte le categorie)
 
+## 🟦 Controllo del 25 dicembre 2026, 13:42 · 16 nuovi
+
+### 🟧 Sabato 26 dicembre
+
+#### 23:00 · [No Sleep Saturdays – The Night After Christmas Rooftop Party](https://luma.com/b3wic17m)
+
+<a href="https://luma.com/b3wic17m"><img src="https://images.lumacdn.com/uploads/63/f67b91f6-4483-4aea-b458-5914b5d38741.png" width="560" alt="No Sleep Saturdays – The Night After Christmas Rooftop Party"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · SENZA CATEGORIA
+- 👤 All the Party Promotion, Max Millie, Stephanie Rose Marie · a pagamento, serve approvazione
+
+#### 23:00 · [The Christmas Party](https://luma.com/r8lmf2hz)
+
+<a href="https://luma.com/r8lmf2hz"><img src="https://images.lumacdn.com/uploads/gc/901fd8a4-8b9a-4d94-a53c-e197f917aa5c.jpg" width="560" alt="The Christmas Party"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 1.2 mi · SENZA CATEGORIA
+- 👤 CCP VIRAL Vibez, Jennifer Dib, Modrama Mgmnt Group · gratis, serve approvazione, 22 posti rimasti
+
+### 🟧 Mercoledì 30 dicembre
+
+#### 17:00 · [UPROAR: Your Mic Moment](https://luma.com/biw7e27y)
+
+<a href="https://luma.com/biw7e27y"><img src="https://images.unsplash.com/photo-1534516423679-d416be74355f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw0fHxMZXQlRTIlODAlOTlzJTIwZ28lMjBnaXJsfGVufDF8fHx8MTc5NzIxMjAxMXww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" width="560" alt="UPROAR: Your Mic Moment"></a>
+
+- 📍 Rutherford, NJ (indirizzo visibile solo agli iscritti) · 9.5 mi · ARTS
+- 👤 Sanat Karkat · gratis, serve approvazione, 4 posti rimasti
+
+### 🟧 Lunedì 4 gennaio
+
+#### 18:30 · [Cake Decorating Workshop 🍰](https://luma.com/maayans-wyc9)
+
+<a href="https://luma.com/maayans-wyc9"><img src="https://images.lumacdn.com/uploads/0x/ebe8e281-f54d-4ec2-baff-a52902d0130a.jpg" width="560" alt="Cake Decorating Workshop 🍰"></a>
+
+- 📍 519 Broome St 2nd floor, New York, NY · 0.8 mi · FOOD + ARTS
+- 👤 Maayan's Hospitality Group · a pagamento, 42 posti rimasti
+
+### 🟧 Martedì 5 gennaio
+
+#### 18:00 · [Cycol Presents: Of voices Closing reception and Artist Talk](https://luma.com/x85hrcpt)
+
+<a href="https://luma.com/x85hrcpt"><img src="https://images.lumacdn.com/uploads/e4/8a8b99b6-831d-4456-aa0e-5ad5726ec71e.png" width="560" alt="Cycol Presents: Of voices Closing reception and Artist Talk"></a>
+
+- 📍 Cycol Gallery, New York, NY · 0.9 mi · ARTS
+- 👤 JT Liss · gratis
+
+### 🟧 Venerdì 8 gennaio
+
+#### 13:00 · [3-Hour Micro-Internship: In Person Session](https://luma.com/y8ja5jv3)
+
+<a href="https://luma.com/y8ja5jv3"><img src="https://images.lumacdn.com/gallery-images/kv/a55055cc-f7b9-41f4-87f4-666abc5152b0.png" width="560" alt="3-Hour Micro-Internship: In Person Session"></a>
+
+- 📍 Tech Incubator at Queens College, Queens, NY · 10.0 mi · SENZA CATEGORIA
+- 👤 Tech Incubator at Queens College · gratis, 5 posti rimasti
+
+### 🟧 Lunedì 11 gennaio
+
+#### 18:30 · [Mosaic Pottery Workshop](https://luma.com/maayans-1pk1)
+
+<a href="https://luma.com/maayans-1pk1"><img src="https://images.lumacdn.com/event-covers/hm/fffb32a7-2ea9-440b-99f9-a142524c98d5.jpg" width="560" alt="Mosaic Pottery Workshop"></a>
+
+- 📍 265 W 37th St 20th floor, New York, NY · 2.9 mi · ARTS
+- 👤 Maayan's Hospitality Group · a pagamento, serve approvazione, 39 posti rimasti
+
+#### 19:00 · [Iqra Longreads: The Abolition of Man](https://luma.com/q9jj31om)
+
+<a href="https://luma.com/q9jj31om"><img src="https://images.lumacdn.com/uploads/hf/98eba522-816b-481f-8ce4-235533d12288.png" width="560" alt="Iqra Longreads: The Abolition of Man"></a>
+
+- 📍 Downtown Brooklyn, Brooklyn, NY · 1.6 mi · ARTS + BOOKS
+- 👤 salik aslam · a pagamento, 9 posti rimasti
+
+### 🟧 Martedì 12 gennaio
+
+#### 18:00 · [NRF Stragglers and Locals Dinner at Vinile Chophouse - Brought to you by Kasama and Pipe17](https://luma.com/78ei3sgu)
+
+<a href="https://luma.com/78ei3sgu"><img src="https://images.lumacdn.com/uploads/o5/d6419937-1207-46b9-9966-4d4bef72e2f6.png" width="560" alt="NRF Stragglers and Locals Dinner at Vinile Chophouse - Brought to you by Kasama and Pipe17"></a>
+
+- 📍 Vinile Chophouse, New York, NY · 1.9 mi · SENZA CATEGORIA
+- 👤 MARK RUBIN, Cris Dow, Kristina Dudley · gratis, serve approvazione
+
+#### 19:00 · [Metamorphosis Series by x3butterfly](https://luma.com/qzbb1v8b)
+
+<a href="https://luma.com/qzbb1v8b"><img src="https://images.lumacdn.com/uploads/hs/b55a1293-adf3-4035-a9e0-846dde8c1a3a.png" width="560" alt="Metamorphosis Series by x3butterfly"></a>
+
+- 📍 Reforesters Laboratory, Brooklyn, NY · 2.3 mi · ARTS + WELLNESS
+- 👤 Reforesters Laboratory, Sorrelle · a pagamento, 19 posti rimasti
+
+### 🟧 Sabato 16 gennaio
+
+#### 16:00 · [Winter Wind Down](https://luma.com/n25cb1ft)
+
+<a href="https://luma.com/n25cb1ft"><img src="https://images.lumacdn.com/uploads/xn/329c531a-dd4f-4300-851d-bcc2668ccfa8.jpg" width="560" alt="Winter Wind Down"></a>
+
+- 📍 Sano Acupuncture, Bronx, NY · 9.6 mi · WELLNESS
+- 👤 Tania · a pagamento, 13 posti rimasti
+
+### 🟧 Venerdì 22 gennaio
+
+#### 19:30 · [EUDAI Club New Year's Soirée 🥂](https://luma.com/3vime6qc)
+
+<a href="https://luma.com/3vime6qc"><img src="https://images.lumacdn.com/uploads/wr/f65e0ac4-0d83-4d98-aba3-0ff4a28e0ab0.png" width="560" alt="EUDAI Club New Year&#x27;s Soirée 🥂"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.2 mi · SENZA CATEGORIA
+- 👤 EUDAI Club, Nicole Cappo, James Barbato · gratis, 40 posti rimasti
+
+### 🟧 Mercoledì 27 gennaio
+
+#### 18:00 · [AI AFTER: NYC Founders & Entrepreneurs Afterwork Hangout #12 @230 Fifth Rooftop (INDOOR)](https://luma.com/ai-mo5f)
+
+<a href="https://luma.com/ai-mo5f"><img src="https://images.lumacdn.com/uploads/1r/1832b8dd-dd32-4607-b97a-9071b7a195b1.png" width="560" alt="AI AFTER: NYC Founders &amp; Entrepreneurs Afterwork Hangout #12 @230 Fifth Rooftop (INDOOR)"></a>
+
+- 📍 230 Fifth Rooftop Bar, New York, NY · 2.3 mi · AI
+- 👤 Barcelona Digital Nomads · gratis
+
+### 🟧 Venerdì 29 gennaio
+
+#### 12:00 · [Off screen - Coffee Social](https://luma.com/kcbvmu4y)
+
+<a href="https://luma.com/kcbvmu4y"><img src="https://images.lumacdn.com/uploads/s7/e8a1a36c-50d7-4e26-8846-fc4ee5cd83c0.png" width="560" alt="Off screen - Coffee Social"></a>
+
+- 📍 Picky Barista, New York, NY · 6.2 mi · WELLNESS
+- 👤 Carmen M Preiss · gratis, 5 posti rimasti
+
+### 🟧 Mercoledì 3 febbraio
+
+#### 18:00 · [Longevity Salon: Innovation, Influence, and Trust](https://luma.com/4b3u0y6b)
+
+<a href="https://luma.com/4b3u0y6b"><img src="https://images.lumacdn.com/gallery-images/x7/cda817da-3cad-4127-bcce-36ba8c25c0ed.png" width="560" alt="Longevity Salon: Innovation, Influence, and Trust"></a>
+
+- 📍 Parsley Health | Functional Medicine, New York, NY · 1.9 mi · SENZA CATEGORIA
+- 👤 Dr. Mishal Reja · gratis, serve approvazione, 80 posti rimasti
+
+### 🟧 Mercoledì 24 febbraio
+
+#### 18:30 · [The Art of Longevity: The Luxury of Living Well](https://luma.com/u3jupszl)
+
+<a href="https://luma.com/u3jupszl"><img src="https://images.lumacdn.com/uploads/10/463faf6a-1565-45c3-9c60-acbc93a6cff6.png" width="560" alt="The Art of Longevity: The Luxury of Living Well"></a>
+
+- 📍 15 Central Park West, New York, NY · 4.1 mi · SENZA CATEGORIA
+- 👤 Masha Tsinberg · gratis, serve approvazione, 75 posti rimasti
+
+---
+
 ## 🟦 Controllo del 24 dicembre 2026, 13:44 · 33 nuovi
 
 ### 🟧 Giovedì 24 dicembre
