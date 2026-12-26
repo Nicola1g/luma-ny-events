@@ -1,5 +1,90 @@
 # Nuovi eventi Luma - New York (tutte le categorie)
 
+## 🟦 Controllo del 26 dicembre 2026, 12:40 · 9 nuovi
+
+### 🟧 Mercoledì 30 dicembre
+
+#### 17:15 · [Evening Meditation](https://luma.com/95s0i2ti)
+
+<a href="https://luma.com/95s0i2ti"><img src="https://images.lumacdn.com/event-covers/ut/54bdba51-004a-4334-800f-2c2286eaacf0.jpg" width="560" alt="Evening Meditation"></a>
+
+- 📍 Dharma Drum Meditation Center, New York, New York · 2.3 mi · WELLNESS
+- 👤 Dharma Drum Meditation Center · gratis
+
+### 🟧 Sabato 2 gennaio
+
+#### 17:00 · [Egyptian Cinema Night](https://luma.com/h87me8kr)
+
+<a href="https://luma.com/h87me8kr"><img src="https://images.lumacdn.com/uploads/97/319d8c74-cbc3-4550-af67-d5d8be9f0eea.jpg" width="560" alt="Egyptian Cinema Night"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.2 mi · ARTS
+- 👤 Salam Social Club · a pagamento, 14 posti rimasti
+
+### 🟧 Lunedì 4 gennaio
+
+#### 18:30 · [A Vision Board & Future Self Workshop ✨](https://luma.com/girlswho-vkkm)
+
+<a href="https://luma.com/girlswho-vkkm"><img src="https://images.lumacdn.com/uploads/a3/5d10fefc-a201-494d-8dcb-ba709359e0a0.jpg" width="560" alt="A Vision Board &amp; Future Self Workshop ✨"></a>
+
+- 📍 Fabrik NYC, New York, NY · 0.7 mi · ARTS
+- 👤 Girls Who Meet, Fabrik NYC · a pagamento, serve approvazione
+
+### 🟧 Giovedì 7 gennaio
+
+#### 19:00 · [Tribeca Club: A Secret Supper](https://luma.com/9abug98o)
+
+<a href="https://luma.com/9abug98o"><img src="https://images.lumacdn.com/uploads/41/e949fe5b-d119-4343-8670-4f70302d98f1.png" width="560" alt="Tribeca Club: A Secret Supper"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 0.2 mi · TECH
+- 👤 NYC B2B · gratis, serve approvazione
+
+### 🟧 Sabato 9 gennaio
+
+#### 16:00 · [La Sala: 12 Years Around the World ~ LWT Anniversary Celebration](https://luma.com/ms63k3bn)
+
+<a href="https://luma.com/ms63k3bn"><img src="https://images.lumacdn.com/uploads/pb/73d6c2c0-749c-4634-8412-b2daef991879.png" width="560" alt="La Sala: 12 Years Around the World ~ LWT Anniversary Celebration"></a>
+
+- 📍 Newark, NJ (indirizzo visibile solo agli iscritti) · 8.7 mi · SENZA CATEGORIA
+- 👤 Latino World Travelers · a pagamento, 21 posti rimasti
+
+### 🟧 Mercoledì 13 gennaio
+
+#### 18:00 · [Agentics Spotlight: Ethics & AI](https://luma.com/agentics-visc)
+
+<a href="https://luma.com/agentics-visc"><img src="https://images.lumacdn.com/api-uploads/hi/f782a572-245e-428d-9f47-da3079a79590.png" width="560" alt="Agentics Spotlight: Ethics &amp; AI"></a>
+
+- 📍 Betaworks, New York, NY · 1.9 mi · AI
+- 👤 Nori Agentic · gratis, serve approvazione
+
+### 🟧 Sabato 16 gennaio
+
+#### 18:30 · [Mosaic Pottery Workshop](https://luma.com/x5bnzv3y)
+
+<a href="https://luma.com/x5bnzv3y"><img src="https://images.lumacdn.com/event-covers/hm/fffb32a7-2ea9-440b-99f9-a142524c98d5.jpg" width="560" alt="Mosaic Pottery Workshop"></a>
+
+- 📍 265 W 37th St 20th floor, New York, NY · 2.9 mi · ARTS
+- 👤 Maayan's Hospitality Group · a pagamento, serve approvazione, 37 posti rimasti
+
+### 🟧 Giovedì 21 gennaio
+
+#### 19:00 · [Arabic Maqam Singing w/ Intentional C@nn@bis](https://luma.com/y1ujmc6d)
+
+<a href="https://luma.com/y1ujmc6d"><img src="https://images.lumacdn.com/uploads/12/797ed5b0-23fe-411b-b25d-cf3ad6a75f57.jpg" width="560" alt="Arabic Maqam Singing w/ Intentional C@nn@bis"></a>
+
+- 📍 The Emerald Dispensary - Bushwick, Brooklyn, NY · 4.1 mi · ARTS
+- 👤 queering existentialism, Sami Abu Shumays · a pagamento, 22 posti rimasti
+
+### 🟧 Giovedì 28 gennaio
+
+#### 18:00 · [Mahjong on the roof Vol. 6](https://luma.com/gpwp93ei)
+
+<a href="https://luma.com/gpwp93ei"><img src="https://images.lumacdn.com/uploads/c0/fd317425-03b9-4a32-b34a-a88a4c04081f.png" width="560" alt="Mahjong on the roof Vol. 6"></a>
+
+- 📍 The Greats of Craft - LIC Warehouse, Queens, NY · 4.1 mi · GAMES
+- 👤 K²Squared Club · a pagamento, 51 posti rimasti
+
+---
+
 ## 🟦 Controllo del 25 dicembre 2026, 13:42 · 16 nuovi
 
 ### 🟧 Sabato 26 dicembre
