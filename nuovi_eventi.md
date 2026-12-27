@@ -1,5 +1,197 @@
 # Nuovi eventi Luma - New York (tutte le categorie)
 
+## 🟦 Controllo del 27 dicembre 2026, 13:03 · 22 nuovi
+
+### 🟧 Lunedì 28 dicembre
+
+#### 18:00 · [Beginner Soldering Workshop: Electronics 101](https://luma.com/go1mfh19)
+
+<a href="https://luma.com/go1mfh19"><img src="https://images.lumacdn.com/uploads/eh/97ba374f-7440-4bc4-8d72-69ec1eb90df0.jpg" width="560" alt="Beginner Soldering Workshop: Electronics 101"></a>
+
+- 📍 660 Washington Ave apt 4r, Brooklyn, NY · 3.2 mi · TECH + ARTS
+- 👤 olivia barr · a pagamento, 1 posti rimasti
+
+### 🟧 Martedì 29 dicembre
+
+#### 18:00 · [THE OTHER PLANS: Queer Movie Night - The Debut in 35mm](https://luma.com/7azed6mn)
+
+<a href="https://luma.com/7azed6mn"><img src="https://images.lumacdn.com/uploads/ix/ba19f08c-c75e-4f4b-83e8-e724154a6a95.png" width="560" alt="THE OTHER PLANS: Queer Movie Night - The Debut in 35mm"></a>
+
+- 📍 Angelika Film Center & Cafe - New York, New York, NY · 1.0 mi · ARTS
+- 👤 Denys Panin, Camilo Fernandez · a pagamento, 7 posti rimasti
+
+### 🟧 Mercoledì 30 dicembre
+
+#### 06:30 · [Run into 2027](https://luma.com/o9su0ydv)
+
+<a href="https://luma.com/o9su0ydv"><img src="https://images.lumacdn.com/uploads/4g/516b94b5-50d8-43cb-b326-ea5628d2f815.png" width="560" alt="Run into 2027"></a>
+
+- 📍 Central Park Boathouse, New York, NY · 4.7 mi · FITNESS + RUNNING
+- 👤 Nemath Ahmed · gratis
+
+### 🟧 Giovedì 31 dicembre
+
+#### 20:00 · [CLUB 623 NYE CELEBRATION](https://luma.com/m7rk05d8)
+
+<a href="https://luma.com/m7rk05d8"><img src="https://images.lumacdn.com/uploads/h8/864d33e2-7935-4df8-bb83-b0b52e357214.png" width="560" alt="CLUB 623 NYE CELEBRATION"></a>
+
+- 📍 The Nephew Supper Club, New York, NY · 7.0 mi · SENZA CATEGORIA
+- 👤 Raymond Reid, Adrianne · a pagamento
+
+### 🟧 Sabato 2 gennaio
+
+#### 09:00 · [Founders Running Club :: New York 🇺🇸](https://luma.com/founders-4c22)
+
+<a href="https://luma.com/founders-4c22"><img src="https://images.lumacdn.com/uploads/4s/10c10d0a-ec05-4562-9a99-735db950fc28.jpg" width="560" alt="Founders Running Club :: New York 🇺🇸"></a>
+
+- 📍 Abingdon Square, New York, NY · 1.7 mi · FITNESS + RUNNING
+- 👤 Founders Running Club, George Levin, Pasha · gratis
+
+### 🟧 Domenica 10 gennaio
+
+#### 09:30 · [Social Rooftop Sculpt 🪩✨](https://luma.com/3bq651ha)
+
+<a href="https://luma.com/3bq651ha"><img src="https://images.lumacdn.com/event-covers/kg/fc75d7b0-ef50-4ed8-9590-12159fe0e267.jpg" width="560" alt="Social Rooftop Sculpt 🪩✨"></a>
+
+- 📍 Moxy NYC Chelsea, New York, New York · 2.5 mi · FITNESS
+- 👤 Girls Who Meet · a pagamento, serve approvazione, 27 posti rimasti
+
+#### 11:00 · [A New Page - Cultivating Clarity for 2027](https://luma.com/wl5rw5xr)
+
+<a href="https://luma.com/wl5rw5xr"><img src="https://images.lumacdn.com/uploads/dj/d2b5b65d-81db-464c-99b6-962a4adfbba0.png" width="560" alt="A New Page - Cultivating Clarity for 2027"></a>
+
+- 📍 Hudson Yards, New York, NY · 2.8 mi · ARTS + WELLNESS
+- 👤 Quiet Journal Studio, Pursuit of Growth · a pagamento, 22 posti rimasti
+
+#### 11:15 · [Social Rooftop Sculpt 🪩✨](https://luma.com/4myj7ody)
+
+<a href="https://luma.com/4myj7ody"><img src="https://images.lumacdn.com/event-covers/kg/fc75d7b0-ef50-4ed8-9590-12159fe0e267.jpg" width="560" alt="Social Rooftop Sculpt 🪩✨"></a>
+
+- 📍 Moxy NYC Chelsea, New York, New York · 2.5 mi · FITNESS
+- 👤 Girls Who Meet · a pagamento, serve approvazione, 22 posti rimasti
+
+#### 12:00 · [The Sunday Reset](https://luma.com/mhfdwnrf)
+
+<a href="https://luma.com/mhfdwnrf"><img src="https://images.lumacdn.com/gallery-images/mh/5656687b-eddf-4208-8b5f-b76db952027a" width="560" alt="The Sunday Reset"></a>
+
+- 📍 110 Chambers St, New York, NY · 0.2 mi · WELLNESS
+- 👤 organizzatore n/d · gratis, 34 posti rimasti
+
+### 🟧 Martedì 12 gennaio
+
+#### 09:30 · [Bergen Biz Walk & Talk](https://luma.com/z6nfj9nw)
+
+<a href="https://luma.com/z6nfj9nw"><img src="https://images.lumacdn.com/event-covers/no/48a66ac2-d0d0-4f43-8e95-5e1a24c8bbf5.png" width="560" alt="Bergen Biz Walk &amp; Talk"></a>
+
+- 📍 300 Market St, Montvale, NJ · 23.6 mi · SENZA CATEGORIA
+- 👤 Holly Gillen · a pagamento, 9 posti rimasti
+
+### 🟧 Giovedì 14 gennaio
+
+#### 19:30 · [Building Bridges for Heroes- A Real Estate Networking Event](https://luma.com/72llgcxw)
+
+<a href="https://luma.com/72llgcxw"><img src="https://images.lumacdn.com/uploads/pq/640d372c-8522-4a3c-9881-9525c44f6638.png" width="560" alt="Building Bridges for Heroes- A Real Estate Networking Event"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 2.1 mi · SENZA CATEGORIA
+- 👤 Shana · a pagamento, serve approvazione
+
+### 🟧 Sabato 23 gennaio
+
+#### 13:00 · [Creative Block Party: Make Room](https://luma.com/79q4an3w)
+
+<a href="https://luma.com/79q4an3w"><img src="https://images.lumacdn.com/uploads/yz/002a5cda-b6e8-4b9f-ab22-a1f3b95b7a10.png" width="560" alt="Creative Block Party: Make Room"></a>
+
+- 📍 Motto Bar & Gallery, Newark, NJ · 9.5 mi · ARTS
+- 👤 CreatEscape Entertainment · gratis, 37 posti rimasti
+
+#### 13:00 · [OFF The Bench 1/23](https://luma.com/qwh8zeyi)
+
+<a href="https://luma.com/qwh8zeyi"><img src="https://images.lumacdn.com/uploads/tp/2f9e14c0-48ee-45d3-ade2-f2c982bb7750.png" width="560" alt="OFF The Bench 1/23"></a>
+
+- 📍 Brooklyn, NY (indirizzo visibile solo agli iscritti) · 4.1 mi · FITNESS
+- 👤 Off The Bench Era · gratis, 35 posti rimasti
+
+#### 15:00 · [Intro to Decorative Soft Solder: Frames, Charms & Pendants](https://luma.com/8e85kzhn)
+
+<a href="https://luma.com/8e85kzhn"><img src="https://images.lumacdn.com/uploads/ho/d631e12d-e1c9-4bdb-b715-e2e34005caf1.png" width="560" alt="Intro to Decorative Soft Solder: Frames, Charms &amp; Pendants"></a>
+
+- 📍 20 Grand Ave, Kings County, New York · 2.4 mi · ARTS
+- 👤 RecCreate Collective · a pagamento, 12 posti rimasti
+
+### 🟧 Lunedì 25 gennaio
+
+#### 18:30 · [Reading Rhythms Lower Manhattan: January 25th](https://luma.com/reading-777e)
+
+<a href="https://luma.com/reading-777e"><img src="https://images.lumacdn.com/api-uploads/b7/c4742b45-8c0d-4af2-8d9c-e93f93e7faf4.jpg" width="560" alt="Reading Rhythms Lower Manhattan: January 25th"></a>
+
+- 📍 12-16 Vestry St 4th Floor, New York, NY · 0.7 mi · ARTS + BOOKS
+- 👤 Reading Rhythms, Fabrik NYC · a pagamento, 120 posti rimasti
+
+### 🟧 Mercoledì 27 gennaio
+
+#### 19:00 · [New York EVO Ventures | For Accredited Investors Only 🍸](https://luma.com/0556ghu5)
+
+<a href="https://luma.com/0556ghu5"><img src="https://images.lumacdn.com/uploads/5d/d5b0c565-4f5e-4327-96de-088439a53a27.jpg" width="560" alt="New York EVO Ventures | For Accredited Investors Only 🍸"></a>
+
+- 📍 New York, NY (indirizzo visibile solo agli iscritti) · 3.3 mi · SENZA CATEGORIA
+- 👤 EVO VC & Startups, Mihai Leontescu · gratis, serve approvazione
+
+### 🟧 Giovedì 28 gennaio
+
+#### 18:30 · [OFF THE RECORD: Tech Oligarchs Edition](https://luma.com/180c3npk)
+
+<a href="https://luma.com/180c3npk"><img src="https://images.lumacdn.com/uploads/sz/dd61b651-1044-40c2-984e-b313469a027a.png" width="560" alt="OFF THE RECORD: Tech Oligarchs Edition"></a>
+
+- 📍 Pubkey, New York, NY · 1.4 mi · TECH
+- 👤 UNMUTED · gratis, 17 posti rimasti
+
+### 🟧 Domenica 31 gennaio
+
+#### 11:00 · [MONTHLY FREE SHOP - JANUARY](https://luma.com/60j8lg5n)
+
+<a href="https://luma.com/60j8lg5n"><img src="https://images.lumacdn.com/uploads/xu/af7b2ff4-f250-4048-90b8-46f6631acab1.png" width="560" alt="MONTHLY FREE SHOP - JANUARY"></a>
+
+- 📍 The Laundromat Project, Brooklyn, NY · 4.1 mi · SENZA CATEGORIA
+- 👤 STILL GOOD · gratis
+
+### 🟧 Mercoledì 10 febbraio
+
+#### 12:00 · [NYC Inference Routing Summit](https://luma.com/csxomdqz)
+
+<a href="https://luma.com/csxomdqz"><img src="https://images.lumacdn.com/uploads/ub/f1b53e24-7146-4c94-aefa-f3549c7c0110.png" width="560" alt="NYC Inference Routing Summit"></a>
+
+- 📍 Midtown Manhattan, New York, NY · 3.1 mi · AI
+- 👤 Tetrate, Agentic AI Foundation · gratis, serve approvazione, 145 posti rimasti
+
+### 🟧 Lunedì 22 febbraio
+
+#### 20:00 · [Open Gym Basketball](https://luma.com/ogb222)
+
+<a href="https://luma.com/ogb222"><img src="https://images.lumacdn.com/event-covers/qf/f2b72156-e7cd-4ce8-b566-0bb52652f8b1.jpg" width="560" alt="Open Gym Basketball"></a>
+
+- 📍 Major R. Owens Health & Wellness Community Center, Kings County, New York · 4.0 mi · FITNESS
+- 👤 organizzatore n/d · gratis, 22 posti rimasti
+
+### 🟧 Mercoledì 24 febbraio
+
+#### 09:10 · [Brooklyn Prospect High School Tour](https://luma.com/uzfw30xg)
+
+<a href="https://luma.com/uzfw30xg"><img src="https://images.lumacdn.com/uploads/iw/f0a58fc4-16f4-474d-92ee-04d455bc1b34.png" width="560" alt="Brooklyn Prospect High School Tour"></a>
+
+- 📍 181 Livingston St, Brooklyn, NY · 1.9 mi · FAMILY
+- 👤 Mary Allison Pritchard, Destiny Alexis, Francis Frimpong Jr. · gratis, 9 posti rimasti
+
+### 🟧 Lunedì 1 marzo
+
+#### 20:00 · [Open Gym Basketball](https://luma.com/ogb31)
+
+<a href="https://luma.com/ogb31"><img src="https://images.lumacdn.com/event-covers/qf/f2b72156-e7cd-4ce8-b566-0bb52652f8b1.jpg" width="560" alt="Open Gym Basketball"></a>
+
+- 📍 Major R. Owens Health & Wellness Community Center, Kings County, New York · 4.0 mi · FITNESS
+- 👤 organizzatore n/d · gratis, 22 posti rimasti
+
+---
+
 ## 🟦 Controllo del 26 dicembre 2026, 12:40 · 9 nuovi
 
 ### 🟧 Mercoledì 30 dicembre
